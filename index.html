@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Polly 的珍藏</title>
-<meta name="description" content="珍藏日報、閱讀角落、Ai資訊，一個入口統整。">
+<meta name="description" content="珍藏日報、閱讀角落、Ai資訊、小故事卡，一個入口統整。">
 <meta name="theme-color" content="#faf7f2">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -53,11 +53,12 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 40px}
 <body>
 <header>
   <h1>Polly 的珍藏</h1>
-  <div class="sub" id="sub">珍藏日報 · 閱讀角落 · Ai資訊</div>
+  <div class="sub" id="sub">珍藏日報 · 閱讀角落 · Ai資訊 · 小故事卡</div>
   <nav class="tabs" id="tabs">
     <button class="tab on" data-tab="ribao">珍藏日報</button>
     <button class="tab" data-tab="yuedu">閱讀角落</button>
     <button class="tab" data-tab="ai">Ai資訊</button>
+    <button class="tab" data-tab="stories">小故事卡</button>
   </nav>
   <div id="panel"></div>
 </header>
@@ -171,7 +172,18 @@ function panelAi(){
   $("#q").oninput=renderAi;$("#srcSel").onchange=renderAi;renderAi();
 }
 
-const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi]};
+/* 小故事卡 */
+function storyCard(it){
+  return `<a class="card" href="${esc(it.url)}"><div><h3>${esc(it.title)}</h3><div class="meta">${esc([it.tag,it.date].filter(Boolean).join(" · "))}</div>${it.summary?`<div class="sum">${esc(it.summary)}</div>`:""}<div class="orig">🌙 開始唸</div></div></a>`;
+}
+function panelStories(){
+  const d=cache.stories;
+  $("#sub").textContent=`小故事卡 · 共 ${d.items.length} 張，唸給仔仔和阿梨聽`;
+  $("#panel").innerHTML=`<div class="note">題材取自閱讀角落，每張約五分鐘、一章一章慢慢唸。也可以<a href="stories/" style="color:var(--accent);font-weight:600">安裝成 App</a>離線看。</div>`;
+  $("#main").innerHTML=`<h2>全部故事卡（${d.items.length} 張）</h2>`+d.items.map(storyCard).join("");
+}
+
+const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],stories:["data-stories.json",panelStories]};
 function show(name){
   tab=name;
   document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.tab===name));
