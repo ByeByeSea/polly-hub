@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Polly 的珍藏</title>
-<meta name="description" content="珍藏日報、閱讀角落、Ai資訊、IG收藏櫃、河溪相框，一個入口統整。">
+<meta name="description" content="珍藏日報、閱讀角落、Ai資訊、IG收藏櫃，一個入口統整。">
 <meta name="theme-color" content="#faf7f2">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -53,13 +53,12 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 40px}
 <body>
 <header>
   <h1>Polly 的珍藏</h1>
-  <div class="sub" id="sub">珍藏日報 · 閱讀角落 · Ai資訊 · IG收藏櫃 · 河溪相框</div>
+  <div class="sub" id="sub">珍藏日報 · 閱讀角落 · Ai資訊 · IG收藏櫃</div>
   <nav class="tabs" id="tabs">
     <button class="tab on" data-tab="ribao">珍藏日報</button>
     <button class="tab" data-tab="yuedu">閱讀角落</button>
     <button class="tab" data-tab="ai">Ai資訊</button>
     <button class="tab" data-tab="ig">IG收藏櫃</button>
-    <button class="tab" data-tab="hexi">河溪相框</button>
   </nav>
   <div id="panel"></div>
 </header>
@@ -187,15 +186,7 @@ function panelIg(){
   $("#q").oninput=renderIg;renderIg();
 }
 
-/* 河溪相框 */
-function panelHexi(){
-  const d=cache.hexi;
-  $("#sub").textContent=`河溪相框設計 · 已確認 ${d.items.length} 個`;
-  $("#panel").innerHTML="";
-  $("#main").innerHTML=`<div class="note">從河溪Hokhe 收藏掃描相框設計，已掃 ${d.scanned} / ${d.target.toLocaleString()} 篇（Instagram 限流，掃描進行中），目前確認 ${d.items.length} 個。</div>`+d.items.map(itemCard).join("");
-}
-
-const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],ig:["data-ig.json",panelIg],hexi:["data-hexi.json",panelHexi]};
+const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],ig:["data-ig.json",panelIg]};
 function show(name){
   tab=name;
   document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.tab===name));
