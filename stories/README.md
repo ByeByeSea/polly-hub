@@ -32,6 +32,16 @@
 | `voice-game.html` | 用說話做遊戲 | 2026-12-17 |
 | `good-questions.html` | 好問題的魔法 | 2026-12-17 |
 | `exponential.html` | 一粒米變成一座山 | 2026-12-17 |
+| `magic-e.html` | 不說話的魔法師 E | 2026-12-17 |
+| `silent-letters.html` | 住在單字裡的幽靈字母 | 2026-12-17 |
+| `word-travelers.html` | 單字旅行者 | 2026-12-17 |
+| `orange-color.html` | 橘子先，還是顏色先？ | 2026-12-17 |
+| `map-lies.html` | 地圖為什麼會騙人？ | 2026-12-17 |
+| `mariana-trench.html` | 地球上最深的地方 | 2026-12-17 |
+| `green-sahara.html` | 沙漠底下，藏著一座湖 | 2026-12-17 |
+| `kuroshio.html` | 台灣旁邊的暖流高速公路 | 2026-12-17 |
+| `date-line.html` | 今天和昨天只隔一條線 | 2026-12-17 |
+| `spinning-earth.html` | 地球在轉，我們為什麼沒感覺？ | 2026-12-17 |
 
 ## 新增一張故事卡時
 
