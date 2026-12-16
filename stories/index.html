@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>小故事卡 · Polly 的珍藏</title>
+<meta name="description" content="唸給仔仔和阿梨聽的五分鐘小故事卡，題材取自閱讀角落。">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b1026">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="小故事卡">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    background: radial-gradient(1200px 600px at 50% -10%, #1b2450 0%, #0b1026 55%);
+    color: #eef0ff; min-height: 100vh;
+    padding: calc(env(safe-area-inset-top) + 28px) 18px calc(env(safe-area-inset-bottom) + 40px);
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 8px; }
+  header .moon { font-size: 34px; }
+  h1 { font-size: 28px; letter-spacing: .12em; margin: 6px 0 4px; }
+  .sub { color: #aab3e0; font-size: 14px; line-height: 1.7; }
+  #install {
+    display: none; margin: 18px auto 4px; padding: 10px 22px;
+    background: #f5b942; color: #231a04; border: 0; border-radius: 999px;
+    font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .list { margin-top: 22px; display: grid; gap: 14px; }
+  a.card {
+    display: block; text-decoration: none; color: inherit;
+    background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12);
+    border-radius: 18px; padding: 18px 20px;
+    transition: background .15s ease, transform .15s ease;
+  }
+  a.card:active { transform: scale(.99); }
+  a.card:hover { background: rgba(255,255,255,.1); }
+  .tag {
+    display: inline-block; font-size: 12px; color: #ffd98a;
+    border: 1px solid rgba(245,185,66,.45); border-radius: 999px;
+    padding: 2px 10px; margin-bottom: 8px;
+  }
+  .card h2 { font-size: 20px; line-height: 1.45; margin-bottom: 6px; }
+  .card p { color: #c3c9ee; font-size: 14.5px; line-height: 1.75; }
+  .meta { margin-top: 10px; color: #8b94c4; font-size: 12.5px; }
+  footer { text-align: center; color: #7780b3; font-size: 12.5px; margin-top: 30px; line-height: 1.8; }
+  footer a { color: #aab3e0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="moon">🌙</div>
+    <h1>小故事卡</h1>
+    <p class="sub">唸給仔仔和阿梨聽的五分鐘故事<br>題材取自閱讀角落 · 一章一章慢慢唸</p>
+    <button id="install">安裝到手機桌面</button>
+  </header>
+
+  <main class="list">
+    <a class="card" href="hope-diamond.html">
+      <span class="tag">歷史 · 珠寶</span>
+      <h2>一顆坐郵車旅行的藍色鑽石</h2>
+      <p>希望之鑽從印度礦坑一路旅行到博物館，最後一段路，竟然只花 2.44 美元郵資，用掛號郵件寄過去。</p>
+      <div class="meta">2026-12-16 · 約 5 分鐘 · 6 章</div>
+    </a>
+
+    <a class="card" href="christmas-truce.html">
+      <span class="tag">歷史 · 聖誕節</span>
+      <h2>平安夜，敵人唱起同一首歌</h2>
+      <p>1914 年第一次世界大戰的平安夜，敵對的士兵放下槍，走出壕溝，一起唱歌、交換禮物。</p>
+      <div class="meta">2026-12-17 · 約 5 分鐘 · 6 章</div>
+    </a>
+
+    <a class="card" href="meshtastic.html">
+      <span class="tag">科技 · 防災</span>
+      <h2>沒訊號，也能傳話</h2>
+      <p>手機沒有訊號的時候，話要怎麼傳出去？一群小盒子用無線電波接力，把「我平安」一站一站送到學校。</p>
+      <div class="meta">2026-12-17 · 約 5 分鐘 · 6 章</div>
+    </a>
+
+    <a class="card" href="physiological-sigh.html">
+      <span class="tag">身體 · 情緒</span>
+      <h2>連吸兩口氣，慢慢吐出來</h2>
+      <p>哭完會抽噎，是身體在自己踩煞車。連吸兩口氣、慢慢吐出來，是科學家發現的平靜小開關。</p>
+      <div class="meta">2026-12-17 · 約 5 分鐘 · 6 章 · 附呼吸練習</div>
+    </a>
+
+    <a class="card" href="ai-detective.html">
+      <span class="tag">AI · 邏輯</span>
+      <h2>嫌疑犯會說謊的城市</h2>
+      <p>每天一案的 AI 偵探遊戲：自由提問審問嫌疑犯，說謊不代表有罪，問對問題才能破案。</p>
+      <div class="meta">2026-12-17 · 約 5 分鐘 · 6 章 · 附迷你案件</div>
+    </a>
+  </main>
+
+  <footer>
+    Polly 的珍藏 · 小故事卡<br>
+    <a href="../">回到珍藏首頁</a>
+  </footer>
+</div>
+
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  }
+  var deferredPrompt = null;
+  var installBtn = document.getElementById('install');
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+    installBtn.style.display = 'block';
+  });
+  installBtn.addEventListener('click', function () {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    deferredPrompt.userChoice.then(function () {
+      deferredPrompt = null;
+      installBtn.style.display = 'none';
+    });
+  });
+</script>
+</body>
+</html>
