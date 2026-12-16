@@ -22,6 +22,16 @@
 | `crab-molting.html` | 倒退著走出自己 | 2026-12-17 |
 | `robot-hand.html` | 會輕輕拿雞蛋的機器人手掌 | 2026-12-17 |
 | `secret-exchange.html` | 公開交換秘密 | 2026-12-17 |
+| `egypt-pyramid.html` | 兩百三十萬塊石頭的接力賽 | 2026-12-17 |
+| `moomin-museum.html` | 一棟比大人還高的藍色小屋 | 2026-12-17 |
+| `brain-muscle.html` | 大腦像肌肉，越練越壯 | 2026-12-17 |
+| `bird-name.html` | 名字是第一張地圖 | 2026-12-17 |
+| `rubber-ducks.html` | 黃色小鴨的海洋旅行 | 2026-12-17 |
+| `squirrel-forest.html` | 忘記的那一顆，長成了森林 | 2026-12-17 |
+| `sneeze.html` | 噴嚏不能憋 | 2026-12-17 |
+| `voice-game.html` | 用說話做遊戲 | 2026-12-17 |
+| `good-questions.html` | 好問題的魔法 | 2026-12-17 |
+| `exponential.html` | 一粒米變成一座山 | 2026-12-17 |
 
 ## 新增一張故事卡時
 
