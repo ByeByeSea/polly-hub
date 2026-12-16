@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Polly 的珍藏</title>
-<meta name="description" content="珍藏日報、閱讀角落、Ai資訊、IG收藏櫃，一個入口統整。">
+<meta name="description" content="珍藏日報、閱讀角落、Ai資訊，一個入口統整。">
 <meta name="theme-color" content="#faf7f2">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -53,12 +53,11 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 40px}
 <body>
 <header>
   <h1>Polly 的珍藏</h1>
-  <div class="sub" id="sub">珍藏日報 · 閱讀角落 · Ai資訊 · IG收藏櫃</div>
+  <div class="sub" id="sub">珍藏日報 · 閱讀角落 · Ai資訊</div>
   <nav class="tabs" id="tabs">
     <button class="tab on" data-tab="ribao">珍藏日報</button>
     <button class="tab" data-tab="yuedu">閱讀角落</button>
     <button class="tab" data-tab="ai">Ai資訊</button>
-    <button class="tab" data-tab="ig">IG收藏櫃</button>
   </nav>
   <div id="panel"></div>
 </header>
@@ -172,21 +171,7 @@ function panelAi(){
   $("#q").oninput=renderAi;$("#srcSel").onchange=renderAi;renderAi();
 }
 
-/* IG收藏櫃 */
-function renderIg(){
-  const d=cache.ig,q=($("#q")?.value||"").trim().toLowerCase();
-  const hits=d.collections.filter(c=>!q||c.name.toLowerCase().includes(q));
-  $("#main").innerHTML=`<div class="note">全部收藏 ${d.totalSaves.toLocaleString()} 篇，分在 ${d.collections.length} 個收藏櫃（同一篇可進多個櫃）。這裡列櫃名與篇數，逐篇清單在 IG App 裡看。</div>`+
-    hits.map(c=>`<div class="col"><b>${esc(c.name)}</b><span>${c.count.toLocaleString()} 篇</span></div>`).join("");
-}
-function panelIg(){
-  const d=cache.ig;
-  $("#sub").textContent=`IG收藏櫃 · ${d.collections.length} 個櫃、${d.totalSaves.toLocaleString()} 篇`;
-  $("#panel").innerHTML=`<div class="controls"><input type="search" id="q" placeholder="搜尋收藏櫃"></div>`;
-  $("#q").oninput=renderIg;renderIg();
-}
-
-const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],ig:["data-ig.json",panelIg]};
+const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi]};
 function show(name){
   tab=name;
   document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.tab===name));
