@@ -12,6 +12,16 @@
 | `meshtastic.html` | 沒訊號，也能傳話（Meshtastic） | 2026-12-17 |
 | `physiological-sigh.html` | 連吸兩口氣，慢慢吐出來（生理性嘆息） | 2026-12-17 |
 | `ai-detective.html` | 嫌疑犯會說謊的城市（AI 偵探） | 2026-12-17 |
+| `sperm-whale-sleep.html` | 站著睡覺的巨人 | 2026-12-17 |
+| `magnet-fire.html` | 磁鐵隔空吸火 | 2026-12-17 |
+| `solar-glass.html` | 會發電的玻璃 | 2026-12-17 |
+| `water-from-air.html` | 在沙漠裡，從空氣裡擠出水來 | 2026-12-17 |
+| `alishan-train.html` | 會碰壁的紅色小火車 | 2026-12-17 |
+| `gold-museum.html` | 搖一搖，淘出金子 | 2026-12-17 |
+| `origami-space.html` | 摺紙上太空 | 2026-12-17 |
+| `crab-molting.html` | 倒退著走出自己 | 2026-12-17 |
+| `robot-hand.html` | 會輕輕拿雞蛋的機器人手掌 | 2026-12-17 |
+| `secret-exchange.html` | 公開交換秘密 | 2026-12-17 |
 
 ## 新增一張故事卡時
 
