@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Polly 的珍藏</title>
+<meta name="description" content="珍藏日報、閱讀角落、Ai資訊、IG收藏櫃、河溪相框，一個入口統整。">
+<meta name="theme-color" content="#faf7f2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="珍藏">
+<style>
+:root{--bg:#faf7f2;--card:#fff;--ink:#2b2620;--muted:#8a7f72;--line:#e8e0d4;--accent:#b4552d;--chip:#f1e9dc}
+@media(prefers-color-scheme:dark){:root{--bg:#171512;--card:#221f1b;--ink:#ece5da;--muted:#a2988a;--line:#38322b;--accent:#e08a5f;--chip:#2e2a24}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;line-height:1.65}
+header{position:sticky;top:0;background:var(--bg);padding:calc(14px + env(safe-area-inset-top)) 18px 10px;border-bottom:1px solid var(--line);z-index:5}
+h1{margin:0;font-size:22px;letter-spacing:.12em}
+.sub{color:var(--muted);font-size:13px;margin-top:2px}
+.tabs{display:flex;gap:6px;margin-top:12px;overflow-x:auto;padding-bottom:2px}
+.tab{flex:none;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer}
+.tab.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.controls{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+input[type=search]{flex:1;min-width:150px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:15px}
+select,.dice,.browse{padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:14px;cursor:pointer}
+.dice{background:var(--accent);border-color:var(--accent);color:#fff}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tag{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.profiles{display:flex;gap:8px;margin-top:10px}
+.profile{flex:1;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:7px 0;font-size:15px;cursor:pointer}
+.profile.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
+h2{font-size:15px;color:var(--muted);letter-spacing:.15em;margin:22px 0 8px}
+.headline{color:var(--accent);font-size:14px;margin:0 0 14px}
+.card{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px;text-decoration:none;color:inherit}
+.card img{width:76px;height:76px;object-fit:cover;border-radius:10px;flex:none;background:var(--chip)}
+.card h3{margin:0 0 4px;font-size:15px;line-height:1.45}
+.meta{color:var(--muted);font-size:12px;margin-bottom:4px}
+.sum{font-size:13.5px;opacity:.88}
+.orig{margin-top:8px;font-size:13px;color:var(--accent);font-weight:600}
+.read{float:right;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:2px 10px;font-size:12px;cursor:pointer}
+.read.done{background:var(--accent);color:#fff;border-color:var(--accent)}
+.col{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:8px}
+.col b{font-size:15px}.col span{color:var(--muted);font-size:13px}
+.note{color:var(--muted);font-size:13px;background:var(--chip);border-radius:12px;padding:12px 14px;margin-bottom:16px}
+.empty{text-align:center;color:var(--muted);padding:60px 0}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 40px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Polly 的珍藏</h1>
+  <div class="sub" id="sub">珍藏日報 · 閱讀角落 · Ai資訊 · IG收藏櫃 · 河溪相框</div>
+  <nav class="tabs" id="tabs">
+    <button class="tab on" data-tab="ribao">珍藏日報</button>
+    <button class="tab" data-tab="yuedu">閱讀角落</button>
+    <button class="tab" data-tab="ai">Ai資訊</button>
+    <button class="tab" data-tab="ig">IG收藏櫃</button>
+    <button class="tab" data-tab="hexi">河溪相框</button>
+  </nav>
+  <div id="panel"></div>
+</header>
+<main id="main"><div class="empty">載入中…</div></main>
+<footer>摘要整理＋原文連結 · 資料每日自動更新</footer>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cache={};
+let tab="ribao";
+function load(name,file){
+  if(cache[name]) return Promise.resolve(cache[name]);
+  if(window.__INLINE__&&window.__INLINE__[name]){cache[name]=window.__INLINE__[name];return Promise.resolve(cache[name]);}
+  return fetch(file).then(r=>r.json()).then(d=>cache[name]=d);
+}
+function itemCard(it){
+  const img=it.imageUrl?`<img src="${esc(it.imageUrl)}" alt="" loading="lazy" onerror="this.remove()">`:"";
+  const meta=[it.source,it.author,it.date].filter(Boolean).join(" · ");
+  const inner=`${img}<div><h3>${esc(it.title)}</h3><div class="meta">${esc(meta)}</div>${it.summary?`<div class="sum">${esc(it.summary)}</div>`:""}<div class="orig">🔗 看原文</div></div>`;
+  return it.url?`<a class="card" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">${inner}</a>`:`<div class="card">${inner}</div>`;
+}
+
+/* 珍藏日報 */
+let ribaoTag="";
+function renderRibao(){
+  const d=cache.ribao,q=($("#q")?.value||"").trim().toLowerCase(),iss=$("#issueSel")?.value||"";
+  let html="";
+  for(const issue of d.issues){
+    if(iss&&issue.date!==iss) continue;
+    const items=issue.items.filter(it=>(!ribaoTag||it.tag===ribaoTag)&&(!q||(it.title+" "+it.summary+" "+it.author).toLowerCase().includes(q)));
+    if(!items.length) continue;
+    html+=`<h2>${esc(issue.title)}（${items.length} 則）</h2>`;
+    if(issue.headline) html+=`<p class="headline">${esc(issue.headline)}</p>`;
+    let last="";
+    for(const it of items){ if(it.tag!==last){html+=`<h2>${esc(it.tag)}</h2>`;last=it.tag;} html+=itemCard(it); }
+  }
+  $("#main").innerHTML=html||'<div class="empty">沒有符合的內容</div>';
+}
+function panelRibao(){
+  const d=cache.ribao,total=d.issues.reduce((n,i)=>n+i.items.length,0);
+  $("#sub").textContent=`珍藏日報 · 共 ${d.issues.length} 期、${total} 則`;
+  $("#panel").innerHTML=`<div class="controls"><input type="search" id="q" placeholder="搜尋標題、摘要、作者"><select id="issueSel"><option value="">全部期數</option>${d.issues.map(i=>`<option value="${i.date}">${esc(i.title)}</option>`).join("")}</select></div>
+  <div class="tags">${["",...d.allTags].map(t=>`<button class="tag${t===ribaoTag?" on":""}" data-tag="${esc(t)}">${t||"全部"}</button>`).join("")}</div>`;
+  $("#q").oninput=renderRibao;$("#issueSel").onchange=renderRibao;
+  document.querySelectorAll(".tag").forEach(b=>b.onclick=()=>{ribaoTag=b.dataset.tag;panelRibaoKeep();renderRibao();});
+  renderRibao();
+}
+function panelRibaoKeep(){const q=$("#q").value,iss=$("#issueSel").value;panelRibao();$("#q").value=q;$("#issueSel").value=iss;}
+
+/* 閱讀角落（含教育實驗室總整理） */
+let profile=localStorage.getItem("ydjl-profile")||"zai-zai";
+if(!["zai-zai","a-li"].includes(profile)) profile="zai-zai";
+let readSet=new Set(JSON.parse(localStorage.getItem("ydjl-read-"+profile)||"[]"));
+let browseAll=false;
+function yueduCard(p){
+  const done=readSet.has(p.url);
+  return `<a class="card" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><div style="flex:1">
+    <button class="read${done?" done":""}" data-url="${esc(p.url)}">${done?"✓ 已讀完":"我讀完了"}</button>
+    <h3>${esc(p.title)}</h3><div class="meta">${esc(p.date)}</div><div class="orig">🔗 看原文</div></div></a>`;
+}
+function bindRead(){
+  document.querySelectorAll(".read").forEach(b=>b.onclick=e=>{
+    e.preventDefault();e.stopPropagation();
+    const u=b.dataset.url;
+    readSet.has(u)?readSet.delete(u):readSet.add(u);
+    localStorage.setItem("ydjl-read-"+profile,JSON.stringify([...readSet]));
+    renderYuedu();
+  });
+}
+function renderYuedu(){
+  const d=cache.yuedu,q=($("#q")?.value||"").trim().toLowerCase();
+  if(q){
+    const hits=d.posts.filter(p=>p.title.toLowerCase().includes(q));
+    $("#main").innerHTML=`<h2>搜尋結果（${hits.length} 篇${hits.length>200?"，顯示前 200":""}）</h2>`+(hits.slice(0,200).map(yueduCard).join("")||'<div class="empty">沒有符合的文章</div>');
+  }else if(browseAll){
+    $("#main").innerHTML=`<h2>全部 ${d.total.toLocaleString()} 篇（教育實驗室總整理，顯示前 200，搜尋可找全部）</h2>`+d.posts.slice(0,200).map(yueduCard).join("");
+  }else{
+    $("#main").innerHTML=`<h2>最新 10 篇</h2>`+d.posts.slice(0,10).map(yueduCard).join("");
+  }
+  bindRead();
+}
+function panelYuedu(){
+  const d=cache.yuedu;
+  $("#sub").textContent=`閱讀角落 · 教育實驗室共 ${d.total.toLocaleString()} 篇`;
+  $("#panel").innerHTML=`<div class="profiles"><button class="profile${profile==="zai-zai"?" active":""}" data-profile="zai-zai">仔仔</button><button class="profile${profile==="a-li"?" active":""}" data-profile="a-li">阿梨</button></div>
+  <div class="controls"><input type="search" id="q" placeholder="搜尋標題"><button class="dice" id="dice">🎲 抽一篇</button><button class="browse" id="browse">${browseAll?"看最新":"瀏覽全部"}</button></div>`;
+  document.querySelectorAll(".profile").forEach(b=>b.onclick=()=>{
+    profile=b.dataset.profile;localStorage.setItem("ydjl-profile",profile);
+    readSet=new Set(JSON.parse(localStorage.getItem("ydjl-read-"+profile)||"[]"));
+    panelYuedu();
+  });
+  $("#q").oninput=renderYuedu;
+  $("#browse").onclick=()=>{browseAll=!browseAll;panelYuedu();};
+  $("#dice").onclick=()=>{
+    const p=d.posts[Math.floor(Math.random()*d.posts.length)];
+    $("#main").innerHTML=`<h2>🎲 抽到這篇</h2>`+yueduCard(p);bindRead();window.scrollTo(0,0);
+  };
+  renderYuedu();
+}
+
+/* Ai資訊 */
+function renderAi(){
+  const d=cache.ai,q=($("#q")?.value||"").trim().toLowerCase(),src=$("#srcSel")?.value||"";
+  const hits=d.items.filter(it=>(!src||it.source===src)&&(!q||(it.title+" "+it.summary+" "+it.author).toLowerCase().includes(q)));
+  $("#main").innerHTML=`<div class="note">FB 關於Ai ${d.fbCount.toLocaleString()} 則＋IG Ai 收藏 ${d.igCount} 則。FB 多為轉貼，標題待補的點開原文看。</div><h2>共 ${hits.length.toLocaleString()} 則${hits.length>200?"，顯示前 200":""}</h2>`+hits.slice(0,200).map(itemCard).join("");
+}
+function panelAi(){
+  const d=cache.ai;
+  $("#sub").textContent=`Ai資訊 · 共 ${d.total.toLocaleString()} 則`;
+  $("#panel").innerHTML=`<div class="controls"><input type="search" id="q" placeholder="搜尋標題、摘要、作者"><select id="srcSel"><option value="">全部來源</option><option>FB 關於Ai</option><option>IG Ai</option></select></div>`;
+  $("#q").oninput=renderAi;$("#srcSel").onchange=renderAi;renderAi();
+}
+
+/* IG收藏櫃 */
+function renderIg(){
+  const d=cache.ig,q=($("#q")?.value||"").trim().toLowerCase();
+  const hits=d.collections.filter(c=>!q||c.name.toLowerCase().includes(q));
+  $("#main").innerHTML=`<div class="note">全部收藏 ${d.totalSaves.toLocaleString()} 篇，分在 ${d.collections.length} 個收藏櫃（同一篇可進多個櫃）。這裡列櫃名與篇數，逐篇清單在 IG App 裡看。</div>`+
+    hits.map(c=>`<div class="col"><b>${esc(c.name)}</b><span>${c.count.toLocaleString()} 篇</span></div>`).join("");
+}
+function panelIg(){
+  const d=cache.ig;
+  $("#sub").textContent=`IG收藏櫃 · ${d.collections.length} 個櫃、${d.totalSaves.toLocaleString()} 篇`;
+  $("#panel").innerHTML=`<div class="controls"><input type="search" id="q" placeholder="搜尋收藏櫃"></div>`;
+  $("#q").oninput=renderIg;renderIg();
+}
+
+/* 河溪相框 */
+function panelHexi(){
+  const d=cache.hexi;
+  $("#sub").textContent=`河溪相框設計 · 已確認 ${d.items.length} 個`;
+  $("#panel").innerHTML="";
+  $("#main").innerHTML=`<div class="note">從河溪Hokhe 收藏掃描相框設計，已掃 ${d.scanned} / ${d.target.toLocaleString()} 篇（Instagram 限流，掃描進行中），目前確認 ${d.items.length} 個。</div>`+d.items.map(itemCard).join("");
+}
+
+const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],ig:["data-ig.json",panelIg],hexi:["data-hexi.json",panelHexi]};
+function show(name){
+  tab=name;
+  document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.tab===name));
+  $("#panel").innerHTML="";$("#main").innerHTML='<div class="empty">載入中…</div>';
+  load(name,TABS[name][0]).then(()=>{if(tab===name)TABS[name][1]();})
+    .catch(()=>{$("#main").innerHTML='<div class="empty">資料載入失敗，請重新整理</div>';});
+}
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>show(b.dataset.tab));
+show(location.hash.replace("#","") in TABS?location.hash.replace("#",""):"ribao");
+if("serviceWorker" in navigator && !window.__INLINE__) navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>
