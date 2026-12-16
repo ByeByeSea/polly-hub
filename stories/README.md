@@ -42,6 +42,11 @@
 | `kuroshio.html` | 台灣旁邊的暖流高速公路 | 2026-12-17 |
 | `date-line.html` | 今天和昨天只隔一條線 | 2026-12-17 |
 | `spinning-earth.html` | 地球在轉，我們為什麼沒感覺？ | 2026-12-17 |
+| `order-food.html` | 用英文點一份餐 | 2026-12-17 |
+| `introduce-myself.html` | Hi! 用英文介紹自己 | 2026-12-17 |
+| `fraction-pizza.html` | 披薩切一切，分數跑出來 | 2026-12-17 |
+| `symmetry.html` | 世界是對稱的嗎？ | 2026-12-17 |
+| `first-aid.html` | 流鼻血、燙傷怎麼辦？ | 2026-12-17 |
 
 ## 新增一張故事卡時
 
