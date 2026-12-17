@@ -548,38 +548,54 @@ function play(name, el, opts){
   queue=[]; queueEls=[];
   startClip(name, el, null, opts);
 }
+function clipText(name){
+  if(name==="chant") return "Wake up! Brush! Eat! Play! Help! Read! Bath! Sleep!";
+  if(/^s[0-9]+$/.test(name)){ var line=STORY[parseInt(name.slice(1),10)-1]; return line?line[0].replace(/<[^>]+>/g,""):""; }
+  var a=null; ACTIONS.forEach(function(x){ if(name==="w_"+x.key||name==="b_"+x.key||name==="p_"+x.key) a=x; });
+  if(!a) return name;
+  if(name.indexOf("p_")===0) return "It's time to "+a.phrase+".";
+  if(name.indexOf("b_")===0) return a.chunks.map(function(c){return c[0];}).join(" - ")+". "+a.word+".";
+  return a.word+".";
+}
+function femaleVoice(){
+  try{
+    var vs=speechSynthesis.getVoices().filter(function(v){return /^en/i.test(v.lang);});
+    var pref=["Samantha","Aria","Jenny","Zira","Karen","Moira","Google US English","Microsoft Aria"];
+    for(var i=0;i<pref.length;i++){ for(var j=0;j<vs.length;j++){ if(vs[j].name.indexOf(pref[i])>=0) return vs[j]; } }
+    return vs[0]||null;
+  }catch(e){ return null; }
+}
 function startClip(name, el, done, opts){
   opts=opts||{};
   var token=++clipToken;
   stopMark(); stopTick();
   if(litClear){ litClear(); litClear=null; }
-  audio.pause();
-  audio.src="assets/audio/"+name+".mp3";
-  audio.playbackRate=speed;
-  audio.preservesPitch=true;
   if(el){ currentEl=el; el.classList.add(el.classList.contains("story-line")?"now":"playing"); }
-  if(opts.startAt){
-    var seek=function(){ try{ audio.currentTime=opts.startAt; }catch(e){} };
-    if(audio.readyState>=1){ seek(); }
-    else{ audio.addEventListener("loadedmetadata",seek,{once:true}); }
+  var started=Date.now(), offset=opts.startAt||0;
+  if(opts.onTick){
+    tickFn=function(){ opts.onTick(offset+(Date.now()-started)/1000*speed); };
+    rafId=requestAnimationFrame(runTick);
   }
-  if(opts.onTick){ tickFn=opts.onTick; rafId=requestAnimationFrame(runTick); }
-  audio.onended=function(){
+  function next(){
     if(token!==clipToken) return;
     stopMark(); stopTick();
     if(opts.onEnd){ opts.onEnd(token); }
     if(queue.length){ startClip(queue.shift(), queueEls.shift(), done); }
     else if(done){ done(); }
-  };
-  var p=audio.play();
-  if(p&&p.catch){ p.catch(function(){ if(token===clipToken){ stopMark(); stopTick(); } }); }
+  }
+  try{
+    var u=new SpeechSynthesisUtterance(clipText(name));
+    u.lang="en-US"; u.rate=Math.max(0.5,Math.min(1.4,speed*0.95));
+    var v=femaleVoice(); if(v) u.voice=v;
+    u.onend=next; u.onerror=next;
+    speechSynthesis.cancel(); speechSynthesis.speak(u);
+  }catch(e){ next(); }
 }
 document.getElementById("speedSeg").addEventListener("click",function(e){
   var btn=e.target.closest("button[data-speed]"); if(!btn) return;
   speed=parseFloat(btn.getAttribute("data-speed"));
   var btns=this.querySelectorAll("button");
   for(var i=0;i<btns.length;i++){ btns[i].setAttribute("aria-pressed", btns[i]===btn ? "true":"false"); }
-  if(!audio.paused){ audio.playbackRate=speed; }
 });
 document.addEventListener("click",function(e){
   var t=e.target.closest("[data-audio]");
