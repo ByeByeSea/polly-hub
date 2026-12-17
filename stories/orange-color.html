@@ -361,5 +361,29 @@ foods.forEach(function(f){
   swEl.appendChild(b);
 });
 </script>
+
+<script>
+(function(){
+  var words = {orange:1, apron:1, umpire:1};
+  var player = new Audio();
+  document.querySelectorAll('.en').forEach(function(el){
+    var w = el.textContent.trim().toLowerCase();
+    if(!words[w]) return;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = '\uD83D\uDD0A';
+    b.setAttribute('aria-label', '聽 ' + w + ' 的發音');
+    b.style.cssText = 'margin-left:6px;border:none;background:rgba(255,255,255,.14);border-radius:999px;padding:2px 8px;cursor:pointer;font-size:14px;vertical-align:middle;';
+    b.addEventListener('click', function(ev){
+      ev.preventDefault(); ev.stopPropagation();
+      player.pause();
+      player.src = 'orange-audio/' + w + '.mp3';
+      var p = player.play();
+      if(p && p.catch) p.catch(function(){});
+    });
+    el.appendChild(b);
+  });
+})();
+</script>
 </body>
 </html>

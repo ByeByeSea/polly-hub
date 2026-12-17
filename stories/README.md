@@ -32,8 +32,6 @@
 | `voice-game.html` | 用說話做遊戲 | 2026-12-17 |
 | `good-questions.html` | 好問題的魔法 | 2026-12-17 |
 | `exponential.html` | 一粒米變成一座山 | 2026-12-17 |
-| `magic-e.html` | 不說話的魔法師 E | 2026-12-17 |
-| `silent-letters.html` | 住在單字裡的幽靈字母 | 2026-12-17 |
 | `word-travelers.html` | 單字旅行者 | 2026-12-17 |
 | `orange-color.html` | 橘子先，還是顏色先？ | 2026-12-17 |
 | `map-lies.html` | 地圖為什麼會騙人？ | 2026-12-17 |

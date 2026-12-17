@@ -509,12 +509,13 @@
     card._dot = dot;
   });
 
+  var player = new Audio();
   function speak(word){
     try{
-      var u = new SpeechSynthesisUtterance(word);
-      u.lang = 'en-US'; u.rate = 0.85;
-      window.speechSynthesis.cancel();
-      window.speechSynthesis.speak(u);
+      player.pause();
+      player.src = 'word-travelers-audio/' + word + '.mp3';
+      var p = player.play();
+      if(p && p.catch) p.catch(function(){});
     }catch(e){}
   }
   document.querySelectorAll('.say').forEach(function(btn){
