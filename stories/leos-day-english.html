@@ -162,11 +162,14 @@ body.hide-zh .story-line .zh{display:none}
 .chunks{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 6px;align-items:stretch}
 .chunk{
   font-family:"Baloo 2",sans-serif;font-size:2rem;font-weight:800;line-height:1.15;
-  padding:4px 12px;border-radius:14px;background:var(--navy-soft);transition:background .15s,transform .15s;
+  padding:4px 12px;border-radius:14px;background:var(--navy-soft);color:var(--ink);
+  min-height:56px;transition:background .15s,transform .15s;
 }
+.chunk:active{transform:translateY(2px)}
 .chunk.vowel{background:var(--coral-soft);color:var(--coral)}
 .chunk.team{background:var(--mustard-soft);color:#b97a1e}
 @media (prefers-color-scheme: dark){.chunk.team{color:var(--mustard)}}
+.chunk.silent{background:transparent;color:var(--ink2);border:2px dashed var(--line);opacity:.75}
 .chunk.lit{background:var(--teal);color:#fff;transform:translateY(-4px)}
 .sounds{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
 .sounds span{
@@ -284,7 +287,7 @@ body.hide-zh .story-line .zh{display:none}
 <main>
   <div class="speedbar" role="group" aria-label="發音速度">
     <span class="label">發音速度</span>
-    <span class="hint">年輕男聲・每一句都能變速</span>
+    <span class="hint">溫暖女聲・每一句都能變速</span>
     <div class="seg" id="speedSeg">
       <button type="button" data-speed="0.65" aria-pressed="false">慢速</button>
       <button type="button" data-speed="1" aria-pressed="true">正常</button>
@@ -354,7 +357,7 @@ body.hide-zh .story-line .zh{display:none}
       <div class="sec-num">2</div>
       <div>
         <h2>單字怎麼念 <span class="en">Sound It Out</span></h2>
-        <p>英文的字母是聲音的密碼。不要背拼法，先聽聲音：一個音、一個音，再滑在一起唸出來。紅色是母音，黃色是「字母團隊」——兩個字母牽手，只發一個音。</p>
+        <p>不用背音標，照自然發音把字母的聲音拼起來：一個音、一個音，再滑在一起唸出來。點任何一個字母組，就從那個聲音開始拼；顏色跟著聲音走，慢速快速都對得上。紅色是母音，黃色是「字母團隊」——兩個字母牽手，只發一個音。</p>
       </div>
     </div>
     <div class="words" id="wordGrid"></div>
@@ -467,7 +470,7 @@ body.hide-zh .story-line .zh{display:none}
 
   <div class="parent-note">
     <h3>給小熊媽媽：為什麼這樣排</h3>
-    <p>這張卡照 <b>Science of Reading（閱讀科學）</b>的順序設計：<b>①大量聽力輸入</b>先建立語感和詞彙連結，故事用重複句型讓孩子「聽得懂」；<b>②音素覺識＋字母—聲音對應</b>把單字拆成聲音再拼讀（blending），而不是死背拼字；<b>③一個高頻句型</b>把單字放進真實句子；<b>④替換練習</b>讓孩子在安全框架裡自己產出。唸的時候不用逐句翻譯，卡住時點發音、切慢速就好。</p>
+    <p>這張卡照 <b>Science of Reading（閱讀科學）</b>的順序設計：<b>①大量聽力輸入</b>先建立語感和詞彙連結，故事用重複句型讓孩子「聽得懂」；<b>②音素覺識＋字母—聲音對應</b>用自然發音把單字拆成聲音再拼讀（blending），不背音標、不死背拼字；<b>③一個高頻句型</b>把單字放進真實句子；<b>④替換練習</b>讓孩子在安全框架裡自己產出。唸的時候不用逐句翻譯，卡住時點發音、切慢速就好。</p>
   </div>
 
   <div class="finale">
@@ -483,35 +486,35 @@ body.hide-zh .story-line .zh{display:none}
 <script>
 var ACTIONS=[
  {key:"wake", word:"wake", chant:"Wake up!", zh:"起床", phrase:"wake up", sentenceZh:"該起床了。",
-  chunks:[["w",""],["a","vowel"],["k",""],["e","team"]], sounds:["/w/","/eɪ/","/k/"],
+  chunks:[["w",""],["a","vowel"],["k",""],["e","silent"]], phonics:["w","ay","k"], times:[0,0.77,1.28,1.85],
   tip:"結尾的 <b>e 不出聲</b>，它像魔法棒，讓 a 唸出自己的名字「欸」。",
   icon:'<circle cx="12" cy="14" r="4"/><path d="M12 6V4M5.6 8.6 4.2 7.2M18.4 8.6l1.4-1.4M3 19h18"/>'},
  {key:"brush", word:"brush", chant:"Brush!", zh:"刷牙", phrase:"brush my teeth", sentenceZh:"該刷牙了。",
-  chunks:[["br",""],["u","vowel"],["sh","team"]], sounds:["/br/","/ʌ/","/ʃ/"],
+  chunks:[["br",""],["u","vowel"],["sh","team"]], phonics:["br","uh","sh"], times:[0,0.92,1.45,2.18],
   tip:"<b>sh 牽手</b>發「噓——」的音；u 是短短的「啊」。",
   icon:'<path d="M14 3v7M10 3v7M10 10h4M12 10v4a3 3 0 0 1-3 3H7a2 2 0 0 0-2 2v2h7v-2a2 2 0 0 0-2-2"/>'},
  {key:"eat", word:"eat", chant:"Eat!", zh:"吃早餐", phrase:"eat breakfast", sentenceZh:"該吃早餐了。",
-  chunks:[["ea","team"],["t",""]], sounds:["/iː/","/t/"],
+  chunks:[["ea","team"],["t",""]], phonics:["ee","t"], times:[0,0.99,2.13],
   tip:"<b>ea 字母團隊</b>唸長長的「衣」，只有兩個聲音喔。",
   icon:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2"/>'},
  {key:"play", word:"play", chant:"Play!", zh:"出去玩", phrase:"play outside", sentenceZh:"該出去玩了。",
-  chunks:[["pl",""],["ay","team"]], sounds:["/pl/","/eɪ/"],
+  chunks:[["pl",""],["ay","team"]], phonics:["pl","ay"], times:[0,0.99,1.90],
   tip:"<b>ay 在字尾</b>唸「欸」，跟 wake 的魔法 e 是同一個聲音。",
   icon:'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5c2.5 2.8 2.5 14.2 0 17M3.8 9h16.4M3.8 15h16.4"/>'},
  {key:"help", word:"help", chant:"Help!", zh:"幫忙", phrase:"help Mom", sentenceZh:"該幫媽媽的忙了。",
-  chunks:[["h",""],["e","vowel"],["l",""],["p",""]], sounds:["/h/","/e/","/l/","/p/"],
+  chunks:[["h",""],["e","vowel"],["l",""],["p",""]], phonics:["h","eh","l","p"], times:[0,0.85,1.51,2.05,2.90],
   tip:"四個字母、四個聲音，<b>每個字母都乖乖出聲</b>，最好拼的一個。",
   icon:'<path d="M12 20s-7-4.3-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 11C19 15.7 12 20 12 20z"/>'},
  {key:"read", word:"read", chant:"Read!", zh:"看故事書", phrase:"read a story", sentenceZh:"該看故事書了。",
-  chunks:[["r",""],["ea","team"],["d",""]], sounds:["/r/","/iː/","/d/"],
+  chunks:[["r",""],["ea","team"],["d",""]], phonics:["r","ee","d"], times:[0,0.79,1.34,2.19],
   tip:"又是 <b>ea 團隊</b>唸「衣」——跟 eat 一模一樣，認出來了嗎？",
   icon:'<path d="M12 6c-2-1.6-4.8-2-8-2v14c3.2 0 6 .4 8 2 2-1.6 4.8-2 8-2V4c-3.2 0-6 .4-8 2zM12 6v14"/>'},
  {key:"bath", word:"bath", chant:"Bath!", zh:"洗澡", phrase:"take a bath", sentenceZh:"該洗澡了。",
-  chunks:[["b",""],["a","vowel"],["th","team"]], sounds:["/b/","/æ/","/θ/"],
+  chunks:[["b",""],["a","vowel"],["th","team"]], phonics:["b","a","th"], times:[0,0.89,1.78,2.50],
   tip:"<b>th</b> 要把舌尖輕放在牙齒中間吹氣；a 是張大嘴的「ㄚ」。",
   icon:'<path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-2zM6 12V6a2 2 0 0 1 4 0"/>'},
  {key:"sleep", word:"sleep", chant:"Sleep!", zh:"睡覺", phrase:"sleep", sentenceZh:"該睡覺了。",
-  chunks:[["sl",""],["ee","team"],["p",""]], sounds:["/sl/","/iː/","/p/"],
+  chunks:[["s",""],["l",""],["ee","team"],["p",""]], phonics:["s","l","ee","p"], times:[0,0.79,1.44,1.91,2.44],
   tip:"<b>ee 團隊</b>也唸「衣」，跟 ea 是好朋友，同一個聲音兩種寫法。",
   icon:'<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/>'}
 ];
@@ -528,52 +531,55 @@ var STORY=[
  ["Wake up, brush, eat, play, help, read, bath, sleep. <b>That is Leo's day!</b>","起床、刷牙、吃飯、玩耍、幫忙、看書、洗澡、睡覺。這就是 Leo 的一天！"]
 ];
 
-/* audio engine: one clip at a time, shared speed */
+/* audio engine: one clip at a time, shared speed.
+   Highlight callbacks read audio.currentTime (media time), so they stay
+   in sync at any playback speed. */
 var speed=1, audio=new Audio(), currentEl=null, queue=[], queueEls=[];
+var rafId=null, tickFn=null, clipToken=0, litClear=null;
 audio.preload="auto";
 function stopMark(){ if(currentEl){currentEl.classList.remove("playing","now"); currentEl=null;} }
-function play(name, el, done){
+function stopTick(){ if(rafId){cancelAnimationFrame(rafId); rafId=null;} tickFn=null; }
+function runTick(){
+  if(!tickFn) return;
+  tickFn(audio.currentTime);
+  rafId=requestAnimationFrame(runTick);
+}
+function play(name, el, opts){
   queue=[]; queueEls=[];
-  startClip(name, el, done);
+  startClip(name, el, null, opts);
 }
-function clipText(name){
-  if(name==="chant") return "Wake up! Brush! Eat! Play! Help! Read! Bath! Sleep!";
-  if(/^s\d+$/.test(name)){ var line=STORY[parseInt(name.slice(1),10)-1]; return line?line[0].replace(/<[^>]+>/g,""):""; }
-  var a=null; ACTIONS.forEach(function(x){ if(name==="w_"+x.key||name==="b_"+x.key||name==="p_"+x.key) a=x; });
-  if(!a) return name;
-  if(name.indexOf("p_")===0) return "It's time to "+a.phrase+".";
-  if(name.indexOf("b_")===0) return a.chunks.map(function(c){return c[0];}).join(" - ")+". "+a.word+".";
-  return a.word+".";
-}
-function maleVoice(){
-  try{
-    var vs=speechSynthesis.getVoices().filter(function(v){return /^en/i.test(v.lang);});
-    var pref=["Aaron","Alex","Daniel","Fred","Tom","Google US English","Microsoft Guy","Microsoft Christopher"];
-    for(var i=0;i<pref.length;i++){ for(var j=0;j<vs.length;j++){ if(vs[j].name.indexOf(pref[i])>=0) return vs[j]; } }
-    return vs[0]||null;
-  }catch(e){ return null; }
-}
-function startClip(name, el, done){
-  stopMark();
+function startClip(name, el, done, opts){
+  opts=opts||{};
+  var token=++clipToken;
+  stopMark(); stopTick();
+  if(litClear){ litClear(); litClear=null; }
+  audio.pause();
+  audio.src="assets/audio/"+name+".mp3";
+  audio.playbackRate=speed;
+  audio.preservesPitch=true;
   if(el){ currentEl=el; el.classList.add(el.classList.contains("story-line")?"now":"playing"); }
-  function next(){
-    stopMark();
+  if(opts.startAt){
+    var seek=function(){ try{ audio.currentTime=opts.startAt; }catch(e){} };
+    if(audio.readyState>=1){ seek(); }
+    else{ audio.addEventListener("loadedmetadata",seek,{once:true}); }
+  }
+  if(opts.onTick){ tickFn=opts.onTick; rafId=requestAnimationFrame(runTick); }
+  audio.onended=function(){
+    if(token!==clipToken) return;
+    stopMark(); stopTick();
+    if(opts.onEnd){ opts.onEnd(token); }
     if(queue.length){ startClip(queue.shift(), queueEls.shift(), done); }
     else if(done){ done(); }
-  }
-  try{
-    var u=new SpeechSynthesisUtterance(clipText(name));
-    u.lang="en-US"; u.rate=Math.max(0.5,Math.min(1.4,speed*0.95));
-    var v=maleVoice(); if(v) u.voice=v;
-    u.onend=next; u.onerror=next;
-    speechSynthesis.cancel(); speechSynthesis.speak(u);
-  }catch(e){ next(); }
+  };
+  var p=audio.play();
+  if(p&&p.catch){ p.catch(function(){ if(token===clipToken){ stopMark(); stopTick(); } }); }
 }
 document.getElementById("speedSeg").addEventListener("click",function(e){
   var btn=e.target.closest("button[data-speed]"); if(!btn) return;
   speed=parseFloat(btn.getAttribute("data-speed"));
   var btns=this.querySelectorAll("button");
   for(var i=0;i<btns.length;i++){ btns[i].setAttribute("aria-pressed", btns[i]===btn ? "true":"false"); }
+  if(!audio.paused){ audio.playbackRate=speed; }
 });
 document.addEventListener("click",function(e){
   var t=e.target.closest("[data-audio]");
@@ -618,32 +624,46 @@ var wordGrid=document.getElementById("wordGrid");
 ACTIONS.forEach(function(a){
   var card=document.createElement("article");
   card.className="word";
-  var chunks=a.chunks.map(function(c){return '<span class="chunk '+c[1]+'">'+c[0]+'</span>';}).join("");
-  var sounds=a.sounds.map(function(s){return "<span>"+s+"</span>";}).join("");
+  var chunks=a.chunks.map(function(c,i){
+    var label=c[1]==="silent"
+      ? c[0]+" 不出聲，點了聽整個字 "+a.word
+      : "從 "+a.phonics[i]+" 的聲音開始拼 "+a.word;
+    return '<button type="button" class="chunk '+c[1]+'" aria-label="'+label+'">'+c[0]+'</button>';
+  }).join("");
+  var phonics=a.phonics.map(function(s){return "<span>"+s+"</span>";}).join("");
   card.innerHTML=
     '<div class="top"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+a.icon+'</svg></span>'+
-    '<span class="meaning">'+a.zh+'<small>'+a.chunks.length+' 個聲音組・'+a.sounds.length+' 個音</small></span></div>'+
-    '<div class="chunks">'+chunks+'</div><div class="sounds">'+sounds+'</div>'+
+    '<span class="meaning">'+a.zh+'<small>自然發音・'+a.phonics.length+' 個聲音拼起來</small></span></div>'+
+    '<div class="chunks">'+chunks+'</div><div class="sounds" aria-hidden="true">'+phonics+'</div>'+
     '<p class="tip">'+a.tip+'</p>'+
-    '<div class="btns"><button type="button" class="btn solid blend">拆開拼一拼</button>'+
+    '<div class="btns"><button type="button" class="btn solid blend">自然發音拼一拼</button>'+
     '<button type="button" class="btn ghost whole">聽整個字</button></div>';
   var chunkEls=card.querySelectorAll(".chunk");
-  card.querySelector(".blend").addEventListener("click",function(){
-    var btn=this;
-    play("b_"+a.key,btn);
-    var step=Math.max(280,560/speed);
-    chunkEls.forEach(function(c){c.classList.remove("lit");});
-    chunkEls.forEach(function(c,i){
-      setTimeout(function(){
-        chunkEls.forEach(function(x){x.classList.remove("lit");});
-        c.classList.add("lit");
-      }, i*step+150);
+  function clearLit(){ chunkEls.forEach(function(c){c.classList.remove("lit");}); }
+  /* times[] holds each sound's real start in the clip (last = whole word);
+     the lit chunk follows audio.currentTime, so slow/fast stay in sync. */
+  function playBlend(el, fromSeg){
+    clearLit();
+    litClear=clearLit;
+    play("b_"+a.key, el, {
+      startAt: fromSeg ? a.times[fromSeg] : 0,
+      onTick:function(t){
+        var seg=0;
+        for(var i=0;i<a.times.length;i++){ if(t>=a.times[i]-0.03) seg=i; }
+        chunkEls.forEach(function(c,i){
+          var on = seg===a.times.length-1 ? true : i===seg;
+          c.classList.toggle("lit", on);
+        });
+      },
+      onEnd:function(token){
+        setTimeout(function(){ if(token===clipToken){ clearLit(); litClear=null; } },700);
+      }
     });
-    setTimeout(function(){ chunkEls.forEach(function(c){c.classList.add("lit");}); },
-      chunkEls.length*step+250);
-    setTimeout(function(){ chunkEls.forEach(function(c){c.classList.remove("lit");}); },
-      chunkEls.length*step+1400);
+  }
+  chunkEls.forEach(function(c,i){
+    c.addEventListener("click",function(){ playBlend(c, Math.min(i,a.times.length-1)); });
   });
+  card.querySelector(".blend").addEventListener("click",function(){ playBlend(this,0); });
   card.querySelector(".whole").addEventListener("click",function(){ play("w_"+a.key,this); });
   wordGrid.appendChild(card);
 });
