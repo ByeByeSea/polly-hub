@@ -515,12 +515,10 @@ var wordsEl=document.getElementById('words'),current=null;
 words.forEach(function(w){
   var b=document.createElement('button');b.className='word';
   b.innerHTML='<span class="spk">🔊</span><span class="en">'+w[0]+'</span><span class="zh">'+w[1]+'</span>';
-  var au=new Audio('assets/'+w[2]);au.preload='none';
   b.addEventListener('click',function(){
-    if(current&&current!==au){current.pause();current.currentTime=0;}
     document.querySelectorAll('.word').forEach(function(x){x.classList.remove('playing');});
-    current=au;au.currentTime=0;au.play();b.classList.add('playing');
-    au.onended=function(){b.classList.remove('playing');};
+    b.classList.add('playing');
+    try{var u=new SpeechSynthesisUtterance(w[0]);u.lang='en-US';u.rate=0.9;u.onend=function(){b.classList.remove('playing');};speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){b.classList.remove('playing');}
   });
   wordsEl.appendChild(b);
 });
