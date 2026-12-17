@@ -300,11 +300,11 @@ figcaption{font-size:15px;color:var(--muted);margin-top:8px;line-height:1.6}
     ["island","島"],["flying fish","飛魚"],["tuna","鮪魚"]
   ];
   var wbox=document.getElementById("words");
+  var player=new Audio();
   function speak(text){
-    try{
-      var u=new SpeechSynthesisUtterance(text);
-      u.lang="en-US"; u.rate=0.82;
-      speechSynthesis.cancel(); speechSynthesis.speak(u);
+    try{ player.pause();
+      player.src='words-audio/'+text.toLowerCase().replace(/\s+/g,'-')+'.mp3';
+      var p=player.play(); if(p&&p.catch)p.catch(function(){});
     }catch(e){}
   }
   words.forEach(function(w){

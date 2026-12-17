@@ -320,10 +320,11 @@
     ['island','島嶼','/ˈaɪlənd/'],['dark','黑暗的','/dɑːrk/'],['explore','探索','/ɪkˈsplɔːr/']
   ];
   var wrap=document.getElementById('words');
+  var player=new Audio();
   function speak(text){
-    try{
-      var u=new SpeechSynthesisUtterance(text); u.lang='en-US'; u.rate=0.85;
-      speechSynthesis.cancel(); speechSynthesis.speak(u);
+    try{ player.pause();
+      player.src='words-audio/'+text.toLowerCase().replace(/\s+/g,'-')+'.mp3';
+      var p=player.play(); if(p&&p.catch)p.catch(function(){});
     }catch(e){}
   }
   words.forEach(function(w){

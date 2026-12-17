@@ -625,11 +625,9 @@ document.getElementById('projReadout').innerHTML=PROJ_INFO.mercator;
 /* ---------- English words ---------- */
 document.getElementById('words').addEventListener('click',function(e){
   var btn=e.target.closest('button');if(!btn)return;
-  try{
-    var u=new SpeechSynthesisUtterance(btn.dataset.say);
-    u.lang='en-US';u.rate=0.85;
-    speechSynthesis.cancel();speechSynthesis.speak(u);
-  }catch(err){}
+  try{ var a=window._wp||(window._wp=new Audio()); a.pause();
+    a.src='words-audio/'+btn.dataset.say.toLowerCase().replace(/\s+/g,'-')+'.mp3';
+    var p=a.play(); if(p&&p.catch)p.catch(function(){}); }catch(err){}
 });
 
 /* ---------- Quiz ---------- */

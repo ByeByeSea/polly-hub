@@ -425,7 +425,7 @@ words.forEach(function(w){
   b.addEventListener('click',function(){
     document.querySelectorAll('.word').forEach(function(x){x.classList.remove('playing');});
     b.classList.add('playing');
-    try{var u=new SpeechSynthesisUtterance(w[0]);u.lang='en-US';u.rate=0.9;u.onend=function(){b.classList.remove('playing');};speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){b.classList.remove('playing');}
+    try{var a=window._wp||(window._wp=new Audio());a.pause();a.src='words-audio/'+w[0]+'.mp3';a.onended=function(){b.classList.remove('playing');};var p=a.play();if(p&&p.catch)p.catch(function(){b.classList.remove('playing');});}catch(e){b.classList.remove('playing');}
   });
   wordsEl.appendChild(b);
 });

@@ -402,10 +402,9 @@ svg.diagram{width:100%;height:auto;display:block}
   document.querySelectorAll('#words .word').forEach(function(w){
     w.addEventListener('click',function(){
       w.querySelector('.m').textContent=w.dataset.m;
-      try{
-        var u=new SpeechSynthesisUtterance(w.querySelector('.w').textContent);
-        u.lang='en-US'; u.rate=0.85; speechSynthesis.cancel(); speechSynthesis.speak(u);
-      }catch(e){}
+      try{ var a=window._wp||(window._wp=new Audio()); a.pause();
+        a.src='words-audio/'+w.querySelector('.w').textContent.trim().toLowerCase().replace(/\s+/g,'-')+'.mp3';
+        var p=a.play(); if(p&&p.catch)p.catch(function(){}); }catch(e){}
     });
   });
 

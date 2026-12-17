@@ -608,12 +608,23 @@ footer .en{font-weight:800;color:var(--teal);font-size:1.1rem}
 
   document.getElementById("speakMine").addEventListener("click", function(){
     stopAll();
-    if (!window.speechSynthesis) return;
-    var u = new SpeechSynthesisUtterance(introText());
-    u.lang = "en-US"; u.rate = 0.85;
-    var voices = speechSynthesis.getVoices().filter(function(v){ return /^en/i.test(v.lang); });
-    if (voices.length) u.voice = voices[0];
-    speechSynthesis.speak(u);
+    var name = currentName();
+    var known = NAMES.indexOf(name) >= 0;
+    var segs = [];
+    segs.push(known ? "intro-audio/name-" + name.toLowerCase() + ".mp3" : "intro-audio/name-custom.mp3");
+    segs.push("intro-audio/age-" + state.age + ".mp3");
+    segs.push("intro-audio/from-" + state.from.en.toLowerCase() + ".mp3");
+    segs.push("intro-audio/like-" + state.like.en.replace(/\s+/g, "-") + ".mp3");
+    if (known) segs.push("intro-audio/end.mp3");
+    var i = 0;
+    function nextSeg(){
+      if (i >= segs.length) { clearPlaying(); return; }
+      player.src = segs[i++];
+      var p = player.play();
+      if (p && p.catch) p.catch(function(){ nextSeg(); });
+    }
+    player.onended = nextSeg;
+    nextSeg();
   });
   document.getElementById("randomMine").addEventListener("click", function(){
     function pick(arr){ return arr[Math.floor(Math.random() * arr.length)]; }

@@ -395,12 +395,13 @@
     });
   });
 
+  var fracPlayer=new Audio();
   document.getElementById('speakBtn').addEventListener('click',function(){
-    if(!('speechSynthesis' in window)) return;
-    speechSynthesis.cancel();
-    var u=new SpeechSynthesisUtterance(sayEn.textContent);
-    u.lang='en-US'; u.rate=0.85;
-    speechSynthesis.speak(u);
+    var n=count();
+    var f=n===0?'none':(n===den?'whole':'frac-'+n+'-'+den);
+    fracPlayer.pause();
+    fracPlayer.src='fraction-audio/'+f+'.mp3';
+    var p=fracPlayer.play(); if(p&&p.catch)p.catch(function(){});
   });
 
   draw(); update();
