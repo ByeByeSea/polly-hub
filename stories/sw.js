@@ -1,6 +1,6 @@
 // 小故事卡 service worker
 // 新增故事卡時：把新檔案加進 ASSETS，並把 CACHE 版本號 +1。
-const CACHE = 'stories-v10';
+const CACHE = 'stories-v11';
 const ASSETS = [
   './',
   './index.html',
@@ -46,7 +46,42 @@ const ASSETS = [
   './fraction-pizza.html',
   './symmetry.html',
   './first-aid.html',
-  './leos-day-english.html'
+  './leos-day-english.html',
+  './leos-day-audio/b_bath.mp3',
+  './leos-day-audio/b_brush.mp3',
+  './leos-day-audio/b_eat.mp3',
+  './leos-day-audio/b_help.mp3',
+  './leos-day-audio/b_play.mp3',
+  './leos-day-audio/b_read.mp3',
+  './leos-day-audio/b_sleep.mp3',
+  './leos-day-audio/b_wake.mp3',
+  './leos-day-audio/chant.mp3',
+  './leos-day-audio/p_bath.mp3',
+  './leos-day-audio/p_brush.mp3',
+  './leos-day-audio/p_eat.mp3',
+  './leos-day-audio/p_help.mp3',
+  './leos-day-audio/p_play.mp3',
+  './leos-day-audio/p_read.mp3',
+  './leos-day-audio/p_sleep.mp3',
+  './leos-day-audio/p_wake.mp3',
+  './leos-day-audio/s1.mp3',
+  './leos-day-audio/s10.mp3',
+  './leos-day-audio/s2.mp3',
+  './leos-day-audio/s3.mp3',
+  './leos-day-audio/s4.mp3',
+  './leos-day-audio/s5.mp3',
+  './leos-day-audio/s6.mp3',
+  './leos-day-audio/s7.mp3',
+  './leos-day-audio/s8.mp3',
+  './leos-day-audio/s9.mp3',
+  './leos-day-audio/w_bath.mp3',
+  './leos-day-audio/w_brush.mp3',
+  './leos-day-audio/w_eat.mp3',
+  './leos-day-audio/w_help.mp3',
+  './leos-day-audio/w_play.mp3',
+  './leos-day-audio/w_read.mp3',
+  './leos-day-audio/w_sleep.mp3',
+  './leos-day-audio/w_wake.mp3'
 ];
 
 self.addEventListener('install', (event) => {
