@@ -7,6 +7,16 @@
 
 | 檔案 | 標題 | 日期 |
 | --- | --- | --- |
+| `see-doctor.html` | 用英文看醫生 |
+| `take-mrt.html` | 用英文搭捷運 |
+| `zoo.html` | 用英文逛動物園 |
+| `birthday-party.html` | 用英文過生日派對 |
+| `weather.html` | 用英文聊天氣 |
+| `snowman.html` | 用英文堆雪人 |
+| `buy-fruit.html` | 用英文在超市買水果 |
+| `phone-call.html` | 用英文打電話 |
+| `ask-time.html` | 用英文問時間 |
+| `swimming-pool.html` | 用英文去游泳池 |
 | `buy-gift.html` | 用英文買一份禮物 |
 | `ask-directions.html` | 用英文問路：廁所在哪裡？ |
 | `borrow-things.html` | 在學校用英文借東西 |
