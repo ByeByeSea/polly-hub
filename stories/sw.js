@@ -1,6 +1,6 @@
 // 小故事卡 service worker
 // 新增故事卡時：把新檔案加進 ASSETS，並把 CACHE 版本號 +1。
-const CACHE = 'stories-v21-privacy';
+const CACHE = 'stories-v22-privacy';
 const ASSETS = [
   './',
   './index.html',
@@ -247,7 +247,7 @@ const ASSETS = [
   './word-travelers-audio/tea.mp3',
   './orange-audio/apron.mp3',
   './orange-audio/orange.mp3',
-  './orange-audio/umpire.mp3'
+  './orange-audio/umpire.mp3',
   './convenience-store.html',
   './ice-cream-shop.html',
   './mcdonalds.html',
@@ -267,7 +267,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith("stories-") && k !== CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
