@@ -444,7 +444,7 @@
       '<span class="zh-name">' + f.zh + '</span>' +
       '<span class="hear">▶ 聽聽看</span></span>';
     b.addEventListener("click", function(){
-      speakEn(f.en);
+      play('order-food-audio/w_' + f.id + '.mp3', null);
       b.classList.add("heard");
     });
     wordsEl.appendChild(b);
@@ -505,8 +505,8 @@
         lockChoices();
         var f = items.filter(function(x){ return x.id === btn.getAttribute("data-food"); })[0];
         order.push(f);
-        sayMine(f.say, f.sayZh, null);
-        speakEn(f.say);
+        sayMine(f.say, f.sayZh, 'order-food-audio/say_' + f.id + '.mp3');
+        play('order-food-audio/say_' + f.id + '.mp3', null);
         next(f);
       });
     });

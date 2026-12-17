@@ -1,6 +1,6 @@
 // 小故事卡 service worker
 // 新增故事卡時：把新檔案加進 ASSETS，並把 CACHE 版本號 +1。
-const CACHE = 'stories-v13';
+const CACHE = 'stories-v14';
 const ASSETS = [
   './',
   './index.html',
@@ -44,6 +44,22 @@ const ASSETS = [
   './fraction-pizza.html',
   './symmetry.html',
   './first-aid.html',
+  './order-food-audio/say_cake.mp3',
+  './order-food-audio/say_hamburger.mp3',
+  './order-food-audio/say_juice.mp3',
+  './order-food-audio/say_milk.mp3',
+  './order-food-audio/say_pizza.mp3',
+  './order-food-audio/say_salad.mp3',
+  './order-food-audio/say_soup.mp3',
+  './order-food-audio/say_water.mp3',
+  './order-food-audio/w_cake.mp3',
+  './order-food-audio/w_hamburger.mp3',
+  './order-food-audio/w_juice.mp3',
+  './order-food-audio/w_milk.mp3',
+  './order-food-audio/w_pizza.mp3',
+  './order-food-audio/w_salad.mp3',
+  './order-food-audio/w_soup.mp3',
+  './order-food-audio/w_water.mp3',
   './word-travelers-audio/chocolate.mp3',
   './word-travelers-audio/coffee.mp3',
   './word-travelers-audio/emoji.mp3',
