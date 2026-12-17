@@ -7,6 +7,7 @@
 
 | 檔案 | 標題 | 日期 |
 | --- | --- | --- |
+| `winter-solstice.html` | 把太陽吃回來（冬至湯圓） |
 | `hope-diamond.html` | 一顆坐郵車旅行的藍色鑽石（希望之鑽） | 2026-12-16 |
 | `christmas-truce.html` | 平安夜，敵人唱起同一首歌（聖誕休戰） | 2026-12-17 |
 | `meshtastic.html` | 沒訊號，也能傳話（Meshtastic） | 2026-12-17 |
