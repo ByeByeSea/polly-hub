@@ -47,8 +47,6 @@
 | `fraction-pizza.html` | 披薩切一切，分數跑出來 | 2026-12-17 |
 | `symmetry.html` | 世界是對稱的嗎？ | 2026-12-17 |
 | `first-aid.html` | 流鼻血、燙傷怎麼辦？ | 2026-12-17 |
-| `winter-solstice.html` | 把太陽吃回來 | 2026-12-17 |
-| `my-day-english.html` | 跟著小熊波波過一天 | 2026-12-17 |
 
 ## 新增一張故事卡時
 

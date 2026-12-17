@@ -1,6 +1,6 @@
 // 小故事卡 service worker
 // 新增故事卡時：把新檔案加進 ASSETS，並把 CACHE 版本號 +1。
-const CACHE = 'stories-v7';
+const CACHE = 'stories-v8';
 const ASSETS = [
   './',
   './index.html',
@@ -45,9 +45,7 @@ const ASSETS = [
   './introduce-myself.html',
   './fraction-pizza.html',
   './symmetry.html',
-  './first-aid.html',
-  './winter-solstice.html',
-  './my-day-english.html'
+  './first-aid.html'
 ];
 
 self.addEventListener('install', (event) => {
