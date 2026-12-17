@@ -111,13 +111,24 @@ function panelRibaoKeep(){const q=$("#q").value,iss=$("#issueSel").value;panelRi
 /* 閱讀角落（含教育實驗室總整理） */
 let profile=localStorage.getItem("ydjl-profile")||"zai-zai";
 if(!["zai-zai","a-li"].includes(profile)) profile="zai-zai";
-let readSet=new Set(JSON.parse(localStorage.getItem("ydjl-read-"+profile)||"[]"));
+function readingKey(s){
+  if(!s)return "";
+  if(/^https?:\/\/(?:[\w-]+\.)*facebook\.com\/groups\//i.test(s)){
+    let a=2166136261,b=5381;
+    for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,16777619);b=Math.imul(b,33)^c;}
+    return "reading-"+(a>>>0).toString(36)+"-"+(b>>>0).toString(36);
+  }
+  return s;
+}
+function loadReading(){return new Set(JSON.parse(localStorage.getItem("ydjl-read-"+profile)||"[]").map(readingKey));}
+let readSet=loadReading();
 let browseAll=false;
 function yueduCard(p){
-  const done=readSet.has(p.url);
-  return `<a class="card" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><div style="flex:1">
-    <button class="read${done?" done":""}" data-url="${esc(p.url)}">${done?"✓ 已讀完":"我讀完了"}</button>
-    <h3>${esc(p.title)}</h3><div class="meta">${esc(p.date)}</div><div class="orig">🔗 看原文</div></div></a>`;
+  const id=p.id||readingKey(p.url), done=readSet.has(id);
+  const body=`<div style="flex:1">
+    <button class="read${done?" done":""}" data-url="${esc(id)}">${done?"✓ 已讀完":"我讀完了"}</button>
+    <h3>${esc(p.title)}</h3><div class="meta">${esc(p.date)}</div><div class="orig">${p.url?"🔗 看原文":"私人來源，不公開連結"}</div></div>`;
+  return p.url?`<a class="card" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${body}</a>`:`<div class="card">${body}</div>`;
 }
 function bindRead(){
   document.querySelectorAll(".read").forEach(b=>b.onclick=e=>{
@@ -147,7 +158,7 @@ function panelYuedu(){
   <div class="controls"><input type="search" id="q" placeholder="搜尋標題"><button class="dice" id="dice">🎲 抽一篇</button><button class="browse" id="browse">${browseAll?"看最新":"瀏覽全部"}</button></div>`;
   document.querySelectorAll(".profile").forEach(b=>b.onclick=()=>{
     profile=b.dataset.profile;localStorage.setItem("ydjl-profile",profile);
-    readSet=new Set(JSON.parse(localStorage.getItem("ydjl-read-"+profile)||"[]"));
+    readSet=loadReading();
     panelYuedu();
   });
   $("#q").oninput=renderYuedu;
