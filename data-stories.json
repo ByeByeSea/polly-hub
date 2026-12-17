@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "title": "用英文搭計程車",
+      "tag": "實用英文 · 計程車",
+      "date": "2026-12-17",
+      "summary": "To the hotel, please. 繫安全帶、看跳表付錢。",
+      "url": "stories/taxi.html"
+    },
+    {
+      "title": "用英文飯店入住",
+      "tag": "實用英文 · 飯店",
+      "date": "2026-12-17",
+      "summary": "We have a reservation. 選房型、拿房卡、問早餐。",
+      "url": "stories/hotel.html"
+    },
+    {
+      "title": "用英文逛歐洲市集",
+      "tag": "實用英文 · 歐洲市集",
+      "date": "2026-12-17",
+      "summary": "May I try the cheese, please? 試吃、買半公斤、算歐元。",
+      "url": "stories/europe-market.html"
+    },
+    {
       "title": "用英文買糖果巧克力",
       "tag": "實用英文 · 糖果店",
       "date": "2026-12-17",
