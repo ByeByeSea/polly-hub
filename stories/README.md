@@ -47,6 +47,7 @@
 | `fraction-pizza.html` | 披薩切一切，分數跑出來 | 2026-12-17 |
 | `symmetry.html` | 世界是對稱的嗎？ | 2026-12-17 |
 | `first-aid.html` | 流鼻血、燙傷怎麼辦？ | 2026-12-17 |
+| `leos-day-english.html` | 一天的生活 Leo's Day | 2026-12-17 |
 
 ## 新增一張故事卡時
 
