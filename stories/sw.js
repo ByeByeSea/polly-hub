@@ -1,6 +1,6 @@
 // 小故事卡 service worker
 // 新增故事卡時：把新檔案加進 ASSETS，並把 CACHE 版本號 +1。
-const CACHE = 'stories-v16';
+const CACHE = 'stories-v17';
 const ASSETS = [
   './',
   './index.html',
@@ -44,6 +44,9 @@ const ASSETS = [
   './fraction-pizza.html',
   './symmetry.html',
   './first-aid.html',
+  './buy-gift.html',
+  './ask-directions.html',
+  './borrow-things.html',
   './winter-solstice.html',
   './words-audio/winter-solstice.mp3',
   './words-audio/tangyuan.mp3',

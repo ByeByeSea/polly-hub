@@ -7,6 +7,9 @@
 
 | 檔案 | 標題 | 日期 |
 | --- | --- | --- |
+| `buy-gift.html` | 用英文買一份禮物 |
+| `ask-directions.html` | 用英文問路：廁所在哪裡？ |
+| `borrow-things.html` | 在學校用英文借東西 |
 | `winter-solstice.html` | 把太陽吃回來（冬至湯圓） |
 | `hope-diamond.html` | 一顆坐郵車旅行的藍色鑽石（希望之鑽） | 2026-12-16 |
 | `christmas-truce.html` | 平安夜，敵人唱起同一首歌（聖誕休戰） | 2026-12-17 |
