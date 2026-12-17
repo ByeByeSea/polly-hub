@@ -1,6 +1,146 @@
 {
   "items": [
     {
+      "title": "太空寶寶回不了家？",
+      "tag": "太空 · 回家路線",
+      "date": "2026-12-17",
+      "summary": "幫太空船選燃料、食物，找路回家。",
+      "url": "stories/space-baby.html"
+    },
+    {
+      "title": "水彩自己跑起來",
+      "tag": "藝術 · 顏料流動",
+      "date": "2026-12-17",
+      "summary": "顏料在水裡擴散，像自己會走路。",
+      "url": "stories/watercolor.html"
+    },
+    {
+      "title": "怎樣才不會沉下去？",
+      "tag": "物理 · 浮力",
+      "date": "2026-12-17",
+      "summary": "形狀和重量，誰決定沉浮？",
+      "url": "stories/buoyancy.html"
+    },
+    {
+      "title": "一顆荔枝的千里快遞",
+      "tag": "歷史 · 古代物流",
+      "date": "2026-12-17",
+      "summary": "沒有冰箱，荔枝怎麼跑千里？",
+      "url": "stories/lychee-express.html"
+    },
+    {
+      "title": "肚子裡的小小郵差",
+      "tag": "身體 · 腸道菌",
+      "date": "2026-12-17",
+      "summary": "肚子裡的細菌會寫信給大腦。",
+      "url": "stories/gut-postman.html"
+    },
+    {
+      "title": "石頭裡藏著彩虹",
+      "tag": "礦物 · 晶體",
+      "date": "2026-12-17",
+      "summary": "礦石的顏色和形狀藏著秘密。",
+      "url": "stories/rainbow-stone.html"
+    },
+    {
+      "title": "四百年前的台灣市集",
+      "tag": "歷史 · 熱蘭遮",
+      "date": "2026-12-17",
+      "summary": "四百年前台灣市集賣什麼？",
+      "url": "stories/taiwan-market-400.html"
+    },
+    {
+      "title": "喉嚨會吹泡泡的蜥蜴",
+      "tag": "動物 · 氣泡蜥蜴",
+      "date": "2026-12-17",
+      "summary": "吹泡泡是在說話、警告還是呼吸？",
+      "url": "stories/bubble-lizard.html"
+    },
+    {
+      "title": "牛奶裡的建築工人",
+      "tag": "微生物 · 優格",
+      "date": "2026-12-17",
+      "summary": "小小細菌把牛奶變成優格。",
+      "url": "stories/yogurt-workers.html"
+    },
+    {
+      "title": "海底也有一整排山",
+      "tag": "地理 · 海底地形",
+      "date": "2026-12-17",
+      "summary": "把海水拉開，海底原來不平。",
+      "url": "stories/undersea-mountains.html"
+    },
+    {
+      "title": "貓咪的小小門牙",
+      "tag": "動物 · 牙齒",
+      "date": "2026-12-17",
+      "summary": "每種牙齒都有自己的工作。",
+      "url": "stories/cat-teeth.html"
+    },
+    {
+      "title": "八歲魔方高手的秘密",
+      "tag": "數學 · 魔方",
+      "date": "2026-12-17",
+      "summary": "魔方轉動裡藏著圖案規律。",
+      "url": "stories/rubiks-kid.html"
+    },
+    {
+      "title": "洋蔥為什麼讓人哭？",
+      "tag": "生活化學",
+      "date": "2026-12-17",
+      "summary": "哪個防哭方法真的有效？",
+      "url": "stories/onion-tears.html"
+    },
+    {
+      "title": "果汁變成一顆顆小星球",
+      "tag": "分子料理",
+      "date": "2026-12-17",
+      "summary": "果汁滴進水裡變成小球球。",
+      "url": "stories/juice-planets.html"
+    },
+    {
+      "title": "橘子長出毛茸茸外套",
+      "tag": "微生物 · 黴菌",
+      "date": "2026-12-17",
+      "summary": "黴菌怎麼長大，食物還能吃嗎？",
+      "url": "stories/moldy-orange.html"
+    },
+    {
+      "title": "水壺裡的滑滑城市",
+      "tag": "微生物 · 生物膜",
+      "date": "2026-12-17",
+      "summary": "水壺滑滑的，是微生物的城市。",
+      "url": "stories/biofilm-city.html"
+    },
+    {
+      "title": "迷宮裡的數學捷徑",
+      "tag": "數學 · 迷宮",
+      "date": "2026-12-17",
+      "summary": "摸牆走42步，數字擴散只要30步。",
+      "url": "stories/maze-math.html"
+    },
+    {
+      "title": "把石頭切出星星光",
+      "tag": "工藝 · 寶石切割",
+      "date": "2026-12-17",
+      "summary": "切面角度決定寶石閃不閃。",
+      "url": "stories/gem-cutting.html"
+    },
+    {
+      "title": "草地上長出仙女圈",
+      "tag": "真菌 · 菌絲",
+      "date": "2026-12-17",
+      "summary": "地下的菌絲網絡長成一個圈。",
+      "url": "stories/fairy-ring.html"
+    },
+    {
+      "title": "鐵匠把火變成工具",
+      "tag": "工藝 · 鍛造",
+      "date": "2026-12-17",
+      "summary": "鐵燒紅、敲打、冷卻變工具。",
+      "url": "stories/blacksmith.html"
+    },
+    {
       "title": "用英文搭計程車",
       "tag": "實用英文 · 計程車",
       "date": "2026-12-17",
