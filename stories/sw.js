@@ -1,6 +1,6 @@
 // 小故事卡 service worker
 // 新增故事卡時：把新檔案加進 ASSETS，並把 CACHE 版本號 +1。
-const CACHE = 'stories-v24-english-pause';
+const CACHE = 'stories-v25-english-pause';
 const ASSETS = [
   './',
   './index.html',
@@ -101,6 +101,12 @@ const ASSETS = [
   './sound-waves.html',
   './seed-travel.html',
   './shadow-clock.html',
+  './dino-fossil-audio/ch1.mp3',
+  './dino-fossil-audio/ch2.mp3',
+  './dino-fossil-audio/ch3.mp3',
+  './dino-fossil-audio/ch4.mp3',
+  './dino-fossil-audio/ch5.mp3',
+  './dino-fossil-audio/ch6.mp3',
 ];
 
 self.addEventListener('install', (event) => {
