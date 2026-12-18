@@ -393,5 +393,17 @@ pickRow.addEventListener('click',function(e){
   pickFb.textContent=b.dataset.tip;
 });
 </script>
+<div id="listenBar" style="position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:9999;background:rgba(20,24,40,.92);color:#fff;border-radius:999px;padding:10px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 8px 30px rgba(0,0,0,.35);font-family:inherit">
+<button id="listenBtn" style="background:#ffb703;color:#222;border:none;border-radius:999px;padding:10px 20px;font-size:17px;font-weight:700;cursor:pointer">▶ 聽故事</button>
+<span id="listenInfo" style="font-size:14px;opacity:.9">四章連續播放</span>
+</div>
+<script>
+(function(){var ch=1,total=4,audio=new Audio(),playing=false;
+var btn=document.getElementById('listenBtn'),info=document.getElementById('listenInfo');
+function play(){audio.src='cute-craft-audio/ch'+ch+'.mp3';audio.play();playing=true;btn.textContent='⏸ 暫停';info.textContent='第 '+ch+' / '+total+' 章';}
+btn.onclick=function(){if(!playing){if(audio.src&&audio.currentTime>0&&!audio.ended){audio.play();playing=true;btn.textContent='⏸ 暫停';}else play();}else{audio.pause();playing=false;btn.textContent='▶ 繼續聽';}};
+audio.onended=function(){if(ch<total){ch++;play();}else{playing=false;ch=1;btn.textContent='▶ 再聽一次';info.textContent='聽完了';}};
+})();
+</script>
 </body>
 </html>
