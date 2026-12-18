@@ -434,5 +434,17 @@ cur=btn;audio.src=btn.getAttribute('data-src');audio.play();btn.textContent='⏸
 audio.addEventListener('ended',function(){if(cur){cur.textContent='▶ 再聽一次';}});
 })();
 </script>
+<script>
+(function(){var audio=new Audio(),cur=null;
+document.querySelectorAll('.listen-chapter-btn').forEach(function(btn){
+btn.addEventListener('click',function(){
+if(cur===btn&&!audio.paused){audio.pause();btn.textContent='▶ 繼續聽';return;}
+if(cur===btn&&audio.paused&&audio.currentTime>0){audio.play();btn.textContent='⏸ 暫停';return;}
+if(cur&&cur!==btn){cur.textContent='▶ 聽這一章';}
+cur=btn;audio.src=btn.getAttribute('data-src');audio.play();btn.textContent='⏸ 暫停';
+});});
+audio.addEventListener('ended',function(){if(cur){cur.textContent='▶ 再聽一次';}});
+})();
+</script>
 </body>
 </html>
