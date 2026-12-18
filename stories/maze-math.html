@@ -140,7 +140,7 @@ footer{color:var(--muted);font-size:.82rem;margin-top:36px;line-height:1.7}
   <div class="no">第二章</div>
   <h2>把迷宮變成點和線</h2><button class="listen-chapter-btn" data-src="maze-math-audio/ch2.mp3" style="display:inline-flex;align-items:center;gap:6px;margin:8px 0 4px;padding:9px 18px;border:none;border-radius:999px;background:#ffb703;color:#222;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);font-family:inherit">▶ 聽這一章</button>
   <p>數學家看迷宮的方法很特別：他們把每個路口和死路的盡頭，縮成一個<strong>點</strong>；把連接兩點的通道，畫成一條<strong>線</strong>。樹有多高、路有多彎，通通不重要——只剩下點和線。</p>
-  <p>這種圖叫做「圖」（graph），研究它的學問叫圖論。點一點下面的圓圈，看看每個點連到哪些鄰居。迷宮一旦變成點和線，問題就變成一句話：<strong>從起點到終點，經過最少條線的走法是哪一條？</strong></p>
+  <p>這種圖叫做「圖」（graph），研究它的學問叫圖論。點一點下面的圓圈，看看每個點連到哪些鄰居。迷宮一旦變成點和線，問題就變成一句話：<strong>從起點到終點，經過最少條線的走法是哪一條？每段一樣長時，這也就是距離最短的走？</strong></p>
   <div class="panel">
     <h3>點一點路口</h3>
     <p class="hint">橘色圓圈是路口，白線是通道。點一個路口，它連出去的路會亮起來。</p>
@@ -172,8 +172,8 @@ footer{color:var(--muted);font-size:.82rem;margin-top:36px;line-height:1.7}
 <section class="chapter">
   <div class="no">第三章</div>
   <h2>右手摸牆的老方法</h2><button class="listen-chapter-btn" data-src="maze-math-audio/ch3.mp3" style="display:inline-flex;align-items:center;gap:6px;margin:8px 0 4px;padding:9px 18px;border:none;border-radius:999px;background:#ffb703;color:#222;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);font-family:inherit">▶ 聽這一章</button>
-  <p>在還沒有地圖的時候，人們有一個笨但可靠的方法：<strong>右手一直摸著牆走</strong>。遇到路口就往右轉，走到死路就沿著牆退回來。只要迷宮的牆是連在一起的，這樣走遲早會走到出口——因為你的手從來沒有離開過牆，不會在同一個圈圈裡打轉。</p>
-  <p>點點試了這個方法，真的走到星星了！可是牠走進了每一條死路，又一條一條退回來，腳都快沒電了。摸牆法保證「走得到」，但不保證「走得短」。</p>
+  <p>在還沒有地圖的時候，人們有一個笨但可靠的方法：<strong>右手一直摸著牆走</strong>。遇到路口就往右轉，走到死路就沿著牆退回來。只有當出口在你沿著走的同一個牆面邊界上，才保證走得到出口——因為你的手從來沒有離開過牆，不會在同一個圈圈裡打轉。</p>
+  <p>點點試了這個方法，真的走到星星了！可是牠走進了每一條死路，又一條一條退回來，腳都快沒電了。這座迷宮剛好走得到；換一座，不一定找得到中央的目標，也不一定走最短的路。</p>
   <div class="pause">
     <div class="ali"><b>阿梨找一找</b>站起來，把右手放在牆上，在房間裡走一小圈，感覺一下手是不是一直貼著牆。</div>
     <div class="zai"><b>仔仔想一想</b>如果迷宮中央有一座「孤島」式的牆，和外牆完全不相連，摸牆法會發生什麼事？</div>

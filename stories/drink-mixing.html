@@ -193,7 +193,7 @@ figure.inline figcaption{color:var(--muted);font-size:.88rem;margin-top:8px}
   <div class="ch-head"><div class="ch-num">4</div><h2>為什麼飲料可以分層？</h2><button class="listen-chapter-btn" data-src="drink-mixing-audio/ch4.mp3" style="display:inline-flex;align-items:center;gap:6px;margin:8px 0 4px;padding:9px 18px;border:none;border-radius:999px;background:#ffb703;color:#222;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);font-family:inherit">▶ 聽這一章</button></div>
   <p>有些飲料像彩虹一樣一層一層，互不侵犯。祕密是<strong>密度</strong>：同樣一杯，糖加得越多的液體越「重」，會沉在下面；比較輕的浮在上面。蜂蜜最重，沉底；果汁在中間；氣泡水最輕，住頂樓。</p>
   <p>但要小心：倒太快，液體衝下去攪成一團，層次就毀了。調飲師會沿著湯匙背面慢慢倒，讓每一層輕輕躺好。分層飲料喝之前先欣賞，攪拌之後——味道混合，才是它真正的味道。</p>
-  <p class="key">重的沉底，輕的浮上來——密度決定樓層。</p>
+  <p class="key">同樣體積下較重的液體密度較大，會往下；可互溶的層最後仍會混在一起——密度決定樓層。</p>
   <div class="pause">
     <div class="ali"><b>阿梨找一找</b>想想看：油倒進水裡，會浮在上面還是沉下去？</div>
     <div class="zai"><b>仔仔想一想</b>冰塊為什麼浮在飲料上？這跟密度有什麼關係？（冰是水凍成的喔）</div>
@@ -224,12 +224,12 @@ figure.inline figcaption{color:var(--muted);font-size:.88rem;margin-top:8px}
         <div class="ice" style="top:104px;left:70px;transform:rotate(24deg)"></div>
         <div class="lemon-slice"></div>
       </div>
-      <div class="readout" id="readout">深藍色 · 中性<small>蝶豆花茶的原色</small></div>
+      <div class="readout" id="readout">深藍色 · 原色<small>蝶豆花茶的原色</small></div>
     </div>
     <div class="controls">
       <div class="ctl purple">
         <h3>檸檬汁（酸）</h3>
-        <p>一滴一滴加，觀察花青素換衣服。加太多會變粉紅色喔。</p>
+        <p>一滴一滴加，觀察花青素換衣服。酸度夠高時可能變粉紅色；每杯茶不一定用同樣的滴數。</p>
         <div class="btnrow">
           <button class="btn purple" id="lemonMinus" aria-label="少一滴檸檬汁">－</button>
           <span class="drops" id="drops">0 滴</span>
@@ -315,7 +315,7 @@ figure.inline figcaption{color:var(--muted);font-size:.88rem;margin-top:8px}
       msg=document.getElementById('labMsg'), glass=document.getElementById('glass');
   // color stops: drops -> [top,bottom,label,note]
   var stops=[
-    [0,'#1d4ed8','#1e3a8a','深藍色 · 中性','蝶豆花茶的原色'],
+    [0,'#1d4ed8','#1e3a8a','深藍色 · 原色','蝶豆花茶的原色'],
     [2,'#2563eb','#4338ca','藍紫色 · 微酸','花青素開始換衣服了'],
     [4,'#7c3aed','#6d28d9','紫色 · 酸性','檸檬的酸被報告出來了'],
     [7,'#c026d3','#a21caf','紫紅色 · 更酸','酸度上升，顏色往紅色跑'],
@@ -432,7 +432,7 @@ figure.inline figcaption{color:var(--muted);font-size:.88rem;margin-top:8px}
      why:'花青素是天然酸鹼指示劑，遇酸變紫、更酸變粉紅。'},
     {q:'3. 分層飲料裡，蜂蜜為什麼在最底層？',
      opts:['蜂蜜喜歡躲起來','蜂蜜密度最大、最重','蜂蜜倒得最慢'],a:1,
-     why:'密度決定樓層：重的沉底，輕的浮上來。'}
+     why:'密度決定樓層：同樣體積下較重的液體密度較大，會往下；可互溶的層最後仍會混在一起。'}
   ];
   var quizBox=document.getElementById('quizBox'), scoreEl=document.getElementById('score'), answered=0, correct=0;
   quiz.forEach(function(item){

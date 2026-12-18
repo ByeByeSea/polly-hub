@@ -135,7 +135,7 @@ footer{margin-top:48px;color:var(--dim);font-size:13px;line-height:1.8;border-to
 <section>
   <p class="ch">第三章</p>
   <h2>前半張棋盤，看起來真的沒什麼</h2><button class="listen-chapter-btn" data-src="exponential-audio/ch2.mp3" style="display:inline-flex;align-items:center;gap:6px;margin:8px 0 4px;padding:9px 18px;border:none;border-radius:999px;background:#ffb703;color:#222;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);font-family:inherit">▶ 聽這一章</button>
-  <p>大臣們開始放米。1、2、4、8、16、32……第一排走完，也才 255 粒，一小撮而已。走到第 10 格，這一格要放 512 粒，大約一湯匙。走到第 20 格，這一格要放 52 萬粒——差不多一袋米。</p>
+  <p>大臣們開始放米。1、2、4、8、16、32……第一排走完，也才 255 粒，一小撮而已。走到第 10 格，這一格要放 512 粒，到這格為止累計 1,023 粒。走到第 20 格，這一格要放 52 萬粒，以每粒 0.025 公克估計，單這一格約 13 公斤。</p>
   <p>國王還在笑。可是大臣們的笑容，慢慢僵住了。因為翻倍有一個可怕的習慣：<strong>它前面走得很慢很慢，後面卻像怪獸一樣衝過來。</strong></p>
   <p>自己按按看。按「下一格」，一格一格往前走，盯著數字看——注意它是什麼時候開始變得不對勁的。</p>
 
@@ -175,7 +175,7 @@ footer{margin-top:48px;color:var(--dim);font-size:13px;line-height:1.8;border-to
   <p class="ch">第四章</p>
   <h2>過了中間，怪獸醒了</h2><button class="listen-chapter-btn" data-src="exponential-audio/ch3.mp3" style="display:inline-flex;align-items:center;gap:6px;margin:8px 0 4px;padding:9px 18px;border:none;border-radius:999px;background:#ffb703;color:#222;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);font-family:inherit">▶ 聽這一章</button>
   <p>走到第 32 格——棋盤剛好走完一半——總共欠的米大約是 43 億粒，重約一百噸。很多，但國王的糧倉還付得起。</p>
-  <p>可是你發現了嗎？<strong>第 33 格一格要放的米，就等於前面 32 格全部加起來。</strong>這就是翻倍的秘密：每往前一格，新的一格就吃掉之前所有的總和。</p>
+  <p>可是你發現了嗎？<strong>第 33 格一格要放的米，就比前面 32 格全部加起來多一粒。</strong>這就是翻倍的秘密：每往前一格，新的一格總比之前所有格子加起來多一粒。</p>
   <p>第 40 格，一格要放五千多億粒。第 50 格，一格要放五百多兆粒。糧倉空了，國王開始慌了。大臣們算到最後，臉都白了——</p>
   <div class="say">全部加起來，是 18,446,744,073,709,551,615 粒。<small>唸唸看：大約一千八百四十四京粒。「京」是比「兆」還大的單位。</small></div>
 </section>
@@ -191,8 +191,8 @@ footer{margin-top:48px;color:var(--dim);font-size:13px;line-height:1.8;border-to
   <p>如果把這些米堆成一座山，它的體積大到可以把一座大城市整個埋起來，山頂還會高過雲端。國王就算把整個王國的米都搬來，也只夠付前面幾格的零頭。</p>
 
   <div class="scale" aria-label="不同格數的米量比較圖">
-    <div class="row"><div class="lab2">第 10 格<br>累計</div><div class="bar" style="width:4%"><span>約一湯匙</span></div></div>
-    <div class="row"><div class="lab2">第 20 格<br>累計</div><div class="bar" style="width:16%"><span>約一袋米</span></div></div>
+    <div class="row"><div class="lab2">第 10 格<br>累計</div><div class="bar" style="width:4%"><span>累計 1,023 粒</span></div></div>
+    <div class="row"><div class="lab2">第 20 格<br>累計</div><div class="bar" style="width:16%"><span>累計約 26 公斤</span></div></div>
     <div class="row"><div class="lab2">第 32 格<br>累計</div><div class="bar" style="width:34%"><span>約一百噸，幾輛卡車</span></div></div>
     <div class="row"><div class="lab2">第 45 格<br>累計</div><div class="bar" style="width:58%"><span>一座小鎮的糧倉全空</span></div></div>
     <div class="row"><div class="lab2">第 64 格<br>全部</div><div class="bar" style="width:100%"><span>4,600 億噸——一座米山</span></div></div>
@@ -206,7 +206,7 @@ footer{margin-top:48px;color:var(--dim);font-size:13px;line-height:1.8;border-to
   <h2>翻倍的魔法，現在還在你身邊</h2><button class="listen-chapter-btn" data-src="exponential-audio/ch5.mp3" style="display:inline-flex;align-items:center;gap:6px;margin:8px 0 4px;padding:9px 18px;border:none;border-radius:999px;background:#ffb703;color:#222;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);font-family:inherit">▶ 聽這一章</button>
   <p>這個故事流傳了一千多年，因為翻倍不只發生在棋盤上：</p>
   <p><strong>細菌</strong>就是這樣長大的——一個變兩個，兩個變四個，一開始沒感覺，過一陣子就滿滿一盤。所以食物放太久會壞掉。</p>
-  <p><strong>摺紙</strong>也是：每對摺一次，厚度翻一倍。對摺 7 次就很難摺了；如果能對摺 42 次，紙的厚度可以從地球碰到月亮。</p>
+  <p><strong>摺紙</strong>也是：每對摺一次，厚度翻一倍。對摺 7 次就很難摺了；如果紙原本厚 0.1 毫米，理想上對摺 42 次會超過地球到月球的平均距離。</p>
   <p><strong>一句話</strong>也可以翻倍：你告訴 2 個人，他們各告訴 2 個人……沒多久，全校都知道了。好消息這樣傳，謠言也這樣傳。</p>
   <p>所以下次有人跟你說「這只是小小的一點點，之後每次翻倍就好」——不管是米、是錢、還是秘密——先想一想那位國王，和他欠下的那座山。</p>
 
@@ -249,9 +249,9 @@ footer{margin-top:48px;color:var(--dim);font-size:13px;line-height:1.8;border-to
   var cmps=[
     [1,'一粒米，輕輕吹一口氣就飛走了。','一小撮'],
     [5,'一小撮米，放在指尖上剛剛好。','一小撮'],
-    [10,'大約一湯匙的米。國王還在笑。','一湯匙'],
+    [10,'大累計 1,023 粒的米。國王還在笑。','一湯匙'],
     [15,'大約一碗米的量。','一碗'],
-    [20,'大約一袋米，要用兩隻手才抱得動。','一袋'],
+    [20,'大累計約 26 公斤，要用兩隻手才抱得動。','一袋'],
     [25,'好幾百公斤了，糧倉開始搬空。','一小堆'],
     [30,'大約 27 噸——一輛大卡車裝滿還不夠。','一卡車'],
     [32,'棋盤走完一半，累計約一百噸。注意：下一格一格，就等於前面全部！','幾輛卡車'],

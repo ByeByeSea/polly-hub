@@ -227,7 +227,7 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:30px}
 
     <div class="pause">
       <div class="ali"><b>🐰 阿梨找一找</b>哪一種材料上，墨滴變得最大、邊邊最毛？</div>
-      <div class="zai"><b>🦉 仔仔想一想</b>玻璃和蠟紙有什麼共同點，讓墨「站不住腳」？</div>
+      <div class="zai"><b>🦉 仔仔想一想</b>玻璃和蠟紙都不會像宣紙那樣吸墨。墨在兩種表面上會攤開，還是縮成珠子？</div>
     </div>
   </section>
 
@@ -324,24 +324,24 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:30px}
   <section class="ch" id="c5">
     <div class="ch-head"><div class="ch-num">五</div><div>
       <div class="tag">第五章</div><h2>黏不住的地方</h2><button class="listen-chapter-btn" data-src="splatoon-ink-audio/ch5.mp3" style="display:inline-flex;align-items:center;gap:6px;margin:8px 0 4px;padding:9px 18px;border:none;border-radius:999px;background:#ffb703;color:#222;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);font-family:inherit">▶ 聽這一章</button></div></div>
-    <p>那為什麼墨滴在玻璃上，只會縮成一顆珠子滾來滾去？因為玻璃表面太光滑、沒有縫，水無處可鑽。而且水分子彼此很相愛，會緊緊抱成一團，這叫<strong>表面張力</strong>——抱成珠子，是它們最舒服的姿勢。</p>
+    <p>玻璃不像紙那樣有纖維縫，墨不容易滲透；但清潔的玻璃上，水性墨仍可能攤開。墨滴會攤開還是縮成珠子，除了<strong>表面張力</strong>，也要看墨和那個表面容不容易互相沾附。</p>
     <p>蠟更厲害：蠟和水天生不合，就像油和水不相溶。水一碰到蠟就被推開，只能縮成珠子。所以用蠟筆先在紙上畫圖，再刷上水彩，蠟筆畫過的地方不會上色，圖案就自己浮出來了——這叫「蠟防染」。</p>
     <p>人類也利用這一點：要讓墨黏在塑膠、玻璃上，就得換配方——油性奇異筆用樹脂當膠，乾了形成防水膜，所以能在塑膠袋上寫字，水沖也不掉。</p>
 
     <div class="game">
       <h3>🗂️ 分類大挑戰</h3>
-      <p class="how">先點一個東西，再點它屬於哪一邊：墨會滲進去，還是縮成珠子？六個全部分對就過關。</p>
+      <p class="how">先點一個東西，再點它屬於哪一邊：墨會滲進去，還是留在表面？六個全部分對就過關。</p>
       <div class="sort-items" id="sortItems"></div>
       <div class="buckets">
         <button class="bucket" data-bucket="soak">🕸️ 會滲進去<span>有纖維縫，墨鑽得進去</span></button>
-        <button class="bucket bead-b" data-bucket="bead">🔮 縮成珠子<span>光滑或怕水，墨站不住</span></button>
+        <button class="bucket bead-b" data-bucket="bead">🔮 留在表面<span>墨不容易滲進去，可能攤開或縮成珠子</span></button>
       </div>
       <div class="result" id="sortResult" aria-live="polite"></div>
       <div class="stamps" id="sortScore">答對：0 / 6</div>
     </div>
 
     <div class="pause">
-      <div class="ali"><b>🐰 阿梨找一找</b>家裡有什麼東西是「縮成珠子」那一邊的？</div>
+      <div class="ali"><b>🐰 阿梨找一找</b>家裡有什麼東西會讓墨留在表面？</div>
       <div class="zai"><b>🦉 仔仔想一想</b>雨傘布為什麼淋雨不會濕透？它比較像紙還是像蠟？</div>
     </div>
   </section>
@@ -399,7 +399,7 @@ var surfData={
   paper:{label:"一般影印紙",cls:"paper-s",blot:"feather",
     msg:"墨滲進去一點點就停住了，邊緣比較整齊。影印紙表面塗了膠封住一部分縫，字寫上去才不會糊成一團。"},
   glass:{label:"玻璃",cls:"glass-s",blot:"bead-roll",
-    msg:"墨縮成一顆珠子，還滾走了！玻璃太光滑、沒有縫，水無處可鑽，只能靠表面張力抱成一團。"},
+    msg:"這次模擬中，墨在玻璃表面縮成一顆珠子。換成不同的墨或乾淨程度不同的玻璃，也可能攤開。"},
   wax:{label:"蠟紙",cls:"wax-s",blot:"bead",
     msg:"墨縮成圓圓的珠子，完全不滲。蠟和水天生不合，水被推開，根本碰不到紙的纖維。"}
 };

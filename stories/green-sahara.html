@@ -184,8 +184,8 @@ button:hover,button:focus-visible{background:var(--terra);color:#fff}
       <div class="body">
         <h3>線索一：石頭上的長頸鹿</h3>
         <p>這是在阿爾及利亞的塔西利高原，沙漠深處的石壁上刻的長頸鹿，連身上的斑紋都刻出來了。</p>
-        <button type="button" data-toggle="a1">這證明了什麼？</button>
-        <div class="answer" id="a1">長頸鹿要吃樹葉、要喝很多水，沒辦法住在沙漠裡。有人在這裡仔細刻下長頸鹿，表示<strong>長頸鹿當時就住在這附近</strong>——這裡以前有樹、有草、有水。</div>
+        <button type="button" data-toggle="a1">這提示了什麼？</button>
+        <div class="answer" id="a1">長頸鹿要吃樹葉、要喝很多水，沒辦法住在沙漠裡。岩刻顯示有人認識長頸鹿，讓我們猜想<strong>長頸鹿可能曾住在這附近</strong>。要確認當地的環境，還要看沉積物或動物化石。</div>
       </div>
     </article>
     <article class="clue">
@@ -193,8 +193,8 @@ button:hover,button:focus-visible{background:var(--terra);color:#fff}
       <div class="body">
         <h3>線索二：沙漠裡游泳的人</h3><button class="listen-chapter-btn" data-src="green-sahara-audio/ch2.mp3" style="display:inline-flex;align-items:center;gap:6px;margin:8px 0 4px;padding:9px 18px;border:none;border-radius:999px;background:#ffb703;color:#222;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);font-family:inherit">▶ 聽這一章</button>
         <p>埃及沙漠深處有個山洞，叫「游泳者洞穴」。洞壁上畫著幾個人，手腳划動，姿勢就像在水裡游泳。</p>
-        <button type="button" data-toggle="a2">這證明了什麼？</button>
-        <div class="answer" id="a2">附近幾百公里都沒有水，畫畫的人卻畫了游泳——表示他們<strong>真的游過泳</strong>。那時候這裡有湖，游泳是日常的事，就像你去泳池一樣平常。</div>
+        <button type="button" data-toggle="a2">這提示了什麼？</button>
+        <div class="answer" id="a2">今天附近很乾燥，壁畫裡的人看起來像在游泳，但不能單憑姿勢確定他們<strong>真的游過泳</strong>。湖底沉積物和水生動物遺骸，是更直接的環境證據。</div>
       </div>
     </article>
   </div>
@@ -240,7 +240,7 @@ button:hover,button:focus-visible{background:var(--terra);color:#fff}
       <div class="lab"><span>撒哈拉沙漠</span><span>約 920 萬平方公里</span></div>
       <div class="bar sa"></div>
     </div>
-    <p style="margin:10px 0 0">把台灣放進撒哈拉，大約可以放 <strong>255 個</strong>。九千年前，這麼大一片地方，幾乎全是綠的——想像 255 個台灣連在一起，全是湖泊和草原。</p>
+    <p style="margin:10px 0 0">把台灣放進撒哈拉，大約可以放 <strong>255 個</strong>。九千年前，這麼大一片地方，許多地方比現在濕潤，有些地方留下了古湖泊與草原的證據。</p>
   </div>
 </section>
 
@@ -337,7 +337,7 @@ button:hover,button:focus-visible{background:var(--terra);color:#fff}
     btn.addEventListener('click',function(){
       var a=document.getElementById(btn.getAttribute('data-toggle'));
       var open=a.classList.toggle('open');
-      btn.textContent=open?'收起來':'這證明了什麼？';
+      btn.textContent=open?'收起來':'這提示了什麼？';
     });
   });
 
