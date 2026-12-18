@@ -111,7 +111,7 @@ ol.steps li{margin:8px 0}
 
   <section class="ch" id="c1">
     <span class="no" style="background:var(--blue)">第一章</span>
-    <h2>一滴藍，自己走路了</h2>
+    <h2>一滴藍，自己走路了</h2><button class="listen-chapter-btn" data-src="watercolor-audio/ch1.mp3" style="display:inline-flex;align-items:center;gap:6px;margin:8px 0 4px;padding:9px 18px;border:none;border-radius:999px;background:#ffb703;color:#222;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);font-family:inherit">▶ 聽這一章</button>
     <p>想像你先用清水把整張紙刷濕，紙亮亮的，像剛下過雨的地面。然後，筆尖輕輕點上一小滴藍色——</p>
     <p class="big">哇。藍色沒有停在原地。它慢慢張開、伸出毛毛的邊，像一朵花在開，又像一團雲在長大。你明明沒有再動筆，它卻自己跑了好遠。</p>
     <p>換成蠟筆或彩色鉛筆，就不會這樣：你畫到哪裡，顏色就停在哪裡。水彩不一樣，水彩有一個會自己跑的夥伴，名字叫做「水」。</p>
@@ -124,7 +124,7 @@ ol.steps li{margin:8px 0}
 
   <section class="ch" id="c2">
     <span class="no" style="background:var(--teal)">第二章</span>
-    <h2>紙裡面，藏著一條河</h2>
+    <h2>紙裡面，藏著一條河</h2><button class="listen-chapter-btn" data-src="watercolor-audio/ch2.mp3" style="display:inline-flex;align-items:center;gap:6px;margin:8px 0 4px;padding:9px 18px;border:none;border-radius:999px;background:#ffb703;color:#222;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);font-family:inherit">▶ 聽這一章</button>
     <p>把紙放大、再放大，你會發現紙不是一塊平平的板子。它是許多細細的植物纖維交錯疊起來的，像一片小小的森林，纖維和纖維之間，有好多好多細縫。</p>
     <p>水最喜歡鑽細縫。細縫越窄，水被「吸」進去的力量越強，這個現象叫<strong>毛細作用</strong>。你把紙巾的一角碰到水漬，水會自己沿著紙巾往上爬，就是同一件事。</p>
     <p>所以先刷濕的紙，其實已經變成一張「水做的地圖」：每個細縫裡都住著水，連成一片薄薄的水膜。顏料一落下來，就等於掉進一條已經在流動的河裡。</p>
@@ -231,7 +231,7 @@ ol.steps li{margin:8px 0}
 
   <section class="ch" id="c5">
     <span class="no" style="background:var(--purple)">第五章</span>
-    <h2>畫家怎麼跟水合作</h2>
+    <h2>畫家怎麼跟水合作</h2><button class="listen-chapter-btn" data-src="watercolor-audio/ch3.mp3" style="display:inline-flex;align-items:center;gap:6px;margin:8px 0 4px;padding:9px 18px;border:none;border-radius:999px;background:#ffb703;color:#222;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);font-family:inherit">▶ 聽這一章</button>
     <p>厲害的水彩畫家，不是把水管得死死的，而是學會「邀請水一起畫」。他們有幾個祕密招數：</p>
     <ol class="steps">
       <li><b>先濕後色：</b>畫天空前先把紙刷濕，再點進藍和一點點紫，雲和漸層就自己長出來了。</li>
@@ -422,16 +422,16 @@ ol.steps li{margin:8px 0}
   });
 })();
 </script>
-<div id="listenBar" style="position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:9999;background:rgba(20,24,40,.92);color:#fff;border-radius:999px;padding:10px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 8px 30px rgba(0,0,0,.35);font-family:inherit">
-<button id="listenBtn" style="background:#ffb703;color:#222;border:none;border-radius:999px;padding:10px 20px;font-size:17px;font-weight:700;cursor:pointer">▶ 聽故事</button>
-<span id="listenInfo" style="font-size:14px;opacity:.9">三章連續播放</span>
-</div>
 <script>
-(function(){var ch=1,total=3,audio=new Audio(),playing=false;
-var btn=document.getElementById('listenBtn'),info=document.getElementById('listenInfo');
-function play(){audio.src='watercolor-audio/ch'+ch+'.mp3';audio.play();playing=true;btn.textContent='⏸ 暫停';info.textContent='第 '+ch+' / '+total+' 章';}
-btn.onclick=function(){if(!playing){if(audio.src&&audio.currentTime>0&&!audio.ended){audio.play();playing=true;btn.textContent='⏸ 暫停';}else play();}else{audio.pause();playing=false;btn.textContent='▶ 繼續聽';}};
-audio.onended=function(){if(ch<total){ch++;play();}else{playing=false;ch=1;btn.textContent='▶ 再聽一次';info.textContent='聽完了';}};
+(function(){var audio=new Audio(),cur=null;
+document.querySelectorAll('.listen-chapter-btn').forEach(function(btn){
+btn.addEventListener('click',function(){
+if(cur===btn&&!audio.paused){audio.pause();btn.textContent='▶ 繼續聽';return;}
+if(cur===btn&&audio.paused&&audio.currentTime>0){audio.play();btn.textContent='⏸ 暫停';return;}
+if(cur&&cur!==btn){cur.textContent='▶ 聽這一章';}
+cur=btn;audio.src=btn.getAttribute('data-src');audio.play();btn.textContent='⏸ 暫停';
+});});
+audio.addEventListener('ended',function(){if(cur){cur.textContent='▶ 再聽一次';}});
 })();
 </script>
 </body>
