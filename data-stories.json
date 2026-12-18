@@ -1,6 +1,146 @@
 {
   "items": [
     {
+      "title": "恐龍骨頭會說話",
+      "tag": "恐龍 · 化石",
+      "date": "2026-12-17",
+      "summary": "從一根骨頭猜出整隻恐龍。",
+      "url": "stories/dino-fossil.html"
+    },
+    {
+      "title": "史萊姆為什麼會彈？",
+      "tag": "科學 · 聚合物",
+      "date": "2026-12-17",
+      "summary": "黏黏的史萊姆藏著分子小秘密。",
+      "url": "stories/slime-science.html"
+    },
+    {
+      "title": "粉紅色的動物們",
+      "tag": "動物 · 顏色",
+      "date": "2026-12-17",
+      "summary": "火烈鳥為什麼是粉紅色的？",
+      "url": "stories/pink-animals.html"
+    },
+    {
+      "title": "長板為什麼不會倒？",
+      "tag": "物理 · 平衡",
+      "date": "2026-12-17",
+      "summary": "滑長板時身體在做數學。",
+      "url": "stories/longboard.html"
+    },
+    {
+      "title": "一張紙變成小動物",
+      "tag": "手作 · 摺紙",
+      "date": "2026-12-17",
+      "summary": "摺紙的每一步都是幾何。",
+      "url": "stories/cute-craft.html"
+    },
+    {
+      "title": "墨水為什麼黏得住？",
+      "tag": "科學 · 表面張力",
+      "date": "2026-12-17",
+      "summary": "魷魚墨水和黏性科學。",
+      "url": "stories/splatoon-ink.html"
+    },
+    {
+      "title": "電腦只會說兩個字",
+      "tag": "程式 · 二進位",
+      "date": "2026-12-17",
+      "summary": "0和1怎麼變成遊戲和照片？",
+      "url": "stories/binary-code.html"
+    },
+    {
+      "title": "AI怎麼學會認貓？",
+      "tag": "AI · 機器學習",
+      "date": "2026-12-17",
+      "summary": "餵很多照片，AI自己找規律。",
+      "url": "stories/ai-learns.html"
+    },
+    {
+      "title": "羅馬人蓋的路",
+      "tag": "歷史 · 羅馬",
+      "date": "2026-12-17",
+      "summary": "兩千年的路為什麼還在？",
+      "url": "stories/roman-empire.html"
+    },
+    {
+      "title": "質數是數字裡的孤獨俠",
+      "tag": "數學 · 質數",
+      "date": "2026-12-17",
+      "summary": "不能被整除的數字有什麼用？",
+      "url": "stories/prime-numbers.html"
+    },
+    {
+      "title": "紅石為什麼像電線？",
+      "tag": "遊戲 · 電路邏輯",
+      "date": "2026-12-17",
+      "summary": "Minecraft紅石背後的真電路。",
+      "url": "stories/minecraft-redstone.html"
+    },
+    {
+      "title": "調飲料也是化學",
+      "tag": "生活 · 密度分層",
+      "date": "2026-12-17",
+      "summary": "漂亮分層飲料的密度秘密。",
+      "url": "stories/drink-mixing.html"
+    },
+    {
+      "title": "希臘神話裡的怪物",
+      "tag": "神話 · 希臘",
+      "date": "2026-12-17",
+      "summary": "牛頭人、美杜莎背後的故事。",
+      "url": "stories/greek-myth.html"
+    },
+    {
+      "title": "火山怎麼長大？",
+      "tag": "地理 · 火山",
+      "date": "2026-12-17",
+      "summary": "一座島從海底冒出來。",
+      "url": "stories/volcano.html"
+    },
+    {
+      "title": "蜜蜂用舞蹈說話",
+      "tag": "動物 · 溝通",
+      "date": "2026-12-17",
+      "summary": "搖擺舞藏著方向和距離。",
+      "url": "stories/bee-dance.html"
+    },
+    {
+      "title": "月亮為什麼會變形？",
+      "tag": "天文 · 月相",
+      "date": "2026-12-17",
+      "summary": "月亮沒變，是光的角度變了。",
+      "url": "stories/moon-phases.html"
+    },
+    {
+      "title": "橋怎麼撐住重量？",
+      "tag": "工程 · 結構",
+      "date": "2026-12-17",
+      "summary": "三角形是橋的好朋友。",
+      "url": "stories/bridge.html"
+    },
+    {
+      "title": "聲音怎麼跑進耳朵？",
+      "tag": "物理 · 聲波",
+      "date": "2026-12-17",
+      "summary": "看不見的波把話送過來。",
+      "url": "stories/sound-waves.html"
+    },
+    {
+      "title": "種子的旅行方法",
+      "tag": "植物 · 傳播",
+      "date": "2026-12-17",
+      "summary": "飛、黏、被吃掉，種子各有招。",
+      "url": "stories/seed-travel.html"
+    },
+    {
+      "title": "影子可以看時間",
+      "tag": "天文 · 日晷",
+      "date": "2026-12-17",
+      "summary": "古人用影子做時鐘。",
+      "url": "stories/shadow-clock.html"
+    },
+    {
       "title": "太空寶寶回不了家？",
       "tag": "太空 · 回家路線",
       "date": "2026-12-17",

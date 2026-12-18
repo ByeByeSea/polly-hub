@@ -1,6 +1,6 @@
 // 小故事卡 service worker
 // 新增故事卡時：把新檔案加進 ASSETS，並把 CACHE 版本號 +1。
-const CACHE = 'stories-v23-english-pause';
+const CACHE = 'stories-v24-english-pause';
 const ASSETS = [
   './',
   './index.html',
@@ -81,6 +81,26 @@ const ASSETS = [
   './fairy-ring.html',
   './blacksmith.html',
   './maze-math.html',
+  './dino-fossil.html',
+  './slime-science.html',
+  './pink-animals.html',
+  './longboard.html',
+  './cute-craft.html',
+  './splatoon-ink.html',
+  './binary-code.html',
+  './ai-learns.html',
+  './roman-empire.html',
+  './prime-numbers.html',
+  './minecraft-redstone.html',
+  './drink-mixing.html',
+  './greek-myth.html',
+  './volcano.html',
+  './bee-dance.html',
+  './moon-phases.html',
+  './bridge.html',
+  './sound-waves.html',
+  './seed-travel.html',
+  './shadow-clock.html',
 ];
 
 self.addEventListener('install', (event) => {
