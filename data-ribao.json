@@ -7,8 +7,120 @@
   "設計／陶藝",
   "創業與品牌"
  ],
- "exportedAt": "2026-12-18",
+ "exportedAt": "2026-12-19",
  "issues": [
+  {
+   "date": "2026-12-18",
+   "headline": "昨天存下的是 Vuvu 把族語教進日常、買 Mac 先看記憶體，還有黃道牌、勿忘我與版畫原版——語言、工具與手作，都在決定什麼值得留下來。",
+   "itemCount": 8,
+   "items": [
+    {
+     "author": "FB 關於Ai",
+     "date": "2026-12-18",
+     "dateNote": "21:04",
+     "id": 123,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "轉貼陳盟升 Darks 四張圖：Mac 統一記憶體焊在晶片上買完不能加，16–24GB 跑 9B–14B 小模型、64GB 70B 順手並可玩本地影片生成、128GB 以上大模型單機跑；記憶體決定能跑多大、頻寬決定跑多快，預算先放記憶體容量。（來源：FB 關於Ai）",
+     "tag": "Ai",
+     "title": "買 Mac 跑本地 AI：統一記憶體決定能跑多大模型",
+     "url": "https://facebook.com/groups/1205134374177016/permalink/1917854062905040/"
+    },
+    {
+     "author": "FB 教育實驗室",
+     "date": "2026-12-18",
+     "dateNote": "20:32",
+     "id": 124,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "註記「好方法，這也能用在仔梨學習紀錄上」；轉貼圖文顯示台東土坂 Vuvu 堅持族語自己教，標題句為「開心吃，不開心更要吃」，並提怕 AI 搶飯碗、收它當學生；原始出處 post read 未回傳。（來源：FB 教育實驗室）",
+     "tag": "親子學習",
+     "title": "台東土坂 Vuvu 堅持族語自己教：「開心吃，不開心更要吃」",
+     "url": "https://facebook.com/groups/1169449179783853/permalink/29886646024304119/"
+    },
+    {
+     "author": "FB 教育實驗室",
+     "date": "2026-12-18",
+     "dateNote": "21:38",
+     "id": 125,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "只寫一句話「原來仔說在 roblox 上遊戲的難是這個意思」；post read 的 media_ocr 僅讀到「全面改版已完成，24 組自動測試全數通過」等零碎字樣，轉貼原文內容與原始出處讀不到，待補。（來源：FB 教育實驗室）",
+     "tag": "親子學習",
+     "title": "原來仔說在 Roblox 上遊戲的難是這個意思",
+     "url": "https://facebook.com/groups/1169449179783853/permalink/29887326430902745/"
+    },
+    {
+     "author": "FB 教育實驗室",
+     "date": "2026-12-18",
+     "dateNote": "22:53",
+     "id": 126,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "只寫一句話「文長，重點在用生活技巧讓自己過得更順一點」；post read 無 media_ocr／transcript，轉貼的長文內容與原始出處讀不到，待補。（來源：FB 教育實驗室）",
+     "tag": "生活與其他",
+     "title": "用生活技巧讓自己過得更順一點",
+     "url": "https://facebook.com/groups/1169449179783853/permalink/29888134164155305/"
+    },
+    {
+     "author": "@firestonefinejewelry",
+     "date": "2026-12-17",
+     "dateNote": null,
+     "id": 127,
+     "imageUrl": "https://www.instagram.com/p/DhD-tnYIGSQ/media/?size=m",
+     "source": "IG",
+     "summary": "Firestone Fine Jewelry 與手雕師 Marlen（@hazel.handengraving）合作的 Zodiac Collection：仿古鑲座加傳統手推雕刻，14K 黃金鑲天然鑽石，雙子、處女、天秤、雙魚、天蠍現貨可寄。（收進：河溪Hokhe）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "黃道牌墜：14K 金鑲天然鑽、手工雕刻的星座 token",
+     "url": "https://www.instagram.com/p/DhD-tnYIGSQ/"
+    },
+    {
+     "author": "@petal_pchelka",
+     "date": "2026-12-14",
+     "dateNote": null,
+     "id": 128,
+     "imageUrl": "https://www.instagram.com/p/Dg7yAb2IwIB/media/?size=m",
+     "source": "IG",
+     "summary": "Petal & Pchelka 受 Rachael Plassard 金屬作品啟發，把乾燥勿忘我編入黑色鏤空方形金屬件；勿忘我象徵阿茲海默與失智症的記憶保存，是進行中的新嘗試。（收進：河溪Hokhe、雕金）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "把勿忘我乾花編進黑色鏤空金屬：為記憶而作",
+     "url": "https://www.instagram.com/reel/Dg7yAb2IwIB/"
+    },
+    {
+     "author": "@luft_alt",
+     "date": "2026-12-09",
+     "dateNote": null,
+     "id": 129,
+     "imageUrl": "https://www.instagram.com/p/Dgv3CFnk4WM/media/?size=m",
+     "source": "IG",
+     "summary": "東京 Luft+alt 展覽後半：岩田圭音的凹版畫與原版通販，原版以真鍮或洋白製成胸針、墜子與自由尺寸戒指，另有 lemon tree 的聖米歇爾山金屬線大作。（收進：河溪Hokhe、琺瑯）",
+     "tag": "設計／陶藝",
+     "title": "「夢で逢えたら」展：版畫原版變胸針與墜子",
+     "url": "https://www.instagram.com/p/Dgv3CFnk4WM/"
+    },
+    {
+     "author": "@enochschen2026（Threads）",
+     "date": "2026-12-17",
+     "dateNote": null,
+     "id": 130,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "作者分享一支覺得很美的影片，文字只留下簡短讚嘆，畫面請點原貼看；這則獲得不少按讚。（來源：Threads @mooniiilll 新增儲存，Pitter 脆日報 2026-12-19）",
+     "tag": "生活與其他",
+     "title": "一支讓人覺得很美的影片",
+     "url": "https://www.threads.com/@enochschen2026/post/DhEvD16k7dP"
+    }
+   ],
+   "note": "期數說明：2026-12-19 08:00 出刊，期數日期 2026-12-18，收 2026-12-18 04:00 至 12-19 04:00（Asia/Taipei）的新儲存。當天凌晨 fb-ig-daily-sync-2026-12-19.json 不存在，已改以 04:00 同步更新的資料檔（教育實驗室 5,070 → 5,073、關於Ai FB 1,074 → 1,075，含真標題真摘要）與 IG saved-posts --since 2026-12-18 逐則核對出刊。FB 4 則（教育實驗室 3、關於Ai 1；其中 Roblox 與生活技巧兩則轉貼原文讀不到，如實標示待補）。IG 逐則列出 3 則（收藏總數 32,160 → 32,162，淨增 +2；入櫃：河溪Hokhe +3、琺瑯 +1、雕金 +1；列出 3 則與淨增 +2 差 1 則，可能是舊儲存新入櫃或有移除抵銷，無法 pinpoint，如實說明）。Threads 1 則（Pitter 脆日報 2026-12-19 今日新增儲存 1 則；信中「最近新發現」3 則非新增儲存，不列入本期，完整內容在 Pitter 日報專區；脆日報 2026-12-17 與 2026-12-18 仍未收到，2026-12-16、2026-12-17 期仍待補入）。",
+   "tags": [
+    "Ai",
+    "親子學習",
+    "生活與其他",
+    "金工／河溪／琺瑯",
+    "設計／陶藝"
+   ],
+   "title": "珍藏日報 2026-12-18"
+  },
   {
    "date": "2026-12-17",
    "headline": "鳥媽媽的通關密語、叫「小偷」的雪貂、暫停老化時鐘的六角恐龍，加上親自前滾翻教 AI 的 xQc，和四件在手裡慢慢成形的金工琺瑯——今天存下的是用身體示範、用手做。",

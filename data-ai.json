@@ -1,9 +1,18 @@
 {
- "exportedAt": "2026-12-18",
- "total": 1252,
- "fbCount": 1074,
+ "exportedAt": "2026-12-19",
+ "total": 1253,
+ "fbCount": 1075,
  "igCount": 178,
  "items": [
+  {
+   "title": "買 Mac 跑本地 AI：統一記憶體決定能跑多大模型",
+   "summary": "轉貼陳盟升 Darks 四張圖：Mac 統一記憶體焊在晶片上買完不能加，16–24GB 跑 9B–14B 小模型、64GB 70B 順手並可玩本地影片生成、128GB 以上大模型單機跑；記憶體決定能跑多大、頻寬決定跑多快，預算先放記憶體容量。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-18",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1917854062905040/",
+   "imageUrl": null
+  },
   {
    "title": "xQc 親自前滾翻給 Codex，騎士真的學會 Shift 翻滾閃避",
    "summary": "轉貼《跟著 xQc 學軟體工程》第 10 課影片：不會寫程式的實況主 xQc 親自錄前滾翻丟給 Codex，幾分鐘後遊戲騎士便能按 Shift 翻滾閃避，示範多模態 AI 看得懂動作示範；原始出處 post read 未回傳。",
