@@ -1,9 +1,45 @@
 {
- "exportedAt": "2026-12-19",
- "total": 1253,
- "fbCount": 1075,
+ "exportedAt": "2026-12-21",
+ "total": 1257,
+ "fbCount": 1079,
  "igCount": 178,
  "items": [
+  {
+   "title": "（內容讀不到，待補）",
+   "summary": "轉貼，post read 無 post_caption／media_ocr／video_transcript，內容與原始出處讀不到，待補。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-21",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1920123566011423/",
+   "imageUrl": null
+  },
+  {
+   "title": "（內容讀不到，待補）",
+   "summary": "轉貼，post read 無 post_caption／media_ocr／video_transcript，內容與原始出處讀不到，待補。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-21",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1920177699339343/",
+   "imageUrl": null
+  },
+  {
+   "title": "Claude Desktop「Dictate anywhere」：在任何 App 按住鍵說話打字",
+   "summary": "轉貼 Claude Desktop 設定截圖（post read 無文字說明、原始出處未回傳）：Dictate anywhere 按住指定鍵在任何 App 說話、自動清理成文字打在游標處，另有 Write for me（告訴 Claude 需求、它起草或編輯）與 Speak/Type 模式；截圖也提醒送出內容含語音與所選文字、Claude 可能出錯需檢查。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-20",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1919155432774903/",
+   "imageUrl": null
+  },
+  {
+   "title": "AI 全面接管生產力後，稀缺的是人類互動",
+   "summary": "轉貼 IEO讀什麼 圖卡引 Elon Musk（SpaceX 創辦人）：AI 全面接管生產力的未來，真正具備稀缺性的是「人類互動」，現場娛樂如演唱會、UFC 格鬥賽、舞台劇只要產品定義本身就是「人類」就永遠稀缺；原始出處 post read 未回傳。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-20",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1919812279375885/",
+   "imageUrl": null
+  },
   {
    "title": "買 Mac 跑本地 AI：統一記憶體決定能跑多大模型",
    "summary": "轉貼陳盟升 Darks 四張圖：Mac 統一記憶體焊在晶片上買完不能加，16–24GB 跑 9B–14B 小模型、64GB 70B 順手並可玩本地影片生成、128GB 以上大模型單機跑；記憶體決定能跑多大、頻寬決定跑多快，預算先放記憶體容量。",

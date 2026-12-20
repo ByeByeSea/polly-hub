@@ -1,14 +1,343 @@
 {
  "allTags": [
   "Ai",
-  "親子學習",
-  "生活與其他",
   "金工／河溪／琺瑯",
   "設計／陶藝",
-  "創業與品牌"
+  "生活與其他",
+  "創業與品牌",
+  "親子學習"
  ],
- "exportedAt": "2026-12-19",
+ "exportedAt": "2026-12-20",
  "issues": [
+  {
+   "date": "2026-12-20",
+   "headline": "今天先收一則：真菌住進木頭裡，讓狐火在木材上亮兩年——只是它一邊發光，一邊慢慢把木頭吃掉。",
+   "itemCount": 1,
+   "items": [
+    {
+     "author": "科技思潮",
+     "date": "2026-12-19",
+     "dateNote": "17:56",
+     "id": 155,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "瑞士 Empa 團隊把輪紋蜜環菌接種進白蠟木、山毛櫸、挪威楓、蘇格蘭松等木材，先泡水與營養液、培養數月，真菌分解木質素產生螢光素，木頭持續發綠光，就是古人記載的狐火；亮度第 3–4 個月達高峰，部分作品發光超過兩年，低密度松木保水好、光更強、損耗最少。代價是真菌會慢慢吃掉木頭，且必須保持濕潤、需要氧氣，乾掉光就消失；團隊用挪威楓雕的發光項鍊只是設計展示品、不是商品，保水問題未解。（來源：科技思潮，轉述 Empa 2026-12-18《Matter & Light》研究）",
+     "tag": "親子學習",
+     "title": "會發光的木頭：真菌住進木材，狐火亮兩年",
+     "url": "https://facebook.com/61582546645038/posts/pfbid0pVJ9uFErrRLdvhppT2EmDLVUGZymXddBsGwdLz6tTuHmNR2e9LNL4oXShNw6HC22l/"
+    }
+   ],
+   "note": "期數說明：2026-12-20 下午 Polly 直接分享連結「收錄」，先建本期收這一則；2026-12-21 08:00 出刊時再補入 2026-12-20 白天至 12-21 凌晨的 FB／IG／Threads 新儲存（appenditems 補入本期，不要重複建期）。目前 FB 直接收錄 1 則（科技思潮，非社團貼文）；其餘來源待明早出刊補齊，不要把未補的來源當作 0 則。",
+   "tags": [
+    "親子學習"
+   ],
+   "title": "珍藏日報 2026-12-20"
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "昨天存下的是 0.06mm 銀線編的蝴蝶、水滴停在戒面上的婚戒，還有一整排 sou to wa 的玻璃萬華鏡墜——細到幾乎看不見的材料，被做成戴得住的東西。",
+   "itemCount": 24,
+   "items": [
+    {
+     "author": "FB 關於Ai",
+     "date": "2026-12-20",
+     "dateNote": "01:39",
+     "id": 131,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "轉貼 Claude Desktop 設定截圖（post read 無文字說明、原始出處未回傳）：Dictate anywhere 按住指定鍵在任何 App 說話、自動清理成文字打在游標處，另有 Write for me 與 Speak/Type 模式，截圖也提醒送出內容含語音與所選文字、Claude 可能出錯需檢查。（來源：FB 關於Ai）",
+     "tag": "Ai",
+     "title": "Claude Desktop「Dictate anywhere」：在任何 App 按住鍵說話打字",
+     "url": "https://facebook.com/groups/1205134374177016/permalink/1919155432774903/"
+    },
+    {
+     "author": "@suigenkyo_kyoto",
+     "date": "2026-12-19",
+     "dateNote": null,
+     "id": 132,
+     "imageUrl": "https://www.instagram.com/p/DhIfoGjlMBI/media/?size=m",
+     "source": "IG",
+     "summary": "SUIGENKYO KYOTO 展示用 0.06mm 銀線製作蝴蝶墜的工藝過程影片。（收進：河溪Hokhe、琺瑯）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "0.06mm 銀線編蝴蝶墜",
+     "url": "https://www.instagram.com/reel/DhIfoGjlMBI/"
+    },
+    {
+     "author": "@kokuutokyo",
+     "date": "2026-12-19",
+     "dateNote": null,
+     "id": 133,
+     "imageUrl": "https://www.instagram.com/p/DhIXmroEwHY/media/?size=m",
+     "source": "IG",
+     "summary": "東京穀雨 kokuu 店頭追加 13 點「庭師の夢」戒指，枝晶水晶（dendritic quartz）裡的植物狀紋路每顆都不同，另追加藍碧璽水晶以 K18YG 鑲製的假日禮盒。（收進：河溪Hokhe）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "穀雨「庭師の夢」戒指：枝晶水晶裡的植物紋",
+     "url": "https://www.instagram.com/p/DhIXmroEwHY/"
+    },
+    {
+     "author": "@moi.lab.artroom",
+     "date": "2026-12-18",
+     "dateNote": null,
+     "id": 134,
+     "imageUrl": "https://www.instagram.com/p/DhGIJP3EsaS/media/?size=m",
+     "source": "IG",
+     "summary": "屏東勝利星村肆·我 MOI.Lab 一月金工課從一片黃銅開始，先繪製圖面（完整圖樣或點線幾何自由組合）再敲打紋理，成品往往不照想像發展、反而認識自己的風格。（收進：河溪Hokhe）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "屏東金工課：先在黃銅上畫畫，再敲紋理",
+     "url": "https://www.instagram.com/p/DhGIJP3EsaS/"
+    },
+    {
+     "author": "@song_crafting",
+     "date": "2026-12-17",
+     "dateNote": null,
+     "id": 135,
+     "imageUrl": "https://www.instagram.com/p/DhEwg_uil8P/media/?size=m",
+     "source": "IG",
+     "summary": "Yuxin Song（song_crafting）提醒做琺瑯時不要太開心唱歌——當天一切順利、心情大好，然後就發生了影片裡的意外。（收進：河溪Hokhe、琺瑯）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "琺瑯工作太開心唱歌，結果出事了",
+     "url": "https://www.instagram.com/reel/DhEwg_uil8P/"
+    },
+    {
+     "author": "@gilliganglass",
+     "date": "2026-12-17",
+     "dateNote": null,
+     "id": 136,
+     "imageUrl": "https://www.instagram.com/p/DhD8W1KSiZW/media/?size=m",
+     "source": "IG",
+     "summary": "Patrick Gilligan 的 grand feu 琺瑯錶盤製作進度：雕刻部分全部完成，Part 2 將完整示範上琺瑯燒製過程。（收進：雕金）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "大明火琺瑯錶盤 Part 1.5：雕刻完成",
+     "url": "https://www.instagram.com/reel/DhD8W1KSiZW/"
+    },
+    {
+     "author": "@sou_to_wa",
+     "date": "2026-12-16",
+     "dateNote": null,
+     "id": 137,
+     "imageUrl": "https://www.instagram.com/p/DhB6kXOzS1Q/media/?size=m",
+     "source": "IG",
+     "summary": "玻璃墜品牌 sou to wa 的「萬華鏡マーブル」製作中紀錄，文末還提到拿到澀柿、做了柿餅。（收進：河溪Hokhe）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "sou to wa 玻璃：萬華鏡大理石墜製作中",
+     "url": "https://www.instagram.com/reel/DhB6kXOzS1Q/"
+    },
+    {
+     "author": "@iam_hitomi",
+     "date": "2026-12-13",
+     "dateNote": null,
+     "id": 138,
+     "imageUrl": "https://www.instagram.com/p/Dg4zsmcMFek/media/?size=m",
+     "source": "IG",
+     "summary": "手雕師 Hitomi Miyazaki 說從放大鏡看進去，短短幾毫米裡藏著比想像更深的景色，屏息追著線條的時間很安靜。（收進：雕金）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "放大鏡下幾毫米裡的深景：手雕紀錄",
+     "url": "https://www.instagram.com/reel/Dg4zsmcMFek/"
+    },
+    {
+     "author": "@chihirosonoda",
+     "date": "2026-12-12",
+     "dateNote": null,
+     "id": 139,
+     "imageUrl": "https://www.instagram.com/p/Dg2ZU2hGKmU/media/?size=m",
+     "source": "IG",
+     "summary": "CHIHIRO SONODA 在代官山蔦屋的羊戒指、鳥胸針工作坊紀錄，忙到只拍到完成品，學員們還主動幫忙收拾。（收進：河溪Hokhe）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "羊戒指與鳥胸針工作坊：完成品合影",
+     "url": "https://www.instagram.com/p/Dg2ZU2hGKmU/"
+    },
+    {
+     "author": "@sou_to_wa",
+     "date": "2026-12-07",
+     "dateNote": null,
+     "id": 140,
+     "imageUrl": "https://www.instagram.com/p/Dgpaa0UzkNN/media/?size=m",
+     "source": "IG",
+     "summary": "sou to wa 大雪節氣的日常：家裡兩種水源（山水與自來水）因大雨暫停用山水，當日玻璃是萬華鏡墜《花の風》瑠璃色。（收進：河溪Hokhe）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "sou to wa 萬華鏡墜《花の風》-瑠璃色-",
+     "url": "https://www.instagram.com/reel/Dgpaa0UzkNN/"
+    },
+    {
+     "author": "@watosha_yanaka",
+     "date": "2026-12-05",
+     "dateNote": null,
+     "id": 141,
+     "imageUrl": "https://www.instagram.com/p/Dgj5bayE-2w/media/?size=m",
+     "source": "IG",
+     "summary": "東京谷中雜貨店ワト舎 10 週年企劃展，展出水銀ノ猫「怒っても花」黃銅胸針與凹版畫套組等作品，展期至 12/27。（收進：河溪Hokhe、琺瑯）",
+     "tag": "設計／陶藝",
+     "title": "ワト舎 10 週年展「つゞく」：怒っても花，黃銅胸針與凹版畫",
+     "url": "https://www.instagram.com/p/Dgj5bayE-2w/"
+    },
+    {
+     "author": "@chihirosonoda",
+     "date": "2026-11-26",
+     "dateNote": null,
+     "id": 142,
+     "imageUrl": "https://www.instagram.com/p/DgOVffoPLXE/media/?size=m",
+     "source": "IG",
+     "summary": "CHIHIRO SONODA 的「ちいさな天使」聖誕裝飾與小畫，於代官山蔦屋書店展出。（收進：河溪Hokhe）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "小小天使 Ornament：聖誕小畫",
+     "url": "https://www.instagram.com/p/DgOVffoPLXE/"
+    },
+    {
+     "author": "@sou_to_wa",
+     "date": "2026-11-08",
+     "dateNote": null,
+     "id": 143,
+     "imageUrl": "https://www.instagram.com/p/DfgOPT_TXfg/media/?size=m",
+     "source": "IG",
+     "summary": "sou to wa 新作上架：萬華鏡墜《緑の環》與積層墜《星降りの詩》，當晚 20:00 開購物車。（收進：河溪Hokhe）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "sou to wa 萬華鏡墜《緑の環》與積層墜《星降りの詩》新作",
+     "url": "https://www.instagram.com/reel/DfgOPT_TXfg/"
+    },
+    {
+     "author": "@sou_to_wa",
+     "date": "2025-12-07",
+     "dateNote": null,
+     "id": 144,
+     "imageUrl": "https://www.instagram.com/p/DR_R6T_kxSH/media/?size=m",
+     "source": "IG",
+     "summary": "sou to wa 積層墜《ビドリエラ》製作紀錄：每層圖案不同、疊起來成為一件作品，影片示範平面研磨機磨平側面。（收進：河溪Hokhe）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "sou to wa 積層墜《ビドリエラ》製作風景",
+     "url": "https://www.instagram.com/reel/DR_R6T_kxSH/"
+    },
+    {
+     "author": "@sou_to_wa",
+     "date": "2025-12-01",
+     "dateNote": null,
+     "id": 145,
+     "imageUrl": "https://www.instagram.com/p/DRwAEsXkzep/media/?size=m",
+     "source": "IG",
+     "summary": "sou to wa 積層墜《ビドリエラ》介紹：每層圖案各異、重疊後成為完整作品。（收進：河溪Hokhe、琺瑯）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "sou to wa 積層墜《ビドリエラ》：層層圖案疊成一件作品",
+     "url": "https://www.instagram.com/reel/DRwAEsXkzep/"
+    },
+    {
+     "author": "@art.mai.takayama",
+     "date": "2026-12-18",
+     "dateNote": null,
+     "id": 146,
+     "imageUrl": "https://www.instagram.com/p/DhF3yMzsd9r/media/?size=m",
+     "source": "IG",
+     "summary": "畫家髙山真衣談素材的成因：發明帶來便利也帶來退化，畫家作為生產者有時應優先選擇不便；天然顏料研究會展覽與顏料製作工作坊在新宿舉行。（收進：河溪Hokhe、琺瑯）",
+     "tag": "設計／陶藝",
+     "title": "天然顏料與岩繪具：AI 時代刻意保留不便",
+     "url": "https://www.instagram.com/reel/DhF3yMzsd9r/"
+    },
+    {
+     "author": "@xgadget_hide",
+     "date": "2026-12-18",
+     "dateNote": null,
+     "id": 147,
+     "imageUrl": "https://www.instagram.com/p/DhFhXqeTaaq/media/?size=m",
+     "source": "IG",
+     "summary": "Hide 的「Herbology」藥草學系列，全部從黃銅板材與線材切出、焊接而成的一點物，於人外商店魔法市通販至 12/31。（收進：河溪Hokhe）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "藥草學 Herbology：黃銅板線切出焊接的一點物",
+     "url": "https://www.instagram.com/reel/DhFhXqeTaaq/"
+    },
+    {
+     "author": "@iamowenchang",
+     "date": "2026-12-17",
+     "dateNote": null,
+     "id": 148,
+     "imageUrl": "https://www.instagram.com/p/DhEZQJwo5Jm/media/?size=m",
+     "source": "IG",
+     "summary": "歐文先生｜商品獵人介紹基隆七堵的百貨特賣會供應商倉庫限時開倉，第一場只開放兩天。（櫃別待確認）",
+     "tag": "生活與其他",
+     "title": "基隆七堵百貨特賣會供應商倉庫限時開倉",
+     "url": "https://www.instagram.com/reel/DhEZQJwo5Jm/"
+    },
+    {
+     "author": "@xiaoyangexploring",
+     "date": "2026-12-18",
+     "dateNote": null,
+     "id": 149,
+     "imageUrl": "https://www.instagram.com/p/DhFfVJBAU12/media/?size=m",
+     "source": "IG",
+     "summary": "小楊探索著拍下棲息純淨秘境溪畔的保育類鉛色水鶇，一抹粉霧藍。（櫃別待確認）",
+     "tag": "生活與其他",
+     "title": "溪畔粉霧藍：保育類鉛色水鶇",
+     "url": "https://www.instagram.com/reel/DhFfVJBAU12/"
+    },
+    {
+     "author": "Nick Hsiao @ifyouarelookingfornickthisisit（Threads）",
+     "date": "2026-12-18",
+     "dateNote": null,
+     "id": 150,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "藝術家 Lachlan Turczan 花 18 個月、失敗 8 次，做出戒面只靠表面張力停著一滴水、倒過來也不掉的婚戒，怕快動作與熱、蒸發可重做，預計 2027 年開放訂製。（來源：Threads @mooniiilll 新增儲存，Pitter 脆日報 2026-12-20）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "沒有鑽石的婚戒：一滴水停在戒面上",
+     "url": "https://www.threads.com/@ifyouarelookingfornickthisisit/post/DhGgTrQk2WB"
+    },
+    {
+     "author": "KUÂN KUÂN @kuan_kuan_studio（Threads）",
+     "date": "2026-12-16",
+     "dateNote": null,
+     "id": 151,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "姐弟經營、以自然植栽為靈感的金工品牌 KUÂN KUÂN 第一次到新加坡參加 12/19–12/20 Public Garden，想把大自然和宜蘭的烏鶖一起帶出台灣。（來源：Threads @mooniiilll 新增儲存，Pitter 脆日報 2026-12-20）",
+     "tag": "創業與品牌",
+     "title": "KUÂN KUÂN 第一次帶金工作品到新加坡參展",
+     "url": "https://www.threads.com/@kuan_kuan_studio/post/DhAlXW8E4xr"
+    },
+    {
+     "author": "薇創慢手作 @kikiart2008（Threads）",
+     "date": "2026-12-12",
+     "dateNote": null,
+     "id": 152,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "薇創慢手作實測韓國水黏土一年，除了捏塑還能灌膜做蠟燭杯與燭台，輕盈環保又耐火，下一支將示範結合歐式灰泥的版本。（來源：Threads @mooniiilll 新增儲存，Pitter 脆日報 2026-12-20）",
+     "tag": "設計／陶藝",
+     "title": "韓國水黏土實測一年：灌膜做蠟燭杯與燭台",
+     "url": "https://www.threads.com/@kikiart2008/post/Dg4IIEmkULk"
+    },
+    {
+     "author": "branch 選物 @branch.select（Threads）",
+     "date": "2026-11-14",
+     "dateNote": null,
+     "id": 153,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "branch 選物 23 歲裸辭經營選物店一年半，寄出近一百公斤從日本益子帶回的陶器時重新理解「選品」：偶然遇見的美好能在別人的日常裡繼續下去。（來源：Threads @mooniiilll 新增儲存，Pitter 脆日報 2026-12-20）",
+     "tag": "創業與品牌",
+     "title": "23 歲裸辭經營選物店：近百公斤益子陶器寄出時懂了選品",
+     "url": "https://www.threads.com/@branch.select/post/DfwPXdMnZYX"
+    },
+    {
+     "author": "Pei @pei._.illustration（Threads）",
+     "date": "2026-01-29",
+     "dateNote": null,
+     "id": 154,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "台灣插畫家 Pei 收到劍橋藝術學院（ARU）童書插畫研究所錄取通知與最高額 4,000 英鎊獎學金，她 2023 年才從零開始學畫，將分享作品集準備心路歷程。（來源：Threads @mooniiilll 新增儲存，Pitter 脆日報 2026-12-20）",
+     "tag": "親子學習",
+     "title": "從零學畫三年，錄取劍橋童書插畫研究所加最高獎學金",
+     "url": "https://www.threads.com/@pei._.illustration/post/DUGSzS7EtPS"
+    }
+   ],
+   "note": "期數說明：2026-12-20 08:00 出刊，期數日期 2026-12-19，收 2026-12-19 04:00 至 12-20 04:00（Asia/Taipei）的新儲存。當天凌晨 fb-ig-daily-sync-2026-12-20.json 不存在（04:00 同步只更新了關於Ai資料檔、IG 收藏櫃快照與 Ai資訊空間，未留下紀錄檔），已改以資料檔與 IG saved-posts 逐則核對出刊。FB 1 則（關於Ai 1、教育實驗室 0）。IG 逐則列出 18 則（收藏總數 32,162 → 32,180，淨增 +18，與列出則數一致；入櫃：河溪Hokhe +14、琺瑯 +5、雕金 +2，同一則進多櫃只列一次並標註櫃別；歐文先生與鉛色水鶇兩則未在河溪／琺瑯／雕金／金工櫃前兩頁找到，櫃別待確認）。Threads 5 則（Pitter 脆日報 2026-12-20 今日新增儲存 5 則；信中「最近新發現」3 則非新增儲存，不列入本期，完整內容在 Pitter 日報專區；脆日報 2026-12-17 與 2026-12-18 仍未收到，2026-12-16、2026-12-17 期仍待補入）。",
+   "tags": [
+    "Ai",
+    "金工／河溪／琺瑯",
+    "設計／陶藝",
+    "生活與其他",
+    "創業與品牌",
+    "親子學習"
+   ],
+   "title": "珍藏日報 2026-12-19"
+  },
   {
    "date": "2026-12-18",
    "headline": "昨天存下的是 Vuvu 把族語教進日常、買 Mac 先看記憶體，還有黃道牌、勿忘我與版畫原版——語言、工具與手作，都在決定什麼值得留下來。",
