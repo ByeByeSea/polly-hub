@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Polly 的珍藏</title>
-<meta name="description" content="珍藏日報、閱讀角落、Ai資訊、小故事卡，一個入口統整。">
+<meta name="description" content="珍藏日報、閱讀角落、Ai資訊、小故事卡、X 情報，一個入口統整。">
 <meta name="theme-color" content="#faf7f2">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -53,12 +53,13 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 40px}
 <body>
 <header>
   <h1>Polly 的珍藏</h1>
-  <div class="sub" id="sub">珍藏日報 · 閱讀角落 · Ai資訊 · 小故事卡</div>
+  <div class="sub" id="sub">珍藏日報 · 閱讀角落 · Ai資訊 · 小故事卡 · X 情報</div>
   <nav class="tabs" id="tabs">
     <button class="tab on" data-tab="ribao">珍藏日報</button>
     <button class="tab" data-tab="yuedu">閱讀角落</button>
     <button class="tab" data-tab="ai">Ai資訊</button>
     <button class="tab" data-tab="stories">小故事卡</button>
+    <button class="tab" data-tab="xintel">X 情報</button>
   </nav>
   <div id="panel"></div>
 </header>
@@ -194,7 +195,27 @@ function panelStories(){
   $("#main").innerHTML=`<h2>全部故事卡（${d.items.length} 張）</h2>`+d.items.map(storyCard).join("");
 }
 
-const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],stories:["data-stories.json",panelStories]};
+/* X 情報 */
+function fmtN(n){if(n==null)return "";if(n>=1e8)return (n/1e8).toFixed(2)+"億";if(n>=1e4)return (n/1e4).toFixed(1)+"萬";return n.toLocaleString();}
+function xCard(it){
+  const eng=[it.likes!=null?"♥ "+fmtN(it.likes):"",it.bookmarks!=null?"🔖 "+fmtN(it.bookmarks):"",it.reposts!=null?"🔁 "+fmtN(it.reposts):"",it.views!=null?"👁 "+fmtN(it.views):""].filter(Boolean).join(" · ");
+  const meta=["@"+it.handle,it.followers?fmtN(it.followers)+" 追蹤":"",it.time].filter(Boolean).join(" · ");
+  return `<a class="card" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer"><div><h3>${esc(it.summary)}</h3><div class="meta">${esc(meta)}</div>${eng?`<div class="sum">${esc(eng)}</div>`:""}<div class="orig">🔗 看原文</div></div></a>`;
+}
+function panelXintel(){
+  const d=cache.xintel;
+  $("#sub").textContent=`X 情報 · ${d.accountCount} 個帳號精選 · 更新 ${d.generatedAt}`;
+  $("#panel").innerHTML=`<div class="note">${esc(d.note)} 本檔抓到 ${d.fetchedCount}/${d.accountCount} 個帳號、近 24 小時 ${d.postsLast24h} 則，精選 ${d.items.length} 則。</div>`;
+  let html="";
+  for(const cat of d.categories){
+    const items=d.items.filter(i=>i.category===cat);
+    if(!items.length) continue;
+    html+=`<h2>${esc(cat)}（${items.length} 則）</h2>`+items.map(xCard).join("");
+  }
+  $("#main").innerHTML=html||'<div class="empty">尚無情報</div>';
+}
+
+const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],stories:["data-stories.json",panelStories],xintel:["data-xintel.json",panelXintel]};
 function show(name){
   tab=name;
   document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.tab===name));
