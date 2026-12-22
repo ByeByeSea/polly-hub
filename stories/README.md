@@ -7,6 +7,7 @@
 
 | 檔案 | 標題 | 日期 |
 | --- | --- | --- |
+| `first-principles.html` | 把問題拆到最底層（第一性原理） | 2026-12-22 |
 | `see-doctor.html` | 用英文看醫生 |
 | `take-mrt.html` | 用英文搭捷運 |
 | `zoo.html` | 用英文逛動物園 |
