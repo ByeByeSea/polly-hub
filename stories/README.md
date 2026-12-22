@@ -8,19 +8,6 @@
 | 檔案 | 標題 | 日期 |
 | --- | --- | --- |
 | `first-principles.html` | 把問題拆到最底層（第一性原理） | 2026-12-22 |
-| `see-doctor.html` | 用英文看醫生 |
-| `take-mrt.html` | 用英文搭捷運 |
-| `zoo.html` | 用英文逛動物園 |
-| `birthday-party.html` | 用英文過生日派對 |
-| `weather.html` | 用英文聊天氣 |
-| `snowman.html` | 用英文堆雪人 |
-| `buy-fruit.html` | 用英文在超市買水果 |
-| `phone-call.html` | 用英文打電話 |
-| `ask-time.html` | 用英文問時間 |
-| `swimming-pool.html` | 用英文去游泳池 |
-| `buy-gift.html` | 用英文買一份禮物 |
-| `ask-directions.html` | 用英文問路：廁所在哪裡？ |
-| `borrow-things.html` | 在學校用英文借東西 |
 | `winter-solstice.html` | 把太陽吃回來（冬至湯圓） |
 | `hope-diamond.html` | 一顆坐郵車旅行的藍色鑽石（希望之鑽） | 2026-12-16 |
 | `christmas-truce.html` | 平安夜，敵人唱起同一首歌（聖誕休戰） | 2026-12-17 |
@@ -47,16 +34,12 @@
 | `voice-game.html` | 用說話做遊戲 | 2026-12-17 |
 | `good-questions.html` | 好問題的魔法 | 2026-12-17 |
 | `exponential.html` | 一粒米變成一座山 | 2026-12-17 |
-| `word-travelers.html` | 單字旅行者 | 2026-12-17 |
-| `orange-color.html` | 橘子先，還是顏色先？ | 2026-12-17 |
 | `map-lies.html` | 地圖為什麼會騙人？ | 2026-12-17 |
 | `mariana-trench.html` | 地球上最深的地方 | 2026-12-17 |
 | `green-sahara.html` | 沙漠底下，藏著一座湖 | 2026-12-17 |
 | `kuroshio.html` | 台灣旁邊的暖流高速公路 | 2026-12-17 |
 | `date-line.html` | 今天和昨天只隔一條線 | 2026-12-17 |
 | `spinning-earth.html` | 地球在轉，我們為什麼沒感覺？ | 2026-12-17 |
-| `order-food.html` | 用英文點一份餐 | 2026-12-17 |
-| `introduce-myself.html` | Hi! 用英文介紹自己 | 2026-12-17 |
 | `fraction-pizza.html` | 披薩切一切，分數跑出來 | 2026-12-17 |
 | `symmetry.html` | 世界是對稱的嗎？ | 2026-12-17 |
 | `first-aid.html` | 流鼻血、燙傷怎麼辦？ | 2026-12-17 |
