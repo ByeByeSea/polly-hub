@@ -8,6 +8,146 @@
       "url": "stories/first-principles.html"
     },
     {
+      "title": "恐龍骨頭會說話",
+      "tag": "恐龍 · 化石",
+      "date": "2026-12-17",
+      "summary": "從一根骨頭猜出整隻恐龍。",
+      "url": "stories/dino-fossil.html"
+    },
+    {
+      "title": "史萊姆為什麼會彈？",
+      "tag": "科學 · 聚合物",
+      "date": "2026-12-17",
+      "summary": "黏黏的史萊姆藏著分子小秘密。",
+      "url": "stories/slime-science.html"
+    },
+    {
+      "title": "粉紅色的動物們",
+      "tag": "動物 · 顏色",
+      "date": "2026-12-17",
+      "summary": "火烈鳥為什麼是粉紅色的？",
+      "url": "stories/pink-animals.html"
+    },
+    {
+      "title": "長板為什麼不會倒？",
+      "tag": "物理 · 平衡",
+      "date": "2026-12-17",
+      "summary": "滑長板時身體在做數學。",
+      "url": "stories/longboard.html"
+    },
+    {
+      "title": "一張紙變成小動物",
+      "tag": "手作 · 摺紙",
+      "date": "2026-12-17",
+      "summary": "摺紙的每一步都是幾何。",
+      "url": "stories/cute-craft.html"
+    },
+    {
+      "title": "墨水為什麼黏得住？",
+      "tag": "科學 · 表面張力",
+      "date": "2026-12-17",
+      "summary": "魷魚墨水和黏性科學。",
+      "url": "stories/splatoon-ink.html"
+    },
+    {
+      "title": "電腦只會說兩個字",
+      "tag": "程式 · 二進位",
+      "date": "2026-12-17",
+      "summary": "0和1怎麼變成遊戲和照片？",
+      "url": "stories/binary-code.html"
+    },
+    {
+      "title": "AI怎麼學會認貓？",
+      "tag": "AI · 機器學習",
+      "date": "2026-12-17",
+      "summary": "餵很多照片，AI自己找規律。",
+      "url": "stories/ai-learns.html"
+    },
+    {
+      "title": "羅馬人蓋的路",
+      "tag": "歷史 · 羅馬",
+      "date": "2026-12-17",
+      "summary": "兩千年的路為什麼還在？",
+      "url": "stories/roman-empire.html"
+    },
+    {
+      "title": "質數是數字裡的孤獨俠",
+      "tag": "數學 · 質數",
+      "date": "2026-12-17",
+      "summary": "不能被整除的數字有什麼用？",
+      "url": "stories/prime-numbers.html"
+    },
+    {
+      "title": "紅石為什麼像電線？",
+      "tag": "遊戲 · 電路邏輯",
+      "date": "2026-12-17",
+      "summary": "Minecraft紅石背後的真電路。",
+      "url": "stories/minecraft-redstone.html"
+    },
+    {
+      "title": "調飲料也是化學",
+      "tag": "生活 · 密度分層",
+      "date": "2026-12-17",
+      "summary": "漂亮分層飲料的密度秘密。",
+      "url": "stories/drink-mixing.html"
+    },
+    {
+      "title": "希臘神話裡的怪物",
+      "tag": "神話 · 希臘",
+      "date": "2026-12-17",
+      "summary": "牛頭人、美杜莎背後的故事。",
+      "url": "stories/greek-myth.html"
+    },
+    {
+      "title": "火山怎麼長大？",
+      "tag": "地理 · 火山",
+      "date": "2026-12-17",
+      "summary": "一座島從海底冒出來。",
+      "url": "stories/volcano.html"
+    },
+    {
+      "title": "蜜蜂用舞蹈說話",
+      "tag": "動物 · 溝通",
+      "date": "2026-12-17",
+      "summary": "搖擺舞藏著方向和距離。",
+      "url": "stories/bee-dance.html"
+    },
+    {
+      "title": "月亮為什麼會變形？",
+      "tag": "天文 · 月相",
+      "date": "2026-12-17",
+      "summary": "月亮沒變，是光的角度變了。",
+      "url": "stories/moon-phases.html"
+    },
+    {
+      "title": "橋怎麼撐住重量？",
+      "tag": "工程 · 結構",
+      "date": "2026-12-17",
+      "summary": "三角形是橋的好朋友。",
+      "url": "stories/bridge.html"
+    },
+    {
+      "title": "聲音怎麼跑進耳朵？",
+      "tag": "物理 · 聲波",
+      "date": "2026-12-17",
+      "summary": "看不見的波把話送過來。",
+      "url": "stories/sound-waves.html"
+    },
+    {
+      "title": "種子的旅行方法",
+      "tag": "植物 · 傳播",
+      "date": "2026-12-17",
+      "summary": "飛、黏、被吃掉，種子各有招。",
+      "url": "stories/seed-travel.html"
+    },
+    {
+      "title": "影子可以看時間",
+      "tag": "天文 · 日晷",
+      "date": "2026-12-17",
+      "summary": "古人用影子做時鐘。",
+      "url": "stories/shadow-clock.html"
+    },
+    {
       "title": "太空寶寶回不了家？",
       "tag": "太空 · 回家路線",
       "date": "2026-12-17",
@@ -148,11 +288,172 @@
       "url": "stories/blacksmith.html"
     },
     {
+      "title": "用英文搭計程車",
+      "tag": "實用英文 · 計程車",
+      "date": "2026-12-17",
+      "summary": "To the hotel, please. 繫安全帶、看跳表付錢。",
+      "url": "stories/taxi.html"
+    },
+    {
+      "title": "用英文飯店入住",
+      "tag": "實用英文 · 飯店",
+      "date": "2026-12-17",
+      "summary": "We have a reservation. 選房型、拿房卡、問早餐。",
+      "url": "stories/hotel.html"
+    },
+    {
+      "title": "用英文逛歐洲市集",
+      "tag": "實用英文 · 歐洲市集",
+      "date": "2026-12-17",
+      "summary": "May I try the cheese, please? 試吃、買半公斤、算歐元。",
+      "url": "stories/europe-market.html"
+    },
+    {
+      "title": "用英文買糖果巧克力",
+      "tag": "實用英文 · 糖果店",
+      "date": "2026-12-17",
+      "summary": "May I try one? 試吃、選甜的酸的、禮物包裝。",
+      "url": "stories/candy-shop.html"
+    },
+    {
+      "title": "用英文去機場",
+      "tag": "實用英文 · 機場",
+      "date": "2026-12-17",
+      "summary": "I'd like to check in. 報到、選靠窗座位、找登機門。",
+      "url": "stories/airport.html"
+    },
+    {
+      "title": "用英文逛便利商店",
+      "tag": "實用英文 · 便利商店",
+      "date": "2026-12-17",
+      "summary": "Excuse me, where is the milk? 找東西、加熱嗎、結帳。",
+      "url": "stories/convenience-store.html"
+    },
+    {
+      "title": "用英文逛冰淇淋店",
+      "tag": "實用英文 · 冰淇淋店",
+      "date": "2026-12-17",
+      "summary": "Can I taste the strawberry, please? 試吃、選口味、加料。",
+      "url": "stories/ice-cream-shop.html"
+    },
+    {
+      "title": "用英文買麥當勞",
+      "tag": "實用英文 · 麥當勞",
+      "date": "2026-12-17",
+      "summary": "To go, please. 點餐、加薯條、算帳單。",
+      "url": "stories/mcdonalds.html"
+    },
+    {
+      "title": "用英文看醫生",
+      "tag": "實用英文 · 看醫生",
+      "date": "2026-12-17",
+      "summary": "I don't feel well. 跟醫生說哪裡不舒服，配合檢查拿藥。",
+      "url": "stories/see-doctor.html"
+    },
+    {
+      "title": "用英文搭捷運",
+      "tag": "實用英文 · 搭捷運",
+      "date": "2026-12-17",
+      "summary": "Which train goes to the zoo? 問路、數站數，一路搭到動物園。",
+      "url": "stories/take-mrt.html"
+    },
+    {
+      "title": "用英文逛動物園",
+      "tag": "實用英文 · 動物園",
+      "date": "2026-12-17",
+      "summary": "Look! It's a giraffe! 找動物、形容牠、禮貌拍照。",
+      "url": "stories/zoo.html"
+    },
+    {
+      "title": "用英文過生日派對",
+      "tag": "實用英文 · 生日派對",
+      "date": "2026-12-17",
+      "summary": "Happy birthday, Mia! 送禮物、吹蠟燭數數、選蛋糕。",
+      "url": "stories/birthday-party.html"
+    },
+    {
+      "title": "用英文聊天氣",
+      "tag": "實用英文 · 天氣",
+      "date": "2026-12-17",
+      "summary": "What's the weather like today? 看窗外播報天氣。",
+      "url": "stories/weather.html"
+    },
+    {
+      "title": "用英文堆雪人",
+      "tag": "實用英文 · 堆雪人",
+      "date": "2026-12-17",
+      "summary": "Let's build a snowman! 滾雪球、裝紅蘿蔔鼻子、拍照。",
+      "url": "stories/snowman.html"
+    },
+    {
+      "title": "用英文在超市買水果",
+      "tag": "實用英文 · 超市",
+      "date": "2026-12-17",
+      "summary": "Excuse me, where are the apples? 找水果、問價錢、算帳單。",
+      "url": "stories/buy-fruit.html"
+    },
+    {
+      "title": "用英文打電話",
+      "tag": "實用英文 · 打電話",
+      "date": "2026-12-17",
+      "summary": "Hello, this is Anna. 打電話約朋友一起玩。",
+      "url": "stories/phone-call.html"
+    },
+    {
+      "title": "用英文問時間",
+      "tag": "實用英文 · 問時間",
+      "date": "2026-12-17",
+      "summary": "Excuse me, what time is it? 在車站問時間不遲到。",
+      "url": "stories/ask-time.html"
+    },
+    {
+      "title": "用英文去游泳池",
+      "tag": "實用英文 · 游泳池",
+      "date": "2026-12-17",
+      "summary": "One ticket, please. 買票、租毛巾、找更衣室。",
+      "url": "stories/swimming-pool.html"
+    },
+    {
+      "title": "用英文買一份禮物",
+      "tag": "實用英文 · 買東西",
+      "date": "2026-12-17",
+      "summary": "三句魔法句走進禮物店，選禮物、問價錢、包裝算帳，全部自己用英文說。",
+      "url": "stories/buy-gift.html"
+    },
+    {
+      "title": "用英文問路：廁所在哪裡？",
+      "tag": "實用英文 · 問路",
+      "date": "2026-12-17",
+      "summary": "在機場肚子痛，Excuse me 開口問路，聽懂直走左轉找到廁所。",
+      "url": "stories/ask-directions.html"
+    },
+    {
+      "title": "在學校用英文借東西",
+      "tag": "實用英文 · 在學校",
+      "date": "2026-12-17",
+      "summary": "Can I borrow your pencil? 跟同學借文具，借了記得說謝謝和還回去。",
+      "url": "stories/borrow-things.html"
+    },
+    {
       "title": "把太陽吃回來",
       "tag": "節氣 · 冬至湯圓",
       "date": "2026-12-17",
       "summary": "一年夜最長的一天，搓一顆圓圓的湯圓，把太陽吃回來。",
       "url": "stories/winter-solstice.html"
+    },
+    {
+      "title": "用英文點一份餐",
+      "tag": "英文會話 · 餐廳",
+      "date": "2026-12-17",
+      "summary": "三句魔法句學起來，跟只說英文的服務生點餐、算帳單。",
+      "url": "stories/order-food.html"
+    },
+    {
+      "title": "Hi! 用英文介紹自己",
+      "tag": "英文會話 · 交朋友",
+      "date": "2026-12-17",
+      "summary": "拼出自己的英文自我介紹，30 秒真人挑戰。",
+      "url": "stories/introduce-myself.html"
     },
     {
       "title": "披薩切一切，分數跑出來",
@@ -174,6 +475,20 @@
       "date": "2026-12-17",
       "summary": "捏軟鼻翼前傾、沖脫泡蓋送，正確步驟一次學會。",
       "url": "stories/first-aid.html"
+    },
+    {
+      "title": "單字旅行者",
+      "tag": "英文 · 世界",
+      "date": "2026-12-17",
+      "summary": "tea、ketchup、kangaroo 從哪個國家來？猜完蓋入境章。",
+      "url": "stories/word-travelers.html"
+    },
+    {
+      "title": "橘子先，還是顏色先？",
+      "tag": "英文 · 顏色",
+      "date": "2026-12-17",
+      "summary": "英文以前沒有「橘色」這個詞，喬叟只能說狐狸在黃色和紅色之間。",
+      "url": "stories/orange-color.html"
     },
     {
       "title": "地圖為什麼會騙人？",
