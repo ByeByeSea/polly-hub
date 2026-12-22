@@ -1,7 +1,7 @@
 {
- "exportedAt": "2026-12-21",
- "total": 1257,
- "fbCount": 1079,
+ "exportedAt": "2026-12-22",
+ "total": 1260,
+ "fbCount": 1082,
  "igCount": 178,
  "items": [
   {
@@ -20,6 +20,33 @@
    "date": "2026-12-21",
    "source": "FB 關於Ai",
    "url": "https://facebook.com/groups/1205134374177016/permalink/1920177699339343/",
+   "imageUrl": null
+  },
+  {
+   "title": "（內容讀不到，待補）",
+   "summary": "轉貼，post read 僅回傳無法辨識的 media_ocr 片段，無 post_caption／video_transcript，內容與原始出處讀不到，待補。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-21",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1920445765979203/",
+   "imageUrl": null
+  },
+  {
+   "title": "Cloud Desktop 與 Grok Build 雲端桌面截圖",
+   "summary": "轉貼截圖，media_ocr 僅見 Cloud Desktop（cursor.com）、System and Xcode diagnostics、Grok Build 與 Apple Virtual Machine 等字樣，無 post_caption／video_transcript，完整內容與原始出處讀不到。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-21",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1920519035971876/",
+   "imageUrl": null
+  },
+  {
+   "title": "Twinkle Hub：七個司法管轄區政府與國會開放資料一站查詢",
+   "summary": "轉貼 Twinkle Hub（Developer tier）介紹：彙整七個司法管轄區的政府與國會開放資料——法規、法院判決、國會紀錄、採購——在同一個可查詢介面，每筆結果附來源與授權，可加入 Claude；原始出處 post read 未回傳。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-21",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1920521492638297/",
    "imageUrl": null
   },
   {
