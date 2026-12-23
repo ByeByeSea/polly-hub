@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Polly 的珍藏</title>
-<meta name="description" content="珍藏日報、閱讀角落、Ai資訊、小故事卡、X 情報，一個入口統整。">
+<meta name="description" content="珍藏日報、閱讀角落、Ai資訊、小故事卡、X 情報、睡前故事，一個入口統整。">
 <meta name="theme-color" content="#faf7f2">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -47,19 +47,25 @@ h2{font-size:15px;color:var(--muted);letter-spacing:.15em;margin:22px 0 8px}
 .col b{font-size:15px}.col span{color:var(--muted);font-size:13px}
 .note{color:var(--muted);font-size:13px;background:var(--chip);border-radius:12px;padding:12px 14px;margin-bottom:16px}
 .empty{text-align:center;color:var(--muted);padding:60px 0}
+.ep{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+.ep h3{margin:0 0 4px;font-size:15px;line-height:1.45}
+.ep audio{width:100%;margin-top:8px}
+.subbtn{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:7px 16px;text-decoration:none;font-weight:600;font-size:14px;margin:4px 0 8px}
+.rss{word-break:break-all;font-size:12px;color:var(--muted)}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 40px}
 </style>
 </head>
 <body>
 <header>
   <h1>Polly 的珍藏</h1>
-  <div class="sub" id="sub">珍藏日報 · 閱讀角落 · Ai資訊 · 小故事卡 · X 情報</div>
+  <div class="sub" id="sub">珍藏日報 · 閱讀角落 · Ai資訊 · 小故事卡 · X 情報 · 睡前故事</div>
   <nav class="tabs" id="tabs">
     <button class="tab on" data-tab="ribao">珍藏日報</button>
     <button class="tab" data-tab="yuedu">閱讀角落</button>
     <button class="tab" data-tab="ai">Ai資訊</button>
     <button class="tab" data-tab="stories">小故事卡</button>
     <button class="tab" data-tab="xintel">X 情報</button>
+    <button class="tab" data-tab="bedtime">睡前故事</button>
   </nav>
   <div id="panel"></div>
 </header>
@@ -215,12 +221,57 @@ function panelXintel(){
   $("#main").innerHTML=html||'<div class="empty">尚無情報</div>';
 }
 
-const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],stories:["data-stories.json",panelStories],xintel:["data-xintel.json",panelXintel]};
+
+/* 睡前故事（資料內嵌，排程推送 index.html 即帶上，不另開 data 檔） */
+const BEDTIME={"feed": "https://muse.ai/podcasts/feed/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a", "groups": [{"title": "《說不完的故事》", "episodes": [{"n": 1, "title": "說不完的故事床邊導讀 第1集：幻想國的危機", "duration": 947, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-31fe3906-eeb3-4f6a-a7ea-f4c67c416f49.mp3"}, {"n": 2, "title": "說不完的故事床邊導讀 第2集：奧特里歐的任務", "duration": 866, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-d978e73d-770d-40d5-93ff-ef280bde0d8a.mp3"}, {"n": 3, "title": "說不完的故事床邊導讀 第3集：老者莫拉", "duration": 829, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-7c907b0b-33d8-4069-a720-655352dcc23b.mp3"}, {"n": 4, "title": "說不完的故事床邊導讀 第4集：數大者一戈拉木", "duration": 959, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-4871aa0b-acc6-4422-871a-c4c589f60878.mp3"}, {"n": 5, "title": "說不完的故事床邊導讀 第5集：小矮人夫婦", "duration": 968, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-39218d0d-b94c-48a6-9cff-ad420afc7759.mp3"}, {"n": 6, "title": "說不完的故事床邊導讀 第6集：三道魔門", "duration": 850, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-ed7b5e8a-677d-4238-aff3-470e7a004138.mp3"}, {"n": 7, "title": "說不完的故事床邊導讀 第7集：沉默之聲", "duration": 761, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-679674f6-0674-4f46-a976-87f3ebd6f52a.mp3"}, {"n": 8, "title": "說不完的故事床邊導讀 第8集：巨風魔", "duration": 1000, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-3b4467f8-561e-483b-aecc-9b3d4f0584f9.mp3"}, {"n": 9, "title": "說不完的故事床邊導讀 第9集：鬼城", "duration": 973, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-c457386a-8ff7-40d2-8201-4b5c860b363a.mp3"}, {"n": 10, "title": "說不完的故事床邊導讀 第10集：飛向象牙塔", "duration": 1003, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-2ca48f6c-00ec-4d9a-87c8-ceead672b45e.mp3"}, {"n": 11, "title": "說不完的故事床邊導讀 第11集：孩童女王", "duration": 932, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-19547aa3-f815-47aa-b6f2-99abc0c93aba.mp3"}, {"n": 12, "title": "說不完的故事床邊導讀 第12集：漂泊山老人", "duration": 1011, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-49b37241-cbc7-49da-b6e5-db6c01ef7224.mp3"}, {"n": 13, "title": "說不完的故事床邊導讀 第13集：黑夜森林──翡麗林", "duration": 762, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-e692fb01-9a80-4ff2-9292-b77698f4aca1.mp3"}, {"n": 14, "title": "說不完的故事床邊導讀 第14集：彩色沙漠", "duration": 853, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-970e3ab8-de7c-4c03-b487-578d3e122a86.mp3"}, {"n": 15, "title": "說不完的故事床邊導讀 第15集：多彩死神", "duration": 882, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-3f9206f8-7217-4153-a457-c864681e7dcd.mp3"}, {"n": 16, "title": "說不完的故事床邊導讀 第16集：阿瑪干斯銀城", "duration": 848, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-e5b39552-dbd2-4f43-8f07-6f3c015c096f.mp3"}, {"n": 17, "title": "說不完的故事床邊導讀 第17集：海因瑞克的龍", "duration": 804, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-e5936762-dc2d-4413-93c2-6fb2c844dd39.mp3"}, {"n": 18, "title": "說不完的故事床邊導讀 第18集：阿卡里人", "duration": 942, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-585342ba-52fd-4786-9c67-cb217993ce71.mp3"}, {"n": 19, "title": "說不完的故事床邊導讀 第19集：一路上這一伙人", "duration": 859, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-a322845c-7140-481a-8513-c6254371ac4d.mp3"}, {"n": 20, "title": "說不完的故事床邊導讀 第20集：能見之手", "duration": 974, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-d8417f0e-0f82-48e8-b441-9a04a487683d.mp3"}, {"n": 21, "title": "說不完的故事床邊導讀 第21集：星空修道院", "duration": 823, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-bcf005c8-4e7f-48b9-8d62-3c0487ed2d7c.mp3"}, {"n": 22, "title": "說不完的故事床邊導讀 第22集：戰鬥", "duration": 871, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-569970a0-e1dd-42d9-a46c-42bc044f00d5.mp3"}, {"n": 23, "title": "說不完的故事床邊導讀 第23集：古帝王之城", "duration": 940, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-e6b2e3fd-7f19-4a56-95a4-3d52d81c66ab.mp3"}, {"n": 24, "title": "說不完的故事床邊導讀 第24集：葉耀拉媽媽", "duration": 995, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-23dde883-0023-4a0b-ae9f-94b3988d3365.mp3"}, {"n": 25, "title": "說不完的故事床邊導讀 第25集：圖畫礦", "duration": 954, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-c50f66a1-208f-4973-8751-0876a8026ada.mp3"}, {"n": 26, "title": "說不完的故事床邊導讀 第26集：生命之水", "duration": 1024, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-ae4811ff-c4a2-4934-ab5b-b07adc415c68.mp3"}]}, {"title": "《長襪皮皮》", "episodes": [{"n": 1, "title": "長襪皮皮床邊導讀 第1集：皮皮搬進亂糟糟別墅", "duration": 819, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-47b66d65-1ec6-4462-b120-0664d45cafc9.mp3"}, {"n": 2, "title": "長襪皮皮床邊導讀 第2集：「找東西大王」大打一架", "duration": 899, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-2be0ee6e-ca68-4648-9534-54a9cf22e4a5.mp3"}, {"n": 3, "title": "長襪皮皮床邊導讀 第3集：皮皮和警察大玩追逐戰", "duration": 730, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-c77330ff-5ded-49ba-8ea7-7fbbeb48a455.mp3"}, {"n": 4, "title": "長襪皮皮床邊導讀 第4集：皮皮去上學", "duration": 817, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-989c784b-4540-4df7-ae82-d7fa4d364069.mp3"}, {"n": 5, "title": "長襪皮皮床邊導讀 第5集：皮皮家的神奇樹幹", "duration": 890, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-3510733a-1a88-4e1e-96c6-381543637936.mp3"}, {"n": 6, "title": "長襪皮皮床邊導讀 第6集：皮皮去野餐", "duration": 904, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-0a095cf5-5c4c-40c4-a10a-c02ed80a6782.mp3"}, {"n": 7, "title": "長襪皮皮床邊導讀 第7集：皮皮看馬戲團表演", "duration": 902, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-13a2dbef-7f2c-44d8-8689-e12cf68d5bd8.mp3"}, {"n": 8, "title": "長襪皮皮床邊導讀 第8集：小偷上門", "duration": 773, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-ee085bbe-c0b2-449a-a06b-b93cebc13588.mp3"}, {"n": 9, "title": "長襪皮皮床邊導讀 第9集：皮皮喝下午茶", "duration": 910, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-38ce2b43-f227-4e78-ae0a-326169e224ab.mp3"}, {"n": 10, "title": "長襪皮皮床邊導讀 第10集：皮皮救人", "duration": 729, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-1a33496e-eea0-419c-8924-e4606f8696a2.mp3"}, {"n": 11, "title": "長襪皮皮床邊導讀 第11集：皮皮的慶生會", "duration": 924, "url": "https://muse.ai/podcasts/media/917525688111233/32e7e502-e314-42c5-80dd-77caebefb48a/ep-d36079da-0c7f-44c3-aa51-74c83a69edda.mp3"}]}]};
+function fmtDur(sec){const m=Math.floor(sec/60),s2=sec%60;return m+" 分 "+String(s2).padStart(2,"0")+" 秒";}
+function epCard(ep){
+  return `<div class="ep"><h3>${esc(ep.title)}</h3><div class="meta">約 ${fmtDur(ep.duration)}</div><audio controls preload="none" src="${esc(ep.url)}"></audio><div class="orig"><a href="${esc(ep.url)}" style="color:var(--accent);text-decoration:none">🔗 開啟音檔</a></div></div>`;
+}
+function renderBedtime(groups){
+  const total=groups.reduce((n,g)=>n+g.episodes.length,0);
+  $("#sub").textContent=`睡前故事 · 小熊家睡前故事集共 ${total} 集`;
+  $("#panel").innerHTML=`<div class="note">一章一集，照順序連續播放；播完會自動接下一集。也可以訂閱到 Podcast app 慢慢聽。<br><a class="subbtn" href="podcast://${BEDTIME.feed.replace("https://","")}">🎧 在 Podcasts 追蹤</a><div class="rss">RSS：${esc(BEDTIME.feed)}</div></div>`;
+  $("#main").innerHTML=groups.map(g=>`<h2>${esc(g.title)}（${g.episodes.length} 集）</h2>`+g.episodes.map(epCard).join("")).join("");
+  const audios=[...document.querySelectorAll(".ep audio")];
+  audios.forEach((a,i)=>{
+    a.addEventListener("play",()=>audios.forEach(o=>{if(o!==a)o.pause();}));
+    a.addEventListener("ended",()=>{if(audios[i+1])audios[i+1].play();});
+  });
+}
+function panelBedtime(){
+  renderBedtime(BEDTIME.groups);
+  /* 若 feed 允許跨站讀取，自動換成最新集數；失敗就用內嵌清單 */
+  fetch(BEDTIME.feed).then(r=>r.text()).then(xml=>{
+    const doc=new DOMParser().parseFromString(xml,"text/xml");
+    const items=[...doc.querySelectorAll("item")].map(it=>({
+      title:it.querySelector("title")?.textContent||"",
+      url:it.querySelector("enclosure")?.getAttribute("url")||"",
+      duration:parseDuration(it.getElementsByTagName("itunes:duration")[0]?.textContent||"")
+    })).filter(e=>e.title&&e.url);
+    if(items.length<=37) return;
+    const groups=BEDTIME.groups.map(g=>({title:g.title,episodes:[]}));
+    for(const e of items){
+      const gi=e.title.startsWith("長襪皮皮")?1:0;
+      const m=e.title.match(/第(\d+)集/); e.n=m?+m[1]:999;
+      groups[gi].episodes.push(e);
+    }
+    groups.forEach(g=>g.episodes.sort((a,b)=>a.n-b.n));
+    if(tab==="bedtime") renderBedtime(groups);
+  }).catch(()=>{});
+}
+function parseDuration(t){
+  const p=t.split(":").map(Number);
+  if(p.some(isNaN)) return 0;
+  return p.reduce((a,b)=>a*60+b,0);
+}
+
+const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],stories:["data-stories.json",panelStories],xintel:["data-xintel.json",panelXintel],bedtime:[null,panelBedtime]};
 function show(name){
   tab=name;
   document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.tab===name));
   $("#panel").innerHTML="";$("#main").innerHTML='<div class="empty">載入中…</div>';
-  load(name,TABS[name][0]).then(()=>{if(tab===name)TABS[name][1]();})
+  (TABS[name][0]?load(name,TABS[name][0]):Promise.resolve()).then(()=>{if(tab===name)TABS[name][1]();})
     .catch(()=>{$("#main").innerHTML='<div class="empty">資料載入失敗，請重新整理</div>';});
 }
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>show(b.dataset.tab));
