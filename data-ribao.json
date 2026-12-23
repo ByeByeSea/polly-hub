@@ -1,18 +1,165 @@
 {
  "allTags": [
   "Ai",
-  "親子學習",
   "金工／河溪／琺瑯",
-  "設計／陶藝",
+  "創業與品牌",
   "生活與其他",
-  "創業與品牌"
+  "親子學習",
+  "設計／陶藝"
  ],
- "exportedAt": "2026-12-22",
+ "exportedAt": "2026-12-23",
  "issues": [
+  {
+   "date": "2026-12-22",
+   "headline": "軟體若完全免費，瓶頸只會往後移到注意力；同一天還存了白蝶貝蒔絵項鍊、金山圍爐與陶藝、VCA 古董珠寶展，以及公司開戶與用 Muse 蒐集題材的方法——工具變快之後，慢的仍是人要親自做的那一段。",
+   "itemCount": 11,
+   "items": [
+    {
+     "author": "FB 關於Ai",
+     "date": "2026-12-22",
+     "dateNote": "18:12",
+     "id": 171,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "轉貼，post read 無 post_caption／media_ocr／video_transcript，內容與原始出處讀不到，待補。（來源：FB 關於Ai）",
+     "tag": "Ai",
+     "title": "關於Ai 轉貼（內容讀不到，待補）",
+     "url": "https://facebook.com/groups/1205134374177016/permalink/1921829862507460/"
+    },
+    {
+     "author": "FB 關於Ai",
+     "date": "2026-12-22",
+     "dateNote": "19:48",
+     "id": 172,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "轉貼，post read 無 post_caption／media_ocr／video_transcript，內容與原始出處讀不到，待補。（來源：FB 關於Ai）",
+     "tag": "Ai",
+     "title": "關於Ai 轉貼（內容讀不到，待補）",
+     "url": "https://facebook.com/groups/1205134374177016/permalink/1921900719167041/"
+    },
+    {
+     "author": "FB 關於Ai",
+     "date": "2026-12-22",
+     "dateNote": "20:39",
+     "id": 173,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "轉貼 @davidyctseng 圖卡：假設軟體完全免費、供給放大千倍但注意力不變，誰創造與獲得價值要重算；廚房變快 500 倍，瓶頸只往後移到出餐與座位，產出受最慢一環限制；原始出處 post read 未回傳。（來源：FB 關於Ai）",
+     "tag": "Ai",
+     "title": "假設軟體完全免費：供給暴增、注意力不變，瓶頸往後移",
+     "url": "https://facebook.com/groups/1205134374177016/permalink/1921944072496039/"
+    },
+    {
+     "author": "Min @min.biz",
+     "date": "2026-12-21",
+     "dateNote": null,
+     "id": 174,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "Min 分享：想做新題材時先請 Muse 搜尋已在做類似題目的 IG 帳號，整理名單並分類持續更新、爆紅後停更與最後更新時間。（來源：Threads @mooniiilll 新增儲存，Pitter 脆日報 2026-12-23）",
+     "tag": "Ai",
+     "title": "用 Muse 做題材研究：先蒐集同題 IG 帳號再分類",
+     "url": "https://www.threads.com/@min.biz/post/DhODd7JHTht"
+    },
+    {
+     "author": "Min @min.biz",
+     "date": "2026-12-21",
+     "dateNote": null,
+     "id": 175,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "Min 同系列另一則：用 Muse 依產品屬性篩選適合合作的 IG 小網紅，省下自己慢慢蒐集資料的時間。（來源：Threads @mooniiilll 新增儲存，Pitter 脆日報 2026-12-23）",
+     "tag": "Ai",
+     "title": "把 Muse 當 Meta 生態系的資訊蒐集管道",
+     "url": "https://www.threads.com/@min.biz/post/DhODd5vnf_y"
+    },
+    {
+     "author": "@gallery_ippaku",
+     "date": "2026-12-19",
+     "dateNote": null,
+     "id": 176,
+     "imageUrl": "https://www.instagram.com/p/DhJyqnKnQkb/media/?size=m",
+     "source": "IG",
+     "summary": "gallery 一白（中目黒）吉田史×やのさちこ展「化生 KESHOU」（2026-12-18～23）：兩人共作白蝶貝蒔絵項鍊、やのさちこ漆作品，吉田史彫金鈴蘭手環與蝴蝶系列。（收進：河溪Hokhe、金工）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "gallery 一白「化生 KESHOU」：白蝶貝蒔絵項鍊與彫金鈴蘭",
+     "url": "https://www.instagram.com/p/DhJyqnKnQkb/"
+    },
+    {
+     "author": "Eric Cheung @unity_eric",
+     "date": "2026-12-22",
+     "dateNote": null,
+     "id": 177,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "Eric Cheung 參觀 VCA 古董珠寶展「物色對話」，有導賞員與品牌專員解說，從高級珠寶與古董藝術工藝看不同時代文化的影響；免費入場，附 20 張照片。（來源：Threads @mooniiilll 新增儲存，Pitter 脆日報 2026-12-23）",
+     "tag": "金工／河溪／琺瑯",
+     "title": "香港藝術博物館 VCA 古董珠寶展「物色對話」",
+     "url": "https://www.threads.com/@unity_eric/post/DhP0aBNEqwo"
+    },
+    {
+     "author": "寶盛會計記帳士事務所 @bshengaccounting",
+     "date": "2026-12-21",
+     "dateNote": null,
+     "id": 178,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "寶盛會計提醒：紙本文件先印好，選離登記地址或負責人住家近、或原本有往來的銀行；說明業務要與預查營業項目一致且具體，預查核准有 6 個月有效期。（來源：Threads @mooniiilll 新增儲存，Pitter 脆日報 2026-12-23）",
+     "tag": "創業與品牌",
+     "title": "公司名稱預查後，銀行開戶先備紙本、選近的分行",
+     "url": "https://www.threads.com/@bshengaccounting/post/DhPjVOrDyvP"
+    },
+    {
+     "author": "銀行觀察室 Banking Insight @bankinginsight.tw",
+     "date": "2026-12-21",
+     "dateNote": null,
+     "id": 179,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "銀行觀察室建議先找有往來的銀行並電話確認是否接受新設公司與所需文件；籌備戶只是驗資，登記完成後正式戶可再換，附 15 家銀行開戶門檻比較。（來源：Threads @mooniiilll 新增儲存，Pitter 脆日報 2026-12-23）",
+     "tag": "創業與品牌",
+     "title": "籌備處帳戶先打電話確認，正式戶之後可再換銀行",
+     "url": "https://www.threads.com/@bankinginsight.tw/post/DhPgyLjEt0K"
+    },
+    {
+     "author": "@soft.roamers",
+     "date": "2026-12-21",
+     "dateNote": null,
+     "id": 180,
+     "imageUrl": "https://www.instagram.com/p/DhNc8-vSzoe/media/?size=m",
+     "source": "IG",
+     "summary": "soft.roamers 新北冬季限定一日遊：金山人宅×皂室陶逸手創工作室日式圍爐爐端燒午餐、烤棉花糖、KTV、手拉胚陶藝（抹茶碗）與手工皂，再去小坂溫泉泡日式木造獨立湯屋；預約 IG @zsty20150226。（收進：好吃餐廳）",
+     "tag": "生活與其他",
+     "title": "新北冬季一日遊：金山圍爐、手拉胚陶藝與小坂溫泉",
+     "url": "https://www.instagram.com/reel/DhNc8-vSzoe/"
+    },
+    {
+     "author": "魚魚 @qq871027",
+     "date": "2026-12-22",
+     "dateNote": null,
+     "id": 181,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "魚魚一則很短的回覆，表示會去了解對方提到的事情並道謝；單看脈絡有限，完整對話請點連結看原串。（來源：Threads @mooniiilll 新增儲存，Pitter 脆日報 2026-12-23）",
+     "tag": "生活與其他",
+     "title": "一則簡短回覆：會去了解並道謝",
+     "url": "https://www.threads.com/@qq871027/post/DhP8dSMk3VI"
+    }
+   ],
+   "note": "期數說明：2026-12-23 08:00 出刊，期數日期 2026-12-22，收 2026-12-22 白天至 12-23 凌晨（04:00 fb-ig 同步）的新儲存。FB 新增 3 則（關於Ai 3、教育實驗室 0；關於Ai 18:12 與 19:48 兩則 post read 無 post_caption／media_ocr／video_transcript，內容與原始出處讀不到，標待補）。IG 逐則列出 2 則（收藏總數 32,182 → 32,184，+2；好吃餐廳、河溪Hokhe、金工三櫃各 +1，其中 gallery_ippaku 同一則進河溪Hokhe 與金工兩櫃，去重後 2 則與總數增量吻合）。Threads（Pitter 脆日報 2026-12-23，04:15 已收到並存入專區，08:00 前已再查 Muse Mail 確認）新增儲存 6 則；另補的 @oeilselo 雪之妖精 1 則已補入 2026-12-21 期，不重複列；「最近新發現」3 則非新增儲存，不列入。本期共 11 則（FB 3、IG 2、Threads 6）。",
+   "tags": [
+    "Ai",
+    "金工／河溪／琺瑯",
+    "創業與品牌",
+    "生活與其他"
+   ],
+   "title": "珍藏日報 2026-12-22"
+  },
   {
    "date": "2026-12-21",
    "headline": "星屑商人的微型行李箱、女兒的貓做成月曆，加上 Twinkle Hub 把七個司法管轄區的開放資料收進同一介面——今天存下的是把小東西收好、查得到。",
-   "itemCount": 6,
+   "itemCount": 7,
    "items": [
     {
      "author": "FB 關於Ai",
@@ -85,13 +232,26 @@
      "tag": "親子學習",
      "title": "把女兒畫的貓做成手工 2027 月曆",
      "url": "https://www.instagram.com/reel/DhIOCkjSzGl/"
+    },
+    {
+     "author": "@oeilselo",
+     "date": "2026-12-20",
+     "dateNote": null,
+     "id": 170,
+     "imageUrl": null,
+     "source": "Threads",
+     "summary": "作者在宿舍外遇見一隻小鳥直接停到手上，後來才知道是北海道有「雪之妖精」之稱的鳥；去年拍下、拖到今年年底才分享，附影片與照片。（來源：Threads @mooniiilll，Pitter 脆日報 2026-12-23 昨日補上）",
+     "tag": "生活與其他",
+     "title": "北海道「雪之妖精」小鳥停到手上",
+     "url": "https://www.threads.com/@oeilselo/post/DhM5zbUmIEd"
     }
    ],
-   "note": "期數說明：2026-12-22 08:00 出刊，期數日期 2026-12-21，收 2026-12-21 白天至 12-22 凌晨（04:00 fb-ig 同步）的新儲存。FB 新增 4 則（教育實驗室 1、關於Ai 3；教育實驗室 16:29 與關於Ai 08:57 兩則 post read 無 post_caption／media_ocr／video_transcript，內容與原始出處讀不到，標待補；關於Ai 10:50 僅截圖 media_ocr）。IG 逐則列出 2 則（收藏總數 32,181 → 32,182，淨增 +1；xgadget_hide 同時進金工、河溪Hokhe 兩櫃，只列一次並標註櫃別，為淨增的 1 則；e_in_hsu 推測為既有儲存新加入河溪Hokhe 分類，非全新儲存，無法百分百 pinpoint，故列出 2 則與淨增 +1 差 1 則，如實說明；入櫃：金工 +1、河溪Hokhe +2）。Pitter 今日日報尚未收到（2026-12-22 08:00 查 Muse Mail，最新仍是脆日報 2026-12-21，已用於 2026-12-20 期），收到後補入本期；不要把 Threads 當作 0 則。今日一句話：星屑商人的微型行李箱、女兒的貓做成月曆，加上 Twinkle Hub 把七個司法管轄區的開放資料收進同一介面——今天存下的是把小東西收好、查得到。",
+   "note": "期數說明：2026-12-22 08:00 出刊，期數日期 2026-12-21，收 2026-12-21 白天至 12-22 凌晨（04:00 fb-ig 同步）的新儲存。FB 新增 4 則（教育實驗室 1、關於Ai 3；教育實驗室 16:29 與關於Ai 08:57 兩則 post read 無 post_caption／media_ocr／video_transcript，內容與原始出處讀不到，標待補；關於Ai 10:50 僅截圖 media_ocr）。IG 逐則列出 2 則（收藏總數 32,181 → 32,182，淨增 +1；xgadget_hide 同時進金工、河溪Hokhe 兩櫃，只列一次並標註櫃別，為淨增的 1 則；e_in_hsu 推測為既有儲存新加入河溪Hokhe 分類，非全新儲存，無法百分百 pinpoint，故列出 2 則與淨增 +1 差 1 則，如實說明；入櫃：金工 +1、河溪Hokhe +2）。Threads 1 則已補入（2026-12-23 04:15 收到 Pitter 脆日報 2026-12-23，信中「昨日補上」1 則補入本期；同封信其餘 6 則為 12/22 新增儲存，留待 2026-12-22 期；「最近新發現」3 則非新增儲存，不列入，完整內容在 Pitter 日報專區）。今日一句話：星屑商人的微型行李箱、女兒的貓做成月曆，加上 Twinkle Hub 把七個司法管轄區的開放資料收進同一介面——今天存下的是把小東西收好、查得到。",
    "tags": [
     "Ai",
     "親子學習",
-    "金工／河溪／琺瑯"
+    "金工／河溪／琺瑯",
+    "生活與其他"
    ],
    "title": "珍藏日報 2026-12-21"
   },
