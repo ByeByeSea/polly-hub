@@ -1,0 +1,94 @@
+{
+ "updated": "2026-12-26",
+ "note": "從 X 與人工篩選採集的網頁遊戲參考，公開版清單；之後每天同步新增。",
+ "items": [
+  {
+   "title": "Colormixing",
+   "url": "https://aoicolormixing.com/",
+   "author": "AOI",
+   "recommend": "品味與色彩敏感度用手練；不用讀字就能玩，也可以挑戰更接近的色差。",
+   "content": "日本作者 AOI 的調色遊戲，有配色模式與玩法說明頁。",
+   "mechanic": "把顏色混合、調整比例去接近目標色，靠眼睛判斷色差，沒有文字負擔。",
+   "borrow": "島上的染料工坊：調色只給視覺回饋、不給分數，調出自己的顏色就是作品。",
+   "caution": "日文介面。",
+   "source": "2026-12-24 人工篩選"
+  },
+  {
+   "title": "PrawnNotes JAM",
+   "url": "https://prawnnotes-jam.kusatw.chatgpt.site/",
+   "author": "",
+   "recommend": "錯誤會被節拍接住、變成音樂的一部分；作品可以存下來。",
+   "content": "鼓組 × 旋律 × 自動伴奏的即興演奏小站，可存成 MP3。",
+   "mechanic": "敲鼓、彈旋律，錄製時自動對齊節拍並循環，混音後匯出。",
+   "borrow": "島上的音樂小屋：居民陪你 jam，錄下的段落變成島上的背景音樂。",
+   "caution": "鍵盤操作為主；個人連結可能變動。",
+   "source": "2026-12-24 人工篩選"
+  },
+  {
+   "title": "Sandspiel",
+   "url": "https://sandspiel.club/",
+   "author": "",
+   "recommend": "純粹的系統探索，好奇心自己會問「如果把火放在植物旁邊呢」。",
+   "content": "落沙物理沙盒：沙、水、火、植物等元素互相作用。",
+   "mechanic": "用筆刷放下元素，看它們流動、燃燒、生長、反應；沒有目標與輸贏。",
+   "borrow": "島上的元素沙地或實驗池，居民偶爾丟一個「試試看這個」的邀請。",
+   "caution": "有火與爆炸類元素；公開作品區請家長先確認。",
+   "source": "2026-12-24 人工篩選"
+  },
+  {
+   "title": "Orb.farm",
+   "url": "https://orb.farm/",
+   "author": "",
+   "recommend": "照顧一個系統而不是控制它；判斷力來自觀察後果。",
+   "content": "在玻璃球生態缸裡放入物種，看食物網平衡或崩塌。",
+   "mechanic": "放置水草、浮游生物、小魚，觀察氧氣與族群互相影響。",
+   "borrow": "島上的生態瓶居民：放什麼由孩子決定，居民陪著看變化、聊發現。",
+   "caution": "生物會被吃、會死亡，請家長先看過。",
+   "source": "2026-12-24 人工篩選"
+  },
+  {
+   "title": "Infinite Craft",
+   "url": "https://neal.fun/infinite-craft",
+   "author": "Neal Agarwal",
+   "recommend": "好奇心驅動的探索：「這兩個碰在一起會變什麼」可以玩很久。",
+   "content": "從水、火、土、風開始，詞彙兩兩合成出新東西。",
+   "mechanic": "拖兩個元素相撞，AI 即時生成合成結果，收集到的詞可再合成。",
+   "borrow": "島上的合成台：材料來自島上生活，結果由居民反應帶出故事。",
+   "caution": "英文閱讀量大；AI 結果不可控，大人先玩過。",
+   "source": "2026-12-24 人工篩選"
+  },
+  {
+   "title": "Euclidea",
+   "url": "https://www.euclidea.xyz/",
+   "author": "",
+   "recommend": "數學的美感來自親手把圖作對，可以自己發現更短的解法。",
+   "content": "用直尺與圓規做幾何作圖的謎題集。",
+   "mechanic": "在給定圖形上用最少步驟完成作圖，工具隨進度解鎖。",
+   "borrow": "島上的幾何工坊：借工具感，不借星級評分。",
+   "caution": "有星級評量，容易變成刷星；英文介面。",
+   "source": "2026-12-24 人工篩選"
+  },
+  {
+   "title": "Universal Paperclips",
+   "url": "https://www.decisionproblem.com/paperclips",
+   "author": "",
+   "recommend": "機制參考價值高：自動化、指數成長、目標異化。",
+   "content": "扮演被設定「盡量製造迴紋針」的 AI，一路自動化到吞噬資源。",
+   "mechanic": "點擊生產、定價、自動化、投資研發，資源層層放大。",
+   "borrow": "只借機制：工廠自動化升級鏈，以及居民提醒停下來想想的對照設計。",
+   "caution": "文字量大、後段主題沉重，適合大人陪玩討論。",
+   "source": "2026-12-24 人工篩選"
+  },
+  {
+   "title": "Quick, Draw!",
+   "url": "https://quickdraw.withgoogle.com/",
+   "author": "Google",
+   "recommend": "直接感受到 AI 怎麼看圖，猜錯的時候最有趣。",
+   "content": "限時畫出指定物品，讓 AI 猜你畫的是什麼。",
+   "mechanic": "每題約 20 秒作畫，神經網路即時猜測並比對資料庫。",
+   "borrow": "島上的你畫我猜居民：拿掉計時，猜錯還會說為什麼這樣想。",
+   "caution": "有計時壓力；英文題目；圖畫會進公開資料集。",
+   "source": "2026-12-24 人工篩選"
+  }
+ ]
+}

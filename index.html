@@ -58,9 +58,10 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 40px}
 <body>
 <header>
   <h1>Polly 的珍藏</h1>
-  <div class="sub" id="sub">X 情報 · 睡前故事 · 小故事卡 · 珍藏日報 · 閱讀角落 · Ai資訊</div>
+  <div class="sub" id="sub">X 情報 · 柔克島遊戲參考 · 睡前故事 · 小故事卡 · 珍藏日報 · 閱讀角落 · Ai資訊</div>
   <nav class="tabs" id="tabs">
     <button class="tab on" data-tab="xintel">X 情報</button>
+    <button class="tab" data-tab="games">柔克島遊戲參考</button>
     <button class="tab" data-tab="bedtime">睡前故事</button>
     <button class="tab" data-tab="stories">小故事卡</button>
     <button class="tab" data-tab="ribao">珍藏日報</button>
@@ -266,7 +267,22 @@ function parseDuration(t){
   return p.reduce((a,b)=>a*60+b,0);
 }
 
-const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],stories:["data-stories.json",panelStories],xintel:["data-xintel.json",panelXintel],bedtime:[null,panelBedtime]};
+
+/* 柔克島遊戲參考（公開版清單，Pitter 每日採集同步） */
+function panelGames(){
+  const d=cache.games;
+  $("#sub").textContent=`柔克島遊戲參考 · 共 ${d.items.length} 款 · 更新 ${d.updated}`;
+  $("#panel").innerHTML=`<div class="note">${esc(d.note)}</div>`;
+  $("#main").innerHTML=d.items.map(it=>`<div class="card"><div><h3>${esc(it.title)}</h3><div class="meta">${esc([it.author,it.source].filter(Boolean).join(" · "))}</div>
+  <div class="sum"><b>推薦點：</b>${esc(it.recommend)}</div>
+  <div class="sum"><b>內容：</b>${esc(it.content)}</div>
+  <div class="sum"><b>機制：</b>${esc(it.mechanic)}</div>
+  <div class="sum"><b>柔克島可借：</b>${esc(it.borrow)}</div>
+  ${it.caution?`<div class="sum"><b>要注意：</b>${esc(it.caution)}</div>`:""}
+  <div class="orig"><a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:none">🔗 開啟遊戲</a>${it.xUrl?`　<a href="${esc(it.xUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:none">🔗 X 原文</a>`:""}</div></div></div>`).join("");
+}
+
+const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],stories:["data-stories.json",panelStories],xintel:["data-xintel.json",panelXintel],games:["data-games.json",panelGames],bedtime:[null,panelBedtime]};
 function show(name){
   tab=name;
   document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.tab===name));
