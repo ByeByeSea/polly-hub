@@ -25,3 +25,5 @@ Muse 這邊每天同步後，把各分頁 JSON 更新並 commit 到 repo，GitHu
 - 閱讀角落：每天 05:00 同步後更新 `data-yuedu.json`（有變化才推）
 
 固定連結：https://byebyesea.github.io/polly-hub/（2026-12-16 上線，舊的兩個單獨 PWA 與重複空間已退場）
+
+自動推送：Patter 以部署金鑰每日更新。
