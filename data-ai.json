@@ -1,9 +1,27 @@
 {
- "exportedAt": "2026-12-25",
- "total": 1264,
- "fbCount": 1086,
+ "exportedAt": "2026-12-26",
+ "total": 1266,
+ "fbCount": 1088,
  "igCount": 178,
  "items": [
+  {
+   "title": "（內容讀不到，待補）",
+   "summary": "轉貼圖文，post read 無 post_caption 與 video_transcript，media_ocr 僅讀到「MacBook MacBookPro Pro」；除此之外內容與原始出處讀不到，原始 URL 未回傳，待補。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-25",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1925464745477305/",
+   "imageUrl": null
+  },
+  {
+   "title": "（內容讀不到，待補）",
+   "summary": "轉貼，post read 無 post_caption／media_ocr／video_transcript，內容與原始出處讀不到，待補。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-25",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1924789768878136/",
+   "imageUrl": null
+  },
   {
    "title": "AIs FIGHT TO THE DEATH in Minecraft（Kemal El Moujahid／Kradle）",
    "summary": "轉貼圖文，post read 無 post_caption 與 video_transcript，僅 media_ocr 可讀：「AIs FIGHT TO THE DEATH … in Minecraft」、Kemal El Moujahid、Kradle；除此之外內容與原始出處讀不到，原始 URL 未回傳。",
