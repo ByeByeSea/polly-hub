@@ -3,6 +3,27 @@
   "note": "生活情境英文練習卡，點了直接開原卡慢慢唸。",
   "items": [
     {
+      "title": "Hi! 用英文介紹自己",
+      "tag": "實用英文 · 自我介紹",
+      "date": "2026-12-28",
+      "summary": "選名字、年紀和喜歡的東西，拼出自己的英文自我介紹，還有聽音選圖和對話闖關。",
+      "url": "stories/introduce-myself.html"
+    },
+    {
+      "title": "用英文點一份餐",
+      "tag": "實用英文 · 點餐",
+      "date": "2026-12-28",
+      "summary": "自己組餐盤、算總價、大聲點餐，還有耳朵小偵探和結帳闖關。",
+      "url": "stories/order-food.html"
+    },
+    {
+      "title": "Leo's Day 一天生活英文",
+      "tag": "實用英文 · 日常生活",
+      "date": "2026-12-28",
+      "summary": "排 Leo 的一天、聽音選活動，再換成自己的一天組英文日記。",
+      "url": "stories/leos-day-english.html"
+    },
+    {
       "title": "用英文搭計程車",
       "url": "stories/taxi.html",
       "tag": "實用英文 · 計程車",

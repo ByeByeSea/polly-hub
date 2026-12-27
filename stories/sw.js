@@ -1,6 +1,6 @@
 // 小故事卡 service worker
 // 新增故事卡時：把新檔案加進 ASSETS，並把 CACHE 版本號 +1。
-const CACHE = 'stories-v46-english-separated';
+const CACHE = 'stories-v47-redo-3-english';
 const ASSETS = [
   './',
   './index.html',
@@ -539,7 +539,7 @@ const ASSETS = [
   './hope-diamond-audio/ch4.mp3',
   './hope-diamond-audio/ch5.mp3',
   './hope-diamond-audio/ch6.mp3',
-  './taxi.html',
+  './taxi.html','./introduce-myself.html','./order-food.html','./leos-day-english.html',
   './hotel.html',
   './europe-market.html',
   './candy-shop.html',
