@@ -200,7 +200,7 @@ function panelStories(){
   const d=cache.stories;
   $("#sub").textContent=`小故事卡 · 共 ${d.items.length} 張，唸給仔仔和阿梨聽`;
   $("#panel").innerHTML=`<div class="note">題材取自閱讀角落，每張約五分鐘、一章一章慢慢唸。也可以<a href="stories/" style="color:var(--accent);font-weight:600">安裝成 App</a>離線看。</div>`;
-  $("#main").innerHTML=`<h2>全部故事卡（${d.items.length} 張）</h2>`+d.items.map(storyCard).join("");
+  $("#main").innerHTML=`<h2>全部故事卡（${d.items.length} 張）</h2>`+[...d.items].sort((a,b)=>(b.date||"").localeCompare(a.date||"")).map(storyCard).join("");
 }
 
 /* X 情報 */
@@ -274,7 +274,7 @@ function panelGames(){
   const d=cache.games;
   $("#sub").textContent=`柔克島遊戲參考 · 共 ${d.items.length} 款 · 更新 ${d.updated}`;
   $("#panel").innerHTML=`<div class="note">${esc(d.note)}</div>`;
-  $("#main").innerHTML=d.items.map(it=>`<div class="card"><div><h3>${esc(it.title)}</h3><div class="meta">${esc([it.author,it.source].filter(Boolean).join(" · "))}</div>
+  $("#main").innerHTML=[...d.items].reverse().map(it=>`<div class="card"><div><h3>${esc(it.title)}</h3><div class="meta">${esc([it.author,it.source].filter(Boolean).join(" · "))}</div>
   <div class="sum"><b>推薦點：</b>${esc(it.recommend)}</div>
   <div class="sum"><b>內容：</b>${esc(it.content)}</div>
   <div class="sum"><b>機制：</b>${esc(it.mechanic)}</div>
@@ -288,7 +288,7 @@ function panelEnglish(){
   const d=cache.english;
   $("#sub").textContent=`實用英文練習 · 共 ${d.items.length} 張`;
   $("#panel").innerHTML=`<div class="note">${esc(d.note)}</div>`;
-  $("#main").innerHTML=d.items.map(it=>`<a class="card" href="${esc(it.url)}"><div><h3>${esc(it.title)}</h3><div class="meta">${esc(it.tag||"")}</div>${it.summary?`<div class="sum">${esc(it.summary)}</div>`:""}<div class="orig">🗣️ 開始練習</div></div></a>`).join("");
+  $("#main").innerHTML=[...d.items].reverse().map(it=>`<a class="card" href="${esc(it.url)}"><div><h3>${esc(it.title)}</h3><div class="meta">${esc(it.tag||"")}</div>${it.summary?`<div class="sum">${esc(it.summary)}</div>`:""}<div class="orig">🗣️ 開始練習</div></div></a>`).join("");
 }
 
 const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],stories:["data-stories.json",panelStories],xintel:["data-xintel.json",panelXintel],games:["data-games.json",panelGames],bedtime:[null,panelBedtime],english:["data-english.json",panelEnglish]};
