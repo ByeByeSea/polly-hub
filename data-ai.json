@@ -1,9 +1,36 @@
 {
- "exportedAt": "2026-12-26",
- "total": 1266,
- "fbCount": 1088,
+ "exportedAt": "2026-12-28",
+ "total": 1269,
+ "fbCount": 1091,
  "igCount": 178,
  "items": [
+  {
+   "title": "（內容讀不到，待補）",
+   "summary": "轉貼，post read 無 post_caption 與 video_transcript，media_ocr 僅回傳無法辨識的亂碼，內容與原始出處讀不到，待補。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-27",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1927011581989288/",
+   "imageUrl": null
+  },
+  {
+   "title": "AI 訂閱方案每月額度等值比較：Google Ultra 20X 排第一（2026-12-24 實測圖）",
+   "summary": "轉貼圖表（media_ocr，2026-12-24 實測）：比較 200 美元以內方案每月額度用滿的等值，Google Ultra 20X（200 美元/月）排第一約 9,500 美元，Claude Max（200 美元/月）約 8,400 美元，GLM Max 國際版約 4,600 美元，另列 OpenAI、Gemini、SuperGrok、MiniMax、Claude Pro、MiMo 等方案；圖註金額以額度用滿估算、實際價值依使用比例遞減（部分數字 OCR 模糊，以原圖為準）；原始出處與原始 URL 未回傳。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-27",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1927023968654716/",
+   "imageUrl": null
+  },
+  {
+   "title": "（內容讀不到，待補）",
+   "summary": "轉貼，post read 無 post_caption／media_ocr／video_transcript，內容與原始出處讀不到，待補。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-27",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1927211238635989/",
+   "imageUrl": null
+  },
   {
    "title": "（內容讀不到，待補）",
    "summary": "轉貼圖文，post read 無 post_caption 與 video_transcript，media_ocr 僅讀到「MacBook MacBookPro Pro」；除此之外內容與原始出處讀不到，原始 URL 未回傳，待補。",
