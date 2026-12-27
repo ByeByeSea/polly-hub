@@ -58,13 +58,13 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 40px}
 <body>
 <header>
   <h1>Polly 的珍藏</h1>
-  <div class="sub" id="sub">X 情報 · 珍藏日報 · 柔克島遊戲參考 · 睡前故事 · 小故事卡 · 實用英文練習 · 閱讀角落 · Ai資訊</div>
+  <div class="sub" id="sub">小故事卡 · 珍藏日報 · 柔克島遊戲參考 · 睡前故事 · X 情報 · 實用英文練習 · 閱讀角落 · Ai資訊</div>
   <nav class="tabs" id="tabs">
-    <button class="tab on" data-tab="xintel">X 情報</button>
+    <button class="tab on" data-tab="stories">小故事卡</button>
     <button class="tab" data-tab="ribao">珍藏日報</button>
     <button class="tab" data-tab="games">柔克島遊戲參考</button>
     <button class="tab" data-tab="bedtime">睡前故事</button>
-    <button class="tab" data-tab="stories">小故事卡</button>
+    <button class="tab" data-tab="xintel">X 情報</button>
     <button class="tab" data-tab="english">實用英文練習</button>
     <button class="tab" data-tab="yuedu">閱讀角落</button>
     <button class="tab" data-tab="ai">Ai資訊</button>
@@ -215,7 +215,9 @@ function panelXintel(){
   $("#sub").textContent=`X 情報 · ${d.accountCount} 個帳號精選 · 更新 ${d.generatedAt}`;
   $("#panel").innerHTML=`<div class="note">${esc(d.note)} 本檔抓到 ${d.fetchedCount}/${d.accountCount} 個帳號、近 24 小時 ${d.postsLast24h} 則，精選 ${d.items.length} 則。</div>`;
   let html="";
-  for(const cat of d.categories){
+  const CAT_ORDER=["深度閱讀與頂級認知","世界大事・非常情況","全球 AI 前沿"];
+  const cats=[...d.categories].sort((a,b)=>{const ia=CAT_ORDER.indexOf(a),ib=CAT_ORDER.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib);});
+  for(const cat of cats){
     const items=d.items.filter(i=>i.category===cat);
     if(!items.length) continue;
     html+=`<h2>${esc(cat)}（${items.length} 則）</h2>`+items.map(xCard).join("");
@@ -300,7 +302,7 @@ function show(name){
     .catch(()=>{$("#main").innerHTML='<div class="empty">資料載入失敗，請重新整理</div>';});
 }
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>show(b.dataset.tab));
-show(location.hash.replace("#","") in TABS?location.hash.replace("#",""):"xintel");
+show(location.hash.replace("#","") in TABS?location.hash.replace("#",""):"stories");
 if("serviceWorker" in navigator && !window.__INLINE__) navigator.serviceWorker.register("sw.js");
 </script>
 </body>
