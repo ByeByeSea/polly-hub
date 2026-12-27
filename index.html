@@ -58,13 +58,14 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 40px}
 <body>
 <header>
   <h1>Polly 的珍藏</h1>
-  <div class="sub" id="sub">X 情報 · 珍藏日報 · 柔克島遊戲參考 · 睡前故事 · 小故事卡 · 閱讀角落 · Ai資訊</div>
+  <div class="sub" id="sub">X 情報 · 珍藏日報 · 柔克島遊戲參考 · 睡前故事 · 小故事卡 · 實用英文練習 · 閱讀角落 · Ai資訊</div>
   <nav class="tabs" id="tabs">
     <button class="tab on" data-tab="xintel">X 情報</button>
     <button class="tab" data-tab="ribao">珍藏日報</button>
     <button class="tab" data-tab="games">柔克島遊戲參考</button>
     <button class="tab" data-tab="bedtime">睡前故事</button>
     <button class="tab" data-tab="stories">小故事卡</button>
+    <button class="tab" data-tab="english">實用英文練習</button>
     <button class="tab" data-tab="yuedu">閱讀角落</button>
     <button class="tab" data-tab="ai">Ai資訊</button>
   </nav>
@@ -282,7 +283,15 @@ function panelGames(){
   <div class="orig"><a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:none">🔗 開啟遊戲</a>${it.xUrl?`　<a href="${esc(it.xUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:none">🔗 X 原文</a>`:""}</div></div></div>`).join("");
 }
 
-const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],stories:["data-stories.json",panelStories],xintel:["data-xintel.json",panelXintel],games:["data-games.json",panelGames],bedtime:[null,panelBedtime]};
+/* 實用英文練習 */
+function panelEnglish(){
+  const d=cache.english;
+  $("#sub").textContent=`實用英文練習 · 共 ${d.items.length} 張`;
+  $("#panel").innerHTML=`<div class="note">${esc(d.note)}</div>`;
+  $("#main").innerHTML=d.items.map(it=>`<a class="card" href="${esc(it.url)}"><div><h3>${esc(it.title)}</h3><div class="meta">${esc(it.tag||"")}</div>${it.summary?`<div class="sum">${esc(it.summary)}</div>`:""}<div class="orig">🗣️ 開始練習</div></div></a>`).join("");
+}
+
+const TABS={ribao:["data-ribao.json",panelRibao],yuedu:["data-yuedu.json",panelYuedu],ai:["data-ai.json",panelAi],stories:["data-stories.json",panelStories],xintel:["data-xintel.json",panelXintel],games:["data-games.json",panelGames],bedtime:[null,panelBedtime],english:["data-english.json",panelEnglish]};
 function show(name){
   tab=name;
   document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.tab===name));
