@@ -1,6 +1,6 @@
 // 小故事卡 service worker
 // 新增故事卡時：把新檔案加進 ASSETS，並把 CACHE 版本號 +1。
-const CACHE = 'stories-v43-restore-english';
+const CACHE = 'stories-v44-audio-mime';
 const ASSETS = [
   './',
   './index.html',
