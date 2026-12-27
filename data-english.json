@@ -1,0 +1,162 @@
+{
+ "updated": "2026-12-27",
+ "note": "生活情境英文練習卡，點了直接開原卡慢慢唸。",
+ "items": [
+  {
+   "title": "用英文搭計程車",
+   "url": "stories/taxi.html",
+   "tag": "實用英文 · 計程車",
+   "summary": "To the hotel, please. 繫安全帶、看跳表付錢。"
+  },
+  {
+   "title": "用英文飯店入住",
+   "url": "stories/hotel.html",
+   "tag": "實用英文 · 飯店",
+   "summary": "We have a reservation. 選房型、拿房卡、問早餐。"
+  },
+  {
+   "title": "用英文逛歐洲市集",
+   "url": "stories/europe-market.html",
+   "tag": "實用英文 · 歐洲市集",
+   "summary": "May I try the cheese, please? 試吃、買半公斤、算歐元。"
+  },
+  {
+   "title": "用英文買糖果巧克力",
+   "url": "stories/candy-shop.html",
+   "tag": "實用英文 · 糖果店",
+   "summary": "May I try one? 試吃、選甜的酸的、禮物包裝。"
+  },
+  {
+   "title": "用英文去機場",
+   "url": "stories/airport.html",
+   "tag": "實用英文 · 機場",
+   "summary": "I'd like to check in. 報到、選靠窗座位、找登機門。"
+  },
+  {
+   "title": "用英文逛便利商店",
+   "url": "stories/convenience-store.html",
+   "tag": "實用英文 · 便利商店",
+   "summary": "Excuse me, where is the milk? 找東西、加熱嗎、結帳。"
+  },
+  {
+   "title": "用英文逛冰淇淋店",
+   "url": "stories/ice-cream-shop.html",
+   "tag": "實用英文 · 冰淇淋店",
+   "summary": "Can I taste the strawberry, please? 試吃、選口味、加料。"
+  },
+  {
+   "title": "用英文買麥當勞",
+   "url": "stories/mcdonalds.html",
+   "tag": "實用英文 · 麥當勞",
+   "summary": "To go, please. 點餐、加薯條、算帳單。"
+  },
+  {
+   "title": "用英文看醫生",
+   "url": "stories/see-doctor.html",
+   "tag": "實用英文 · 看醫生",
+   "summary": "I don't feel well. 跟醫生說哪裡不舒服，配合檢查拿藥。"
+  },
+  {
+   "title": "用英文搭捷運",
+   "url": "stories/take-mrt.html",
+   "tag": "實用英文 · 搭捷運",
+   "summary": "Which train goes to the zoo? 問路、數站數，一路搭到動物園。"
+  },
+  {
+   "title": "用英文逛動物園",
+   "url": "stories/zoo.html",
+   "tag": "實用英文 · 動物園",
+   "summary": "Look! It's a giraffe! 找動物、形容牠、禮貌拍照。"
+  },
+  {
+   "title": "用英文過生日派對",
+   "url": "stories/birthday-party.html",
+   "tag": "實用英文 · 生日派對",
+   "summary": "Happy birthday, Mia! 送禮物、吹蠟燭數數、選蛋糕。"
+  },
+  {
+   "title": "用英文聊天氣",
+   "url": "stories/weather.html",
+   "tag": "實用英文 · 天氣",
+   "summary": "What's the weather like today? 看窗外播報天氣。"
+  },
+  {
+   "title": "用英文堆雪人",
+   "url": "stories/snowman.html",
+   "tag": "實用英文 · 堆雪人",
+   "summary": "Let's build a snowman! 滾雪球、裝紅蘿蔔鼻子、拍照。"
+  },
+  {
+   "title": "用英文在超市買水果",
+   "url": "stories/buy-fruit.html",
+   "tag": "實用英文 · 超市",
+   "summary": "Excuse me, where are the apples? 找水果、問價錢、算帳單。"
+  },
+  {
+   "title": "用英文打電話",
+   "url": "stories/phone-call.html",
+   "tag": "實用英文 · 打電話",
+   "summary": "Hello, this is Anna. 打電話約朋友一起玩。"
+  },
+  {
+   "title": "用英文問時間",
+   "url": "stories/ask-time.html",
+   "tag": "實用英文 · 問時間",
+   "summary": "Excuse me, what time is it? 在車站問時間不遲到。"
+  },
+  {
+   "title": "用英文去游泳池",
+   "url": "stories/swimming-pool.html",
+   "tag": "實用英文 · 游泳池",
+   "summary": "One ticket, please. 買票、租毛巾、找更衣室。"
+  },
+  {
+   "title": "用英文買一份禮物",
+   "url": "stories/buy-gift.html",
+   "tag": "實用英文 · 買東西",
+   "summary": "三句魔法句走進禮物店，選禮物、問價錢、包裝算帳，全部自己用英文說。"
+  },
+  {
+   "title": "用英文問路：廁所在哪裡？",
+   "url": "stories/ask-directions.html",
+   "tag": "實用英文 · 問路",
+   "summary": "在機場肚子痛，Excuse me 開口問路，聽懂直走左轉找到廁所。"
+  },
+  {
+   "title": "在學校用英文借東西",
+   "url": "stories/borrow-things.html",
+   "tag": "實用英文 · 在學校",
+   "summary": "Can I borrow your pencil? 跟同學借文具，借了記得說謝謝和還回去。"
+  },
+  {
+   "title": "用英文點一份餐",
+   "url": "stories/order-food.html",
+   "tag": "英文會話 · 餐廳",
+   "summary": "三句魔法句學起來，跟只說英文的服務生點餐、算帳單。"
+  },
+  {
+   "title": "Hi! 用英文介紹自己",
+   "url": "stories/introduce-myself.html",
+   "tag": "英文會話 · 交朋友",
+   "summary": "拼出自己的英文自我介紹，30 秒真人挑戰。"
+  },
+  {
+   "title": "單字旅行者",
+   "url": "stories/word-travelers.html",
+   "tag": "英文 · 世界",
+   "summary": "tea、ketchup、kangaroo 從哪個國家來？猜完蓋入境章。"
+  },
+  {
+   "title": "橘子先，還是顏色先？",
+   "url": "stories/orange-color.html",
+   "tag": "英文 · 顏色",
+   "summary": "英文以前沒有「橘色」這個詞，喬叟只能說狐狸在黃色和紅色之間。"
+  },
+  {
+   "title": "Leo's Day（一天的生活）",
+   "url": "stories/leos-day-english.html",
+   "tag": "實用英文",
+   "summary": ""
+  }
+ ]
+}
