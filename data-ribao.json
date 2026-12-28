@@ -1,141 +1,313 @@
 {
  "allTags": [
-  "Ai",
-  "金工／河溪／琺瑯",
   "親子學習",
+  "金工／河溪／琺瑯",
+  "Ai",
   "設計／陶藝",
   "創業與品牌",
   "生活與其他"
  ],
- "exportedAt": "2026-12-27",
+ "exportedAt": "2026-12-28",
  "issues": [
+  {
+   "date": "2026-12-27",
+   "headline": "今天一邊用 AI 模擬一千位顧客、一邊看七宝植線與雙面琺瑯——先問市場為什麼不買，再把手藝做到正反面都成立。",
+   "itemCount": 13,
+   "items": [
+    {
+     "author": "FB 教育實驗室",
+     "date": "2026-12-27",
+     "dateNote": null,
+     "id": 217,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "轉貼圖文（media_ocr）：116 學年首屆招生、一年只收 30 人，校址在台大校區，台成清交與中研院雙師、專題研究占 25–30%，免學費加住宿但非保送；對照韓國／新加坡／美國科學高中與家庭資源爭議，招生時程以官方公告為準；原始 URL 未回傳。",
+     "tag": "親子學習",
+     "title": "國立台灣科學實驗高中首屆招生：一年只收 30 人的「科學家高中」",
+     "url": "https://facebook.com/groups/1169449179783853/permalink/29983130181322369/"
+    },
+    {
+     "author": "FB 教育實驗室",
+     "date": "2026-12-27",
+     "dateNote": null,
+     "id": 218,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "轉貼圖文（media_ocr）以 1568 年佛羅倫斯宮廷委託為情境：正面玫瑰切割、絲金、黑金、巴洛克珍珠海怪與卡梅奧，背面雙面琺瑯，機關戒暗格藏迷你指南針；文藝復興珠寶正反與內部都兼具美學與機能；原始 URL 未回傳。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "文藝復興珠寶的雙面工藝：玫瑰切割、黑金絲金、雙面琺瑯與機關戒",
+     "url": "https://facebook.com/groups/1169449179783853/permalink/29985060761129311/"
+    },
+    {
+     "author": "FB 關於Ai",
+     "date": "2026-12-27",
+     "dateNote": null,
+     "id": 219,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "轉貼至關於Ai，post read 無 post_caption 與 video_transcript，media_ocr 僅回傳無法辨識的亂碼，內容與原始出處讀不到，待補。",
+     "tag": "Ai",
+     "title": "轉貼內容讀不到（待補）",
+     "url": "https://facebook.com/groups/1205134374177016/permalink/1927011581989288/"
+    },
+    {
+     "author": "FB 關於Ai",
+     "date": "2026-12-27",
+     "dateNote": null,
+     "id": 220,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "轉貼圖表（media_ocr）：200 美元以內方案每月額度用滿等值，Google Ultra 20X 約 9,500 美元排第一，Claude Max 約 8,400 美元，GLM Max 國際版約 4,600 美元；金額以用滿估算（部分數字 OCR 模糊，以原圖為準）；原始 URL 未回傳。",
+     "tag": "Ai",
+     "title": "AI 訂閱方案每月額度等值比較：Google Ultra 20X 排第一（2026-12-24 實測圖）",
+     "url": "https://facebook.com/groups/1205134374177016/permalink/1927023968654716/"
+    },
+    {
+     "author": "FB 關於Ai",
+     "date": "2026-12-27",
+     "dateNote": null,
+     "id": 221,
+     "imageUrl": null,
+     "source": "FB",
+     "summary": "轉貼至關於Ai，post read 無 post_caption／media_ocr／video_transcript，內容與原始出處讀不到，待補。",
+     "tag": "Ai",
+     "title": "轉貼內容讀不到（待補）",
+     "url": "https://facebook.com/groups/1205134374177016/permalink/1927211238635989/"
+    },
+    {
+     "author": "加藤勝己/加藤七宝製作所 二代目/ 伝統工芸士 @kato_katsumi0811",
+     "date": "2026-12-26",
+     "dateNote": null,
+     "id": 222,
+     "imageUrl": "https://www.instagram.com/p/DhcOn-rE65B/media/?size=m",
+     "source": "IG",
+     "summary": "加藤勝己七宝飾り皿製作過程〈植線〉：40 年前就想做的圖案，今年終於能盡情製作，一年來用在飾盤、額、蓋物等作品上；收進河溪Hokhe、琺瑯兩櫃。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "加藤勝己七宝飾り皿製作過程〈植線〉",
+     "url": "https://www.instagram.com/p/DhcOn-rE65B/"
+    },
+    {
+     "author": "Nora Kovats @studionorakovats",
+     "date": "2026-12-26",
+     "dateNote": null,
+     "id": 223,
+     "imageUrl": "https://www.instagram.com/p/DhZ-AHNpDte/media/?size=m",
+     "source": "IG",
+     "summary": "聖誕前完成的琺瑯作品合集：以自己的琺瑯試片為靈感、60 種琺瑯色組成的 40×80cm 色票牆面作品，午夜藍銀耳環配紅玉髓，以及鑲斯里蘭卡復古紅寶石的 Poeletjie 墜飾／胸針；收進河溪Hokhe、琺瑯兩櫃。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "Nora Kovats 聖誕前琺瑯作品合集：60 色琺瑯色票牆",
+     "url": "https://www.instagram.com/p/DhZ-AHNpDte/"
+    },
+    {
+     "author": "Виктория Катаева ювелирная художница @niya_jewelry",
+     "date": "2026-12-23",
+     "dateNote": null,
+     "id": 224,
+     "imageUrl": "https://www.instagram.com/p/DhSmpvpKIX5/media/?size=m",
+     "source": "IG",
+     "summary": "印度壽帶鳥（paradise flycatcher）肖像戒指：熱琺瑯微型畫、銀，戒圍可調 17.2–18.5，售價 12,500 盧布／€150／$160；收進河溪Hokhe、琺瑯兩櫃。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "印度壽帶鳥肖像戒指：熱琺瑯微型畫",
+     "url": "https://www.instagram.com/reel/DhSmpvpKIX5/"
+    },
+    {
+     "author": "921GALLERY @921gallery",
+     "date": "2026-12-21",
+     "dateNote": null,
+     "id": 225,
+     "imageUrl": "https://www.instagram.com/p/DhOvT8dHyG1/media/?size=m",
+     "source": "IG",
+     "summary": "岡山 921GALLERY『二十年』後期延長展示（2026/12/12–2027/01/11，線上 12/27 21:00 起）：介紹珠寶作家 MAYA 水野麻弥的動物題材作品，另有陶磁、木漆、玻璃、鐵、平面、雕刻等參展作家；收進河溪Hokhe、金工兩櫃。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "岡山 921GALLERY『二十年』延長展示：MAYA 水野麻弥動物題材珠寶",
+     "url": "https://www.instagram.com/p/DhOvT8dHyG1/"
+    },
+    {
+     "author": "🅢🅞🅜🅔 🅢🅞🅡🅣 🅞🅕 .🅕🅔🅡🅝 @somesortof.fern",
+     "date": "2026-12-21",
+     "dateNote": null,
+     "id": 226,
+     "imageUrl": "https://www.instagram.com/p/DhNlDFQk4Kv/media/?size=m",
+     "source": "IG",
+     "summary": "文具小集出店預告（2027/1/9–1/10，PPP Place Taipei）：帶十二夜全系列與部分天鵝作品；工作室 2027 年 1–3 月暫時休業，官網最後下單日 12/31；收進河溪Hokhe 櫃。",
+     "tag": "設計／陶藝",
+     "title": "somesortof.fern 文具小集出店預告，工作室 2027 年初暫休",
+     "url": "https://www.instagram.com/p/DhNlDFQk4Kv/"
+    },
+    {
+     "author": "Moco Lee @mocoo.lee",
+     "date": "2026-12-26",
+     "dateNote": null,
+     "id": 227,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "用 AI 模擬一千位不同背景顧客看過產品後的購買意願與理由，再整理成數據報表，作者多次實測覺得參考價值高。",
+     "tag": "Ai",
+     "title": "用 AI 模擬一千位顧客看產品後的購買意願",
+     "url": "https://www.threads.com/@mocoo.lee/post/DhaaPq4CpoT"
+    },
+    {
+     "author": "Dave Chiu @5dokal",
+     "date": "2026-12-26",
+     "dateNote": null,
+     "id": 228,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "補充可用 Microsoft 的 TinyTroupe 這個專門模擬 Persona 的 Python 套件來生成人物畫像。",
+     "tag": "Ai",
+     "title": "TinyTroupe：Microsoft 模擬 Persona 的 Python 套件",
+     "url": "https://www.threads.com/@5dokal/post/DhbJyV0I_ry"
+    },
+    {
+     "author": "AI引導師 @idea_2app.2026",
+     "date": "2026-12-26",
+     "dateNote": null,
+     "id": 229,
+     "imageUrl": null,
+     "source": "Threads（Pitter 脆日報）",
+     "summary": "把顧客模擬縮小到小店版：先寫五種真正常來的客人、請 AI 說出各自不買的理由，再拿共同卡點去問真熟客對答案。",
+     "tag": "創業與品牌",
+     "title": "AI 顧客模擬小店版：先寫五種客人、問出不買的理由",
+     "url": "https://www.threads.com/@idea_2app.2026/post/Dhbc5Zqk05W"
+    }
+   ],
+   "note": "2026-12-28 08:00 出刊，期數日期 2026-12-27，依凌晨 fb-ig-daily-sync-2026-12-28.json。FB 新增 5 則（教育實驗室 2、關於Ai 3；關於Ai 其中 2 則 post read 無 post_caption／video_transcript、media_ocr 無法辨識或缺，內容與原始出處讀不到，如實標示待補。IG 收藏總數 32,206 → 32,213，淨增 +7，逐則列出可 pinpoint 的 5 則（河溪Hokhe +7、琺瑯 +5、金工 +1；5 則入河溪Hokhe、其中 3 則同時入琺瑯、1 則同時入金工，去重只列一次並標註櫃別；其餘 2 則依分類變化推為同時進河溪Hokhe 與琺瑯的舊貼文新儲存，IG 按貼文建立日期排序、第一頁無法 pinpoint，不編造是哪一則，待補；media_thumbnail_url 皆為 null，無圖可附。Pitter 脆日報 2026-12-28 已收到（今日新增儲存 3 則；信中「最近新發現」2 則非新增儲存，不列入本期，完整內容在 Pitter 日報專區。本期列出 13 則FB 5、IG 5、Threads 3，另 IG 2 則無法 pinpoint 待補。",
+   "tags": [
+    "親子學習",
+    "金工／河溪／琺瑯",
+    "Ai",
+    "設計／陶藝",
+    "創業與品牌"
+   ],
+   "title": "珍藏日報 2026-12-27"
+  },
   {
    "date": "2026-12-26",
    "headline": "今天存下的是七宝的層次與金工的功夫——紫陽花五色漸層、銀線填釉的耳飾，加上敲字防歪和可搬移的銀焊小站，手藝都在細節裡。",
    "itemCount": 10,
    "items": [
     {
-     "id": 206,
-     "tag": "生活與其他",
-     "title": "芬蘭內政部《Preparing for Crises and Emergencies》2027：危機與緊急應變手冊（英文版）",
-     "summary": "轉貼圖文，post read 無 post_caption 與 video_transcript，media_ocr 僅讀到封面：芬蘭內政部（Finnish Ministry of the Interior）2027 年英文版危機與緊急應變手冊；除封面外內容與原始出處讀不到，原始 URL 未回傳，待補。",
      "author": "FB 教育實驗室",
      "date": "2026-12-26",
      "dateNote": null,
+     "id": 207,
+     "imageUrl": null,
      "source": "FB",
-     "url": "https://facebook.com/groups/1169449179783853/permalink/29973305335638187/",
-     "imageUrl": null
+     "summary": "轉貼圖文，post read 無 post_caption 與 video_transcript，media_ocr 僅讀到封面：芬蘭內政部（Finnish Ministry of the Interior）2027 年英文版危機與緊急應變手冊；除封面外內容與原始出處讀不到，原始 URL 未回傳，待補。",
+     "tag": "生活與其他",
+     "title": "芬蘭內政部《Preparing for Crises and Emergencies》2027：危機與緊急應變手冊（英文版）",
+     "url": "https://facebook.com/groups/1169449179783853/permalink/29973305335638187/"
     },
     {
-     "id": 207,
-     "tag": "金工／河溪／琺瑯",
-     "title": "手工雕刻金飾",
-     "summary": "手工雕刻金飾 reel（handmade engraved gold jewelry）；收進雕金櫃。",
      "author": "宛尔本真💍 @wanerjewelry",
      "date": "2026-12-25",
      "dateNote": null,
+     "id": 208,
+     "imageUrl": "https://www.instagram.com/p/DhZ0OS7R1PJ/media/?size=m",
      "source": "IG",
-     "url": "https://www.instagram.com/reel/DhZ0OS7R1PJ/",
-     "imageUrl": null
+     "summary": "手工雕刻金飾 reel（handmade engraved gold jewelry）；收進雕金櫃。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "手工雕刻金飾",
+     "url": "https://www.instagram.com/reel/DhZ0OS7R1PJ/"
     },
     {
-     "id": 208,
-     "tag": "金工／河溪／琺瑯",
-     "title": "週末推薦高雄兩個金工展",
-     "summary": "大唐生活美學館「大約在冬季」蘇保在、廖禮光、周金團聯展（2026/12/19–2027/01/16）；旗山 Gallery ONI 黃子芳個展「沉積的皮膚」最後兩天，金屬網上琺瑯做出樹皮質感首飾；收進琺瑯、河溪Hokhe 兩櫃。",
      "author": "Heng Lee @henglee1017",
      "date": "2026-12-25",
      "dateNote": null,
+     "id": 209,
+     "imageUrl": "https://www.instagram.com/p/DhZodV1D5xv/media/?size=m",
      "source": "IG",
-     "url": "https://www.instagram.com/p/DhZodV1D5xv/",
-     "imageUrl": null
+     "summary": "大唐生活美學館「大約在冬季」蘇保在、廖禮光、周金團聯展（2026/12/19–2027/01/16）；旗山 Gallery ONI 黃子芳個展「沉積的皮膚」最後兩天，金屬網上琺瑯做出樹皮質感首飾；收進琺瑯、河溪Hokhe 兩櫃。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "週末推薦高雄兩個金工展",
+     "url": "https://www.instagram.com/p/DhZodV1D5xv/"
     },
     {
-     "id": 209,
-     "tag": "設計／陶藝",
-     "title": "陶藝設備賣家的新窯介紹",
-     "summary": "陶藝設備賣家 reel：窯的家族新成員（新窯）介紹，caption 僅一句；收進陶藝櫃。",
      "author": "Ceramic and pottery equipment for sale @ceramicequipmentsforsale",
      "date": "2026-12-25",
      "dateNote": null,
+     "id": 210,
+     "imageUrl": "https://www.instagram.com/p/DhZeWUmqAmk/media/?size=m",
      "source": "IG",
-     "url": "https://www.instagram.com/reel/DhZeWUmqAmk/",
-     "imageUrl": null
+     "summary": "陶藝設備賣家 reel：窯的家族新成員（新窯）介紹，caption 僅一句；收進陶藝櫃。",
+     "tag": "設計／陶藝",
+     "title": "陶藝設備賣家的新窯介紹",
+     "url": "https://www.instagram.com/reel/DhZeWUmqAmk/"
     },
     {
-     "id": 210,
-     "tag": "金工／河溪／琺瑯",
-     "title": "加藤七宝「紫陽花墜飾」五色漸層施釉",
-     "summary": "加藤七宝製作所「紫陽花墜飾」施釉：系列中最高難度的漸層，只用 5 色，靠高低差與重疊寬度控制做出深み；為年初 JR 名古屋高島屋「日本の伝統展」（1/8–1/12）趕製中；收進琺瑯櫃。",
      "author": "加藤芳朗／加藤七宝製作所の三代目／伝統工芸士 @katoshippo_seisakusyo",
      "date": "2026-12-25",
      "dateNote": null,
+     "id": 211,
+     "imageUrl": "https://www.instagram.com/p/DhX5ZRFmHQj/media/?size=m",
      "source": "IG",
-     "url": "https://www.instagram.com/p/DhX5ZRFmHQj/",
-     "imageUrl": null
+     "summary": "加藤七宝製作所「紫陽花墜飾」施釉：系列中最高難度的漸層，只用 5 色，靠高低差與重疊寬度控制做出深み；為年初 JR 名古屋高島屋「日本の伝統展」（1/8–1/12）趕製中；收進琺瑯櫃。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "加藤七宝「紫陽花墜飾」五色漸層施釉",
+     "url": "https://www.instagram.com/p/DhX5ZRFmHQj/"
     },
     {
-     "id": 211,
-     "tag": "金工／河溪／琺瑯",
-     "title": "可搬移的簡易銀焊作業空間",
-     "summary": "簡易ろう付け（銀焊）作業空間：耐熱磚、蜂巢塊、セルストーン隔熱，底座用不鏽鋼盤，整個作業區可搬移、快速設置與收納，保護作業台不受熱；收進金工櫃。",
      "author": "ほしい！が見つかる工具紹介【シーフォース大阪心斎橋店】 @seaforce_osaka",
      "date": "2026-12-25",
      "dateNote": null,
+     "id": 212,
+     "imageUrl": "https://www.instagram.com/p/DhXda-XxCvx/media/?size=m",
      "source": "IG",
-     "url": "https://www.instagram.com/reel/DhXda-XxCvx/",
-     "imageUrl": null
+     "summary": "簡易ろう付け（銀焊）作業空間：耐熱磚、蜂巢塊、セルストーン隔熱，底座用不鏽鋼盤，整個作業區可搬移、快速設置與收納，保護作業台不受熱；收進金工櫃。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "可搬移的簡易銀焊作業空間",
+     "url": "https://www.instagram.com/reel/DhXda-XxCvx/"
     },
     {
-     "id": 212,
-     "tag": "金工／河溪／琺瑯",
-     "title": "中嶋葉子七宝胸針：連續三年的生日禮物",
-     "summary": "中嶋葉子七宝胸針：依客人太太喜歡的花與顏色製作，連續 3 年被選為太太的生日禮物；附聖誕祝福；收進琺瑯、河溪Hokhe 兩櫃。",
      "author": "中嶋葉子 Yoko Nakajima @yoko_shippo",
      "date": "2026-12-24",
      "dateNote": null,
+     "id": 213,
+     "imageUrl": "https://www.instagram.com/p/DhXGwmmmLYh/media/?size=m",
      "source": "IG",
-     "url": "https://www.instagram.com/p/DhXGwmmmLYh/",
-     "imageUrl": null
+     "summary": "中嶋葉子七宝胸針：依客人太太喜歡的花與顏色製作，連續 3 年被選為太太的生日禮物；附聖誕祝福；收進琺瑯、河溪Hokhe 兩櫃。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "中嶋葉子七宝胸針：連續三年的生日禮物",
+     "url": "https://www.instagram.com/p/DhXGwmmmLYh/"
     },
     {
-     "id": 213,
-     "tag": "金工／河溪／琺瑯",
-     "title": "格魯吉亞琺瑯到莫斯科參加年末藝術節",
-     "summary": "格魯吉亞琺瑯（minankari）到莫斯科參加年末藝術節 ArtFlection（12/26–27，Amber Plaza），帶格魯吉亞工匠新作與經典系列，電子報訂閱者有免費票；收進琺瑯櫃。",
      "author": "ГРУЗИНСКАЯ ЭМАЛЬ I МИНАНКАРИ @minanqari_ru",
      "date": "2026-12-22",
      "dateNote": null,
+     "id": 214,
+     "imageUrl": "https://www.instagram.com/p/DhQbKYunmw_/media/?size=m",
      "source": "IG",
-     "url": "https://www.instagram.com/p/DhQbKYunmw_/",
-     "imageUrl": null
+     "summary": "格魯吉亞琺瑯（minankari）到莫斯科參加年末藝術節 ArtFlection（12/26–27，Amber Plaza），帶格魯吉亞工匠新作與經典系列，電子報訂閱者有免費票；收進琺瑯櫃。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "格魯吉亞琺瑯到莫斯科參加年末藝術節",
+     "url": "https://www.instagram.com/p/DhQbKYunmw_/"
     },
     {
-     "id": 214,
-     "tag": "金工／河溪／琺瑯",
-     "title": "京都 Sophora 展出中嶋葉子七宝耳飾",
-     "summary": "京都 Sophora 展出中嶋葉子七宝耳飾：花瓣輪廓立銀線、線間層層填玻璃質釉藥，高溫燒成後反覆研磨出色彩深度與光澤；題材有百合、牡丹、櫻花、紫藤，靈感源自明治—大正七宝作家並河靖之；多件已售完，附 web 展與國際寄送；收進琺瑯、河溪Hokhe 兩櫃。",
      "author": "Sophora（ソフォラ） @sophora_gallery",
      "date": "2026-12-19",
      "dateNote": null,
+     "id": 215,
+     "imageUrl": "https://www.instagram.com/p/DhJtBpyE7Es/media/?size=m",
      "source": "IG",
-     "url": "https://www.instagram.com/p/DhJtBpyE7Es/",
-     "imageUrl": null
+     "summary": "京都 Sophora 展出中嶋葉子七宝耳飾：花瓣輪廓立銀線、線間層層填玻璃質釉藥，高溫燒成後反覆研磨出色彩深度與光澤；題材有百合、牡丹、櫻花、紫藤，靈感源自明治—大正七宝作家並河靖之；多件已售完，附 web 展與國際寄送；收進琺瑯、河溪Hokhe 兩櫃。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "京都 Sophora 展出中嶋葉子七宝耳飾",
+     "url": "https://www.instagram.com/p/DhJtBpyE7Es/"
     },
     {
-     "id": 215,
-     "tag": "金工／河溪／琺瑯",
-     "title": "金工敲字防歪小技巧",
-     "summary": "分享金工敲字防歪小技巧，先找鋼印上唯一有紋路的那一面對著自己、從側邊對上下距離，還歪就把紋路轉向左邊，十之八九能敲正。",
      "author": "後山金工房 @housanmetalsmith",
      "date": "2026-12-26",
      "dateNote": null,
+     "id": 216,
+     "imageUrl": null,
      "source": "Threads（Pitter 脆日報）",
-     "url": "https://www.threads.com/@housanmetalsmith/post/DhaHrwqEyE9",
-     "imageUrl": null
+     "summary": "分享金工敲字防歪小技巧，先找鋼印上唯一有紋路的那一面對著自己、從側邊對上下距離，還歪就把紋路轉向左邊，十之八九能敲正。",
+     "tag": "金工／河溪／琺瑯",
+     "title": "金工敲字防歪小技巧",
+     "url": "https://www.threads.com/@housanmetalsmith/post/DhaHrwqEyE9"
     }
    ],
-   "note": "2026-12-27 08:00 出刊，期數日期 2026-12-26，收 2026-12-26 白天至 12-27 凌晨 04:00（Asia/Taipei）的新儲存，依凌晨 fb-ig-daily-sync-2026-12-27.json。FB 新增 1 則（教育實驗室 1、關於Ai 0；教育實驗室該則 post read 無 post_caption 與 video_transcript，media_ocr 僅讀到芬蘭內政部手冊封面，內容與原始出處讀不到，如實標示待補）。IG 逐則列出 8 則（收藏總數 32,198 → 32,206，淨增 +8，8 則全數 pinpoint、去重後與淨增相符；入櫃：琺瑯 +5、河溪Hokhe +3、雕金／陶藝／金工各 +1，同一則進多櫃只列一次並標註櫃別；media_thumbnail_url 皆為 null，無圖可附）。Pitter 脆日報 2026-12-27 已收到（今日新增儲存 1 則；信中「最近新發現」2 則非新增儲存，不列入本期，完整內容在 Pitter 日報專區）。本期共 10 則（FB 1、IG 8、Threads 1）。",
+   "note": "2026-12-27 08:00 出刊，期數日期 2026-12-26，收 2026-12-26 白天至 12-27 凌晨 04:00（Asia/Taipei的新儲存，依凌晨 fb-ig-daily-sync-2026-12-27.json。FB 新增 1 則（教育實驗室 1、關於Ai 0；教育實驗室該則 post read 無 post_caption 與 video_transcript，media_ocr 僅讀到芬蘭內政部手冊封面，內容與原始出處讀不到，如實標示待補。IG 逐則列出 8 則（收藏總數 32,198 → 32,206，淨增 +8，8 則全數 pinpoint、去重後與淨增相符；入櫃：琺瑯 +5、河溪Hokhe +3、雕金／陶藝／金工各 +1，同一則進多櫃只列一次並標註櫃別；media_thumbnail_url 皆為 null，無圖可附。Pitter 脆日報 2026-12-27 已收到（今日新增儲存 1 則；信中「最近新發現」2 則非新增儲存，不列入本期，完整內容在 Pitter 日報專區。本期共 10 則FB 1、IG 8、Threads 1。",
    "tags": [
     "生活與其他",
     "金工／河溪／琺瑯",
@@ -146,7 +318,7 @@
   {
    "date": "2026-12-25",
    "headline": "聖誕這天存下的，是把手作交給下一代的心意：雕金師走進《國語日報》向孩子介紹職業、童鞋洗淨換給需要的孩子，還有七寶與鉛筆星星靜靜等著被戴上。",
-   "itemCount": 9,
+   "itemCount": 10,
    "items": [
     {
      "author": "FB 關於Ai",
@@ -255,13 +427,26 @@
      "tag": "親子學習",
      "title": "清明夢：意識到自己在作夢，能否改變面對恐懼與焦慮的方式",
      "url": "https://facebook.com/groups/1169449179783853/permalink/29967975702837817/"
+    },
+    {
+     "author": "RachidSettas",
+     "date": "2026-12-26",
+     "dateNote": null,
+     "id": 206,
+     "imageUrl": null,
+     "source": "X 分享",
+     "summary": "無芯片無電池的毛絨蘑菇 99 元，首批 3 萬隻兩天售罄；上市前 3 個月先用 AI 短視頻養 IP，實體負責成交、AI 內容維持關係、新款負責復購。小熊媽媽 12/26 指定收藏，認為適合 Hôkhe 未來發展。",
+     "tag": "創業與品牌",
+     "title": "Sowii「秃秃」AI 毛絨蘑菇：先養 IP 再賣實體",
+     "url": "https://x.com/rachidsettas/status/2136474547150856322"
     }
    ],
-   "note": "2026-12-26 08:00 出刊，期數日期 2026-12-25，收 2026-12-25 白天至 12-26 凌晨 04:00（Asia/Taipei）的新儲存。當天凌晨 fb-ig-daily-sync-2026-12-26.json 不存在（04:00 同步有更新社團資料檔與收藏櫃），已改以社團資料檔核對兩社團該時窗、FB 逐則 post read 點開、instagram-cli saved-posts --since 2026-12-25 逐則抓回。FB 新增 5 則（教育實驗室 3、關於Ai 2；其中教育實驗室與關於Ai 各 1 則轉貼內容讀不到、關於Ai 1 則僅 media_ocr 見 MacBook／MacBook Pro，均如實標示待補）。IG 逐則列出 3 則（收藏總數 32,196 → 32,198，淨增 +2；列出 3 則與淨增差 1 則，可能是舊儲存新入櫃或有移除抵銷，無法 pinpoint，如實說明；入櫃河溪Hokhe +3、琺瑯 +1，同一則進多櫃只列一次）。Pitter 脆日報 2026-12-26 已收到（今日新增儲存 1 則；信中「最近新發現」3 則非新增儲存，不列入本期，完整內容在 Pitter 日報專區）。本期共 9 則（FB 5、IG 3、Threads 1）。",
+   "note": "2026-12-26 08:00 出刊，期數日期 2026-12-25，收 2026-12-25 白天至 12-26 凌晨 04:00（Asia/Taipei的新儲存。當天凌晨 fb-ig-daily-sync-2026-12-26.json 不存在（04:00 同步有更新社團資料檔與收藏櫃，已改以社團資料檔核對兩社團該時窗、FB 逐則 post read 點開、instagram-cli saved-posts --since 2026-12-25 逐則抓回。FB 新增 5 則（教育實驗室 3、關於Ai 2；其中教育實驗室與關於Ai 各 1 則轉貼內容讀不到、關於Ai 1 則僅 media_ocr 見 MacBook／MacBook Pro，均如實標示待補。IG 逐則列出 3 則（收藏總數 32,196 → 32,198，淨增 +2；列出 3 則與淨增差 1 則，可能是舊儲存新入櫃或有移除抵銷，無法 pinpoint，如實說明；入櫃河溪Hokhe +3、琺瑯 +1，同一則進多櫃只列一次。Pitter 脆日報 2026-12-26 已收到（今日新增儲存 1 則；信中「最近新發現」3 則非新增儲存，不列入本期，完整內容在 Pitter 日報專區。本期共 9 則FB 5、IG 3、Threads 1。",
    "tags": [
     "Ai",
     "金工／河溪／琺瑯",
-    "親子學習"
+    "親子學習",
+    "創業與品牌"
    ],
    "title": "珍藏日報 2026-12-25"
   },
@@ -427,7 +612,7 @@
      "url": "https://www.instagram.com/p/DOhifyUkssY/"
     }
    ],
-   "note": "2026-12-25 08:00 出刊，期數日期 2026-12-24，收 2026-12-24 白天至 12-25 凌晨 04:00（Asia/Taipei）的新儲存。當天凌晨 fb-ig-daily-sync-2026-12-25.json 不存在（04:00 同步有更新收藏櫃與 Ai資訊資料檔），已改以 facebook-cli groups posts 核對兩社團該時窗、instagram-cli saved-posts --since 2026-12-24 逐則抓回。FB 新增 1 則（關於Ai 1、教育實驗室 0；關於Ai 該則已 post read 點開，僅 media_ocr 可讀）。IG 逐則列出 12 則（收藏總數 32,184 → 32,196，淨增 +12，去重後 12 則與淨增相符；同一則進多櫃只列一次並標註櫃別）。Pitter 脆日報：2026-12-25 08:00 前查 Muse Mail 無今日新信，Pitter 已回報 12/24、12/25 均無新儲存、未寄信，Threads 本期 0 則，非待補。本期共 13 則（FB 1、IG 12、Threads 0）。",
+   "note": "2026-12-25 08:00 出刊，期數日期 2026-12-24，收 2026-12-24 白天至 12-25 凌晨 04:00（Asia/Taipei的新儲存。當天凌晨 fb-ig-daily-sync-2026-12-25.json 不存在（04:00 同步有更新收藏櫃與 Ai資訊資料檔，已改以 facebook-cli groups posts 核對兩社團該時窗、instagram-cli saved-posts --since 2026-12-24 逐則抓回。FB 新增 1 則（關於Ai 1、教育實驗室 0；關於Ai 該則已 post read 點開，僅 media_ocr 可讀。IG 逐則列出 12 則（收藏總數 32,184 → 32,196，淨增 +12，去重後 12 則與淨增相符；同一則進多櫃只列一次並標註櫃別。Pitter 脆日報：2026-12-25 08:00 前查 Muse Mail 無今日新信，Pitter 已回報 12/24、12/25 均無新儲存、未寄信，Threads 本期 0 則，非待補。本期共 13 則FB 1、IG 12、Threads 0。",
    "tags": [
     "Ai",
     "金工／河溪／琺瑯",
@@ -465,7 +650,7 @@
      "url": "https://www.facebook.com/share/p/1AJKMCoHBk/?mibextid=wwXIfr"
     }
    ],
-   "note": "2026-12-24 08:00 出刊，期數日期 2026-12-23，收 2026-12-23 白天至 12-24 凌晨（04:00 fb-ig 同步）的新儲存。FB 新增 0 則（關於Ai 0、教育實驗室 0），另有小熊媽媽 12-24 直接分享的 Kradle FB 貼文 1 則補入。IG 逐則列出 1 則（收藏總數 32,184 → 32,184，淨變化 0；同一則同時進琺瑯、河溪Hokhe、金工三櫃，只列一次並標註櫃別；兒童遊戲 -1，推測另有 1 則取消儲存或移出該櫃，無法 pinpoint 是哪一則，故列出 1 則與淨增 0 差 1 則，如實說明）。Pitter 已確認 2026-12-24 無新儲存、未寄脆日報，Threads 本期 0 則，待補標示關閉（2026-12-25 更新）。本期共 2 則（FB 直接分享 1、IG 1、Threads 0）。",
+   "note": "2026-12-24 08:00 出刊，期數日期 2026-12-23，收 2026-12-23 白天至 12-24 凌晨（04:00 fb-ig 同步的新儲存。FB 新增 0 則（關於Ai 0、教育實驗室 0，另有小熊媽媽 12-24 直接分享的 Kradle FB 貼文 1 則補入。IG 逐則列出 1 則（收藏總數 32,184 → 32,184，淨變化 0；同一則同時進琺瑯、河溪Hokhe、金工三櫃，只列一次並標註櫃別；兒童遊戲 -1，推測另有 1 則取消儲存或移出該櫃，無法 pinpoint 是哪一則，故列出 1 則與淨增 0 差 1 則，如實說明。Pitter 已確認 2026-12-24 無新儲存、未寄脆日報，Threads 本期 0 則，待補標示關閉（2026-12-25 更新。本期共 2 則FB 直接分享 1、IG 1、Threads 0。",
    "tags": [
     "金工／河溪／琺瑯",
     "親子學習"
@@ -610,7 +795,7 @@
      "url": "https://www.threads.com/@qq871027/post/DhP8dSMk3VI"
     }
    ],
-   "note": "期數說明：2026-12-23 08:00 出刊，期數日期 2026-12-22，收 2026-12-22 白天至 12-23 凌晨（04:00 fb-ig 同步）的新儲存。FB 新增 3 則（關於Ai 3、教育實驗室 0；關於Ai 18:12 與 19:48 兩則 post read 無 post_caption／media_ocr／video_transcript，內容與原始出處讀不到，標待補）。IG 逐則列出 2 則（收藏總數 32,182 → 32,184，+2；好吃餐廳、河溪Hokhe、金工三櫃各 +1，其中 gallery_ippaku 同一則進河溪Hokhe 與金工兩櫃，去重後 2 則與總數增量吻合）。Threads（Pitter 脆日報 2026-12-23，04:15 已收到並存入專區，08:00 前已再查 Muse Mail 確認）新增儲存 6 則；另補的 @oeilselo 雪之妖精 1 則已補入 2026-12-21 期，不重複列；「最近新發現」3 則非新增儲存，不列入。本期共 11 則（FB 3、IG 2、Threads 6）。",
+   "note": "期數說明：2026-12-23 08:00 出刊，期數日期 2026-12-22，收 2026-12-22 白天至 12-23 凌晨（04:00 fb-ig 同步的新儲存。FB 新增 3 則（關於Ai 3、教育實驗室 0；關於Ai 18:12 與 19:48 兩則 post read 無 post_caption／media_ocr／video_transcript，內容與原始出處讀不到，標待補。IG 逐則列出 2 則（收藏總數 32,182 → 32,184，+2；好吃餐廳、河溪Hokhe、金工三櫃各 +1，其中 gallery_ippaku 同一則進河溪Hokhe 與金工兩櫃，去重後 2 則與總數增量吻合。Threads（Pitter 脆日報 2026-12-23，04:15 已收到並存入專區，08:00 前已再查 Muse Mail 確認新增儲存 6 則；另補的 @oeilselo 雪之妖精 1 則已補入 2026-12-21 期，不重複列；「最近新發現」3 則非新增儲存，不列入。本期共 11 則FB 3、IG 2、Threads 6。",
    "tags": [
     "Ai",
     "金工／河溪／琺瑯",
