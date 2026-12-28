@@ -11,15 +11,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#fdf3e3; --paper:#fffaf0; --ink:#2e2118; --ink-soft:#6d5a49;
-    --green:#1e4d3f; --green-deep:#153a2f; --tomato:#e4572e; --tomato-deep:#c7431f;
+    --bg:#fdf3e3; --paper:#fffaf0; --ink:#2e2118; --ink-soft:#675545;
+    --green:#1e4d3f; --green-deep:#153a2f; --tomato:#b84625; --tomato-deep:#bb3f1d;
     --mustard:#f2b33d; --line:#e8d9bf; --bubble-you:#fdeecb;
     --shadow:0 10px 28px rgba(84,52,20,.14);
   }
   @media (prefers-color-scheme: dark){
     :root{
-      --bg:#101d18; --paper:#1b2c24; --ink:#f3e9d7; --ink-soft:#b8a98f;
-      --green:#2a6a55; --green-deep:#0d2019; --tomato:#f0714a; --tomato-deep:#f0714a;
+      --bg:#101d18; --paper:#1b2c24; --ink:#f3e9d7; --ink-soft:#c0b39c;
+      --green:#82a79b; --green-deep:#0d2019; --tomato:#f17c58; --tomato-deep:#f17c58;
       --mustard:#f2b33d; --line:#2e463a; --bubble-you:#3d3220;
       --shadow:0 10px 28px rgba(0,0,0,.4);
     }
@@ -140,7 +140,7 @@
   .choice img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
   .choice .c-body{padding:9px 8px 11px;display:block}
   .choice .c-en{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:20px;line-height:1.25}
-  .choice .c-zh{font-size:14px;color:#6d5a49;font-weight:700}
+  .choice .c-zh{font-size:14px;color:#675545;font-weight:700}
   .choice.text-only{padding:16px 14px}
   .choice.text-only .c-en{font-size:21px}
   .choice.wrong{animation:shake .4s ease;outline:3px solid var(--tomato);outline-offset:-3px}
@@ -153,7 +153,7 @@
   .receipt{background:#fffdf6;color:#2e2118;border-radius:6px;max-width:340px;margin:6px auto 0;
     padding:22px 24px 18px;box-shadow:var(--shadow);font-size:16px}
   .receipt h4{margin:0 0 2px;text-align:center;font-family:"Baloo 2",sans-serif;font-size:22px}
-  .receipt .sub{text-align:center;color:#6d5a49;font-size:13px;margin-bottom:12px}
+  .receipt .sub{text-align:center;color:#675545;font-size:13px;margin-bottom:12px}
   .receipt .line{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dashed #e8d9bf}
   .receipt .line .en{font-weight:700}
   .receipt .total{display:flex;justify-content:space-between;padding-top:12px;font-weight:900;font-size:19px}
@@ -175,7 +175,7 @@
 
   .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .tip-card{background:var(--paper);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
-  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:var(--mustard);line-height:1}
+  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:#96690a;line-height:1}
   .tip-card h3{margin:8px 0 6px;font-size:19px;font-weight:900}
   .tip-card p{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.7}
   .tip-card .en{font-weight:800;color:var(--ink)}
@@ -195,6 +195,8 @@
     .game{padding:22px 16px 26px}
     .bubble{max-width:84%}
   }
+
+@media (prefers-color-scheme: dark){.again{color:#211207!important} .fline{color:#211207!important} .fline .who{color:#211207!important} .fline .zh{color:#211207!important} .kicker{color:#211207!important} .play{color:#211207!important} .play.playing{color:#211207!important} .row.you .avatar{color:#211207!important} .tip-card .num{color:var(--gold)}}
 </style>
 </head>
 <body>

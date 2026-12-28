@@ -11,14 +11,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#fff7ec; --paper:#fffdf8; --ink:#33241a; --muted:#7a5c48;
-  --orange:#f07818; --orange-deep:#d95d04; --leaf:#2e6b34; --leaf-deep:#1d4a24;
+  --bg:#fff7ec; --paper:#fffdf8; --ink:#33241a; --muted:#765946;
+  --orange:#b15812; --orange-deep:#ba5003; --leaf:#2e6b34; --leaf-deep:#1d4a24;
   --line:#f0ddc4; --card:#ffffff; --chip:#ffeeda;
   --shadow:0 10px 30px rgba(180,90,10,.14);
 }
 @media (prefers-color-scheme: dark){
   :root{ --bg:#1c130d; --paper:#261a12; --ink:#f7e8d8; --muted:#c8a888;
-    --line:#453222; --card:#2b1e14; --chip:#3a2817; --shadow:0 10px 30px rgba(0,0,0,.4); }
+    --line:#453222; --card:#2b1e14; --chip:#3a2817; --shadow:0 10px 30px rgba(0,0,0,.4); --orange-deep:#db630e;--leaf:#629066;}
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -129,6 +129,8 @@ input[type=range]{width:100%;height:44px;accent-color:var(--orange);margin-top:1
 .ending{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:26px 24px;margin-top:52px}
 .ending h2{margin-top:0}
 footer{margin-top:40px;text-align:center}
+
+@media (prefers-color-scheme: dark){.njump button{color:#211207!important} .njump .n{color:#ffa04d!important}}
 </style>
 </head>
 <body>

@@ -11,8 +11,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#e6f2ef; --paper:#fdfefd; --ink:#173b3a; --ink-soft:#52706e;
-    --teal:#0f766e; --teal-deep:#0a2e2c; --berry:#e4572e; --berry-deep:#c2431d;
+    --bg:#e6f2ef; --paper:#fdfefd; --ink:#173b3a; --ink-soft:#445d5c;
+    --teal:#0f766e; --teal-deep:#0a2e2c; --berry:#b84625; --berry-deep:#bc411c;
     --gold:#f2b33d; --line:#bcdcd6; --bubble-you:#fdeeda;
     --shadow:0 10px 28px rgba(10,70,65,.16);
   }
@@ -153,7 +153,7 @@
   .choice img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
   .choice .c-body{padding:9px 8px 11px;display:block}
   .choice .c-en{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:20px;line-height:1.25}
-  .choice .c-zh{font-size:14px;color:#52706e;font-weight:700}
+  .choice .c-zh{font-size:14px;color:#445d5c;font-weight:700}
   .choice.text-only{padding:16px 14px}
   .choice.text-only .c-en{font-size:21px}
   .choice.wrong{animation:shake .4s ease;outline:3px solid var(--berry);outline-offset:-3px}
@@ -168,9 +168,9 @@
     font-size:16px;position:relative;overflow:hidden}
   .keycard:before{content:"";position:absolute;inset:0 auto 0 0;width:14px;background:var(--gold)}
   .keycard h4{margin:0 0 2px;font-family:"Baloo 2",sans-serif;font-size:22px;letter-spacing:.08em}
-  .keycard .sub{color:#52706e;font-size:13px;margin-bottom:12px}
+  .keycard .sub{color:#445d5c;font-size:13px;margin-bottom:12px}
   .keycard .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
-  .keycard .cell .lab{font-size:12px;font-weight:900;letter-spacing:.14em;color:#52706e}
+  .keycard .cell .lab{font-size:12px;font-weight:900;letter-spacing:.14em;color:#445d5c}
   .keycard .cell .val{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:24px;line-height:1.25}
   .keycard .cell .val.big{color:var(--berry);font-size:36px}
   .finish{text-align:center;padding:8px 4px 0}
@@ -188,7 +188,7 @@
 
   .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .tip-card{background:var(--paper);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
-  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:var(--gold);line-height:1}
+  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:#96690a;line-height:1}
   .tip-card h3{margin:8px 0 6px;font-size:19px;font-weight:900}
   .tip-card p{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.7}
   .tip-card .en{font-weight:800;color:var(--ink)}
@@ -208,6 +208,10 @@
     .bubble{max-width:82%}
     .game{padding:22px 16px 24px}
   }
+
+@media (prefers-color-scheme: light){.kline .zh{color:#e8edec!important} .kline .who{color:#fbeac8!important}}
+
+@media (prefers-color-scheme: dark){.again{color:#211207!important} .kicker{color:#211207!important} .kline .who{color:#211207!important} .play{color:#211207!important} .row.you .avatar{color:#211207!important} .tip-card .num{color:var(--gold)}}
 </style>
 </head>
 <body>

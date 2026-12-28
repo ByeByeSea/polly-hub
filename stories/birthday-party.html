@@ -14,11 +14,11 @@
     --bg:#fbf0f6;
     --paper:#fffafd;
     --ink:#33202e;
-    --ink-soft:#7a5c6e;
+    --ink-soft:#694f5e;
     --plum:#7c2d5e;
     --plum-deep:#4a1739;
-    --pink:#e5487c;
-    --pink-deep:#c93368;
+    --pink:#b33861;
+    --pink-deep:#bd3062;
     --gold:#f2b33d;
     --line:#f0d7e6;
     --bubble-you:#fde3ee;
@@ -30,7 +30,7 @@
       --paper:#2b1a30;
       --ink:#f6e8f1;
       --ink-soft:#c4a3b8;
-      --plum:#a34a82;
+      --plum:#c287ac;
       --plum-deep:#170a18;
       --pink:#f06a9c;
       --pink-deep:#f06a9c;
@@ -178,7 +178,7 @@
   .choice img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
   .choice .c-body{padding:9px 8px 11px;display:block}
   .choice .c-en{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:20px;line-height:1.25}
-  .choice .c-zh{font-size:14px;color:#7a5c6e;font-weight:700}
+  .choice .c-zh{font-size:14px;color:#694f5e;font-weight:700}
   .choice.text-only{padding:16px 14px}
   .choice.text-only .c-en{font-size:21px}
   .choice.num{padding:14px 8px;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:34px}
@@ -230,7 +230,7 @@
   /* ---------- recap tips ---------- */
   .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .tip-card{background:var(--paper);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
-  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:var(--gold);line-height:1}
+  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:#96690a;line-height:1}
   .tip-card h3{margin:8px 0 6px;font-size:19px;font-weight:900}
   .tip-card p{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.7}
   .tip-card .en{font-weight:800;color:var(--ink)}
@@ -251,6 +251,8 @@
     .bubble{max-width:84%}
     .stick{height:54px}
   }
+
+@media (prefers-color-scheme: dark){.again{color:#211207!important} .hline{color:#211207!important} .hline .who{color:#211207!important} .hline .zh{color:#211207!important} .kicker{color:#211207!important} .play{color:#211207!important} .play.playing{color:#211207!important} .row.you .avatar{color:#211207!important} .speed button.on{color:#211207!important} .tip-card .num{color:var(--gold)}}
 </style>
 </head>
 <body>

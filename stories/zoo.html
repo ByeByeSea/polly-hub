@@ -14,11 +14,11 @@
     --bg:#eaf4e6;
     --paper:#fffdf4;
     --ink:#22331f;
-    --ink-soft:#5c7057;
+    --ink-soft:#4d5d48;
     --leaf:#2e6b34;
     --leaf-deep:#173d1e;
-    --coral:#e4572e;
-    --coral-deep:#c2431f;
+    --coral:#b84625;
+    --coral-deep:#bc411e;
     --gold:#f2b33d;
     --line:#cfe0c6;
     --bubble-you:#fdeeda;
@@ -30,10 +30,10 @@
       --paper:#1d2f1a;
       --ink:#eef6e9;
       --ink-soft:#b3c7ab;
-      --leaf:#57a85e;
+      --leaf:#64af6b;
       --leaf-deep:#0a1a0c;
-      --coral:#f07a52;
-      --coral-deep:#f07a52;
+      --coral:#f17f59;
+      --coral-deep:#f17f59;
       --gold:#f2b33d;
       --line:#33502e;
       --bubble-you:#4a2c1c;
@@ -171,7 +171,7 @@
   .choice img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
   .choice .c-body{padding:9px 8px 11px;display:block}
   .choice .c-en{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:20px;line-height:1.25}
-  .choice .c-zh{font-size:14px;color:#5c7057;font-weight:700}
+  .choice .c-zh{font-size:14px;color:#4d5d48;font-weight:700}
   .choice.text-only{padding:16px 14px}
   .choice.text-only .c-en{font-size:21px}
   .choice.wrong{animation:shake .4s ease;outline:3px solid var(--coral);outline-offset:-3px}
@@ -200,7 +200,7 @@
   /* ---------- recap tips ---------- */
   .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .tip-card{background:var(--paper);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
-  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:var(--gold);
+  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:#96690a;
     line-height:1}
   .tip-card h3{margin:8px 0 6px;font-size:19px;font-weight:900}
   .tip-card p{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.7}
@@ -222,6 +222,10 @@
     .bubble{max-width:84%}
     .count-tray img{width:88px;height:70px}
   }
+
+@media (prefers-color-scheme: light){.kline .who{color:#f8d696!important}}
+
+@media (prefers-color-scheme: dark){.again{color:#211207!important} .kicker{color:#211207!important} .kline{color:#211207!important} .kline .who{color:#211207!important} .kline .zh{color:#211207!important} .play{color:#211207!important} .play.playing{color:#211207!important} .row.you .avatar{color:#211207!important} .tip-card .num{color:var(--gold)}}
 </style>
 </head>
 <body>

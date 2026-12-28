@@ -14,11 +14,11 @@
     --bg:#eaf4f2;
     --paper:#fffdf8;
     --ink:#17332f;
-    --ink-soft:#55706a;
-    --teal:#0e7c72;
+    --ink-soft:#475d58;
+    --teal:#0d756b;
     --teal-deep:#0a3f3a;
-    --coral:#e4573d;
-    --coral-deep:#c7432a;
+    --coral:#b34430;
+    --coral-deep:#bb3f28;
     --gold:#f2b33d;
     --line:#cfe3de;
     --bubble-you:#fdeae4;
@@ -180,7 +180,7 @@
   .choice img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
   .choice .c-body{padding:9px 8px 11px;display:block}
   .choice .c-en{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:20px;line-height:1.25}
-  .choice .c-zh{font-size:14px;color:#55706a;font-weight:700}
+  .choice .c-zh{font-size:14px;color:#475d58;font-weight:700}
   .choice.text-only{padding:16px 14px}
   .choice.text-only .c-en{font-size:21px}
   .choice.wrong{animation:shake .4s ease;outline:3px solid var(--coral);outline-offset:-3px}
@@ -194,7 +194,7 @@
   .visitcard{background:#fffdf6;color:#17332f;border-radius:6px;max-width:360px;margin:6px auto 0;
     padding:22px 24px 18px;box-shadow:var(--shadow);font-size:16px}
   .visitcard h4{margin:0 0 2px;text-align:center;font-family:"Baloo 2",sans-serif;font-size:22px}
-  .visitcard .sub{text-align:center;color:#55706a;font-size:13px;margin-bottom:12px}
+  .visitcard .sub{text-align:center;color:#475d58;font-size:13px;margin-bottom:12px}
   .visitcard .line{display:flex;justify-content:space-between;gap:12px;padding:5px 0;
     border-bottom:1px dashed #cfe3de}
   .visitcard .line .en{font-weight:700}
@@ -215,7 +215,7 @@
   /* ---------- recap tips ---------- */
   .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .tip-card{background:var(--paper);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
-  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:var(--gold);
+  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:#96690a;
     line-height:1}
   .tip-card h3{margin:8px 0 6px;font-size:19px;font-weight:900}
   .tip-card p{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.7}
@@ -234,6 +234,10 @@
     .choice-grid.three{grid-template-columns:1fr}
     .bubble{max-width:82%}
   }
+
+@media (prefers-color-scheme: light){.dline .who{color:#fbe8c4!important} .dline .zh{color:#dbeee9!important}}
+
+@media (prefers-color-scheme: dark){.again{color:#211207!important} .dline{color:#211207!important} .dline .who{color:#211207!important} .dline .zh{color:#211207!important} .kicker{color:#211207!important} .play{color:#211207!important} .play.playing{color:#211207!important} .row.you .avatar{color:#211207!important} .speedbar button.on{color:#211207!important} .tip-card .num{color:var(--gold)}}
 </style>
 </head>
 <body>

@@ -9,12 +9,16 @@
 <style>
   button { min-height: 2.25rem; }
   body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+@media (prefers-color-scheme: light){.row.me .bubble .who{color:#6c5310!important} .row.me .bubble .zh{color:#695213!important}}
+
+@media (prefers-color-scheme: dark){.hear.playing{color:#211207!important} .num{color:#211207!important} .play{color:#211207!important} .play.playing{color:#211207!important}}
 </style>
 <style>
   :root{
-    --bg:#eef7f6; --card:#ffffff; --ink:#173a3d; --soft:#4d6b6e;
-    --teal:#0e7c86; --teal-deep:#0a5a63; --coral:#f2604c; --sun:#ffc53d;
-    --line:#d7e9e7; --chip:#e3f2f0; --good:#1d9e75; --bad:#e05252;
+    --bg:#eef7f6; --card:#ffffff; --ink:#173a3d; --soft:#466264;
+    --teal:#0e7882; --teal-deep:#0a5a63; --coral:#b8493a; --sun:#ffc53d;
+    --line:#d7e9e7; --chip:#e3f2f0; --good:#177c5c; --bad:#bb4444;
     --shadow:0 6px 24px rgba(10,90,99,.12);
   }
   @media (prefers-color-scheme: dark){

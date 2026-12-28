@@ -14,11 +14,11 @@
     --bg:#e9f3fa;
     --paper:#fffdf6;
     --ink:#17324a;
-    --ink-soft:#5a7186;
-    --sky:#1d7fb8;
+    --ink-soft:#475969;
+    --sky:#1a70a3;
     --sky-deep:#0f3d5c;
-    --coral:#f2603e;
-    --coral-deep:#d94a2a;
+    --coral:#b2472e;
+    --coral-deep:#ba4024;
     --gold:#f5b93f;
     --line:#c8dfef;
     --bubble-you:#ffe9df;
@@ -171,7 +171,7 @@
   .choice img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
   .choice .c-body{padding:9px 8px 11px;display:block}
   .choice .c-en{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:19px;line-height:1.25}
-  .choice .c-zh{font-size:14px;color:#5a7186;font-weight:700}
+  .choice .c-zh{font-size:14px;color:#475969;font-weight:700}
   .choice.text-only{padding:16px 14px}
   .choice.text-only .c-en{font-size:20px}
   .choice.wrong{animation:shake .4s ease;outline:3px solid var(--coral);outline-offset:-3px}
@@ -195,7 +195,7 @@
 
   .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .tip-card{background:var(--paper);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
-  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:var(--gold);line-height:1}
+  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:#96690a;line-height:1}
   .tip-card h3{margin:8px 0 6px;font-size:19px;font-weight:900}
   .tip-card p{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.7}
   .tip-card .en{font-weight:800;color:var(--ink)}
@@ -215,6 +215,10 @@
     .game{padding:22px 16px 26px}
     .bubble{max-width:84%}
   }
+
+@media (prefers-color-scheme: light){.kline .who{color:#fceccb!important} .kline .zh{color:#e1eff8!important}}
+
+@media (prefers-color-scheme: dark){.again{color:#211207!important} .kicker{color:#211207!important} .kline{color:#211207!important} .kline .who{color:#211207!important} .kline .zh{color:#211207!important} .play{color:#211207!important} .play.playing{color:#211207!important} .row.you .avatar{color:#211207!important} .speed button.on{color:#211207!important} .tip-card .num{color:var(--gold)}}
 </style>
 </head>
 <body>

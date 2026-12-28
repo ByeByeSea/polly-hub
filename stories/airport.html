@@ -14,11 +14,11 @@
     --bg:#e9f3fd;
     --paper:#fdfdff;
     --ink:#16324f;
-    --ink-soft:#54708c;
-    --blue:#1477c9;
+    --ink-soft:#445a71;
+    --blue:#1269b2;
     --blue-deep:#0d2f52;
-    --berry:#f0643c;
-    --berry-deep:#cf4c26;
+    --berry:#ac482b;
+    --berry-deep:#b74322;
     --gold:#ffb703;
     --line:#c9dff2;
     --bubble-you:#ffe9c4;
@@ -29,8 +29,8 @@
       --bg:#0b1c2e;
       --paper:#132a42;
       --ink:#eaf4fd;
-      --ink-soft:#a9c2d9;
-      --blue:#4da3e3;
+      --ink-soft:#acc4db;
+      --blue:#68b1e7;
       --blue-deep:#08182a;
       --berry:#ff8a63;
       --berry-deep:#ff8a63;
@@ -183,7 +183,7 @@
   .choice .c-body{padding:9px 8px 11px;display:block}
   .choice .c-en{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:19px;line-height:1.3}
   .choice .c-en .dash{color:var(--berry-deep)}
-  .choice .c-zh{font-size:14px;color:#54708c;font-weight:700}
+  .choice .c-zh{font-size:14px;color:#445a71;font-weight:700}
   .choice.text-only{padding:16px 14px}
   .choice.text-only .c-en{font-size:21px}
   .choice.wrong{animation:shake .4s ease;outline:3px solid var(--berry);outline-offset:-3px}
@@ -196,11 +196,11 @@
   .pass{background:#fdfdff;color:#16324f;border-radius:14px;max-width:440px;margin:6px auto 18px;
     padding:18px 22px 16px;box-shadow:var(--shadow);font-size:16px;position:relative}
   .pass h4{margin:0 0 2px;font-family:"Baloo 2",sans-serif;font-size:22px;letter-spacing:.06em}
-  .pass .sub{color:#54708c;font-size:13px;margin-bottom:12px}
+  .pass .sub{color:#445a71;font-size:13px;margin-bottom:12px}
   .pass .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
-  .pass .cell .lab{font-size:12px;font-weight:900;letter-spacing:.14em;color:#54708c}
+  .pass .cell .lab{font-size:12px;font-weight:900;letter-spacing:.14em;color:#445a71}
   .pass .cell .val{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:24px;line-height:1.25}
-  .pass .cell .val small{display:block;font-size:14px;color:#54708c;font-family:"Noto Sans TC",sans-serif}
+  .pass .cell .val small{display:block;font-size:14px;color:#445a71;font-family:"Noto Sans TC",sans-serif}
   .pass .cell .val.big{color:var(--berry);font-size:34px}
   .finish{text-align:center;padding:8px 4px 0}
   .finish .stars{font-size:34px;letter-spacing:.2em;color:var(--gold)}
@@ -217,7 +217,7 @@
 
   .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .tip-card{background:var(--paper);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
-  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:var(--gold);
+  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:#96690a;
     line-height:1;text-shadow:0 1px 0 rgba(13,60,110,.35)}
   .tip-card h3{margin:8px 0 6px;font-size:19px;font-weight:900}
   .tip-card p{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.7}
@@ -238,6 +238,10 @@
     .game{padding:22px 16px 26px}
     .bubble{max-width:84%}
   }
+
+@media (prefers-color-scheme: light){.kline .who{color:#ffe5a4!important} .kline .zh{color:#d6eaf9!important}}
+
+@media (prefers-color-scheme: dark){.again{color:#211207!important} .kicker{color:#211207!important} .kline{color:#211207!important} .kline .who{color:#211207!important} .kline .zh{color:#211207!important} .play{color:#211207!important} .row.you .avatar{color:#211207!important} .tip-card .num{color:var(--gold)}}
 </style>
 </head>
 <body>

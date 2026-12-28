@@ -14,11 +14,11 @@
     --bg:#fdf0c8;
     --paper:#fffdf4;
     --ink:#33270e;
-    --ink-soft:#7a652f;
-    --amber:#e89b00;
+    --ink-soft:#665427;
+    --amber:#8a5c00;
     --amber-deep:#2b2110;
-    --berry:#e4572e;
-    --berry-deep:#c2431d;
+    --berry:#b34424;
+    --berry-deep:#b73f1b;
     --gold:#ffc61a;
     --line:#eed9a0;
     --bubble-you:#ffe9a8;
@@ -29,11 +29,11 @@
       --bg:#211806;
       --paper:#33270e;
       --ink:#fdf0c8;
-      --ink-soft:#d8c28a;
+      --ink-soft:#e2d1a7;
       --amber:#ffc61a;
       --amber-deep:#171106;
-      --berry:#ff8a5c;
-      --berry-deep:#ff8a5c;
+      --berry:#ffa07a;
+      --berry-deep:#ffa07a;
       --gold:#ffc61a;
       --line:#57451c;
       --bubble-you:#57451c;
@@ -166,7 +166,7 @@
   .choice img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
   .choice .c-body{padding:9px 8px 11px;display:block}
   .choice .c-en{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:20px;line-height:1.25}
-  .choice .c-zh{font-size:14px;color:#7a652f;font-weight:700}
+  .choice .c-zh{font-size:14px;color:#665427;font-weight:700}
   .choice.text-only{padding:16px 14px}
   .choice.text-only .c-en{font-size:21px}
   .choice.wrong{animation:shake .4s ease;outline:3px solid var(--berry);outline-offset:-3px}
@@ -179,9 +179,9 @@
   .pass{background:#fffdf4;color:#33270e;border-radius:14px;max-width:440px;margin:6px auto 18px;
     padding:18px 22px 16px;box-shadow:var(--shadow);font-size:16px;position:relative}
   .pass h4{margin:0 0 2px;font-family:"Baloo 2",sans-serif;font-size:22px;letter-spacing:.06em}
-  .pass .sub{color:#7a652f;font-size:13px;margin-bottom:12px}
+  .pass .sub{color:#665427;font-size:13px;margin-bottom:12px}
   .pass .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
-  .pass .cell .lab{font-size:12px;font-weight:900;letter-spacing:.14em;color:#7a652f}
+  .pass .cell .lab{font-size:12px;font-weight:900;letter-spacing:.14em;color:#665427}
   .pass .cell .val{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:24px;line-height:1.25}
   .pass .cell .val.big{color:var(--berry);font-size:34px}
   .finish{text-align:center;padding:8px 4px 0}
@@ -199,7 +199,7 @@
 
   .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .tip-card{background:var(--paper);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
-  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:var(--gold);
+  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:#96690a;
     line-height:1;text-shadow:0 1px 0 rgba(120,84,0,.4)}
   .tip-card h3{margin:8px 0 6px;font-size:19px;font-weight:900}
   .tip-card p{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.7}
@@ -220,6 +220,8 @@
     .game{padding:22px 16px 26px}
     .bubble{max-width:84%}
   }
+
+@media (prefers-color-scheme: dark){.again{color:#211207!important} .play{color:#211207!important} .row.you .avatar{color:#211207!important} .tip-card .num{color:var(--gold)}}
 </style>
 </head>
 <body>

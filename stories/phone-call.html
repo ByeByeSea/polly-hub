@@ -11,15 +11,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#e7f3f5; --paper:#fffdf7; --ink:#17323a; --ink-soft:#52707a;
-    --teal:#0e6e7e; --teal-deep:#083b47; --coral:#e8543f; --coral-deep:#c93e2a;
+    --bg:#e7f3f5; --paper:#fffdf7; --ink:#17323a; --ink-soft:#425a63;
+    --teal:#0e6e7e; --teal-deep:#083b47; --coral:#b64231; --coral-deep:#bd3a28;
     --gold:#f2b33d; --line:#c4dee3; --bubble-you:#fde9e4;
     --shadow:0 10px 28px rgba(10,60,75,.14);
   }
   @media (prefers-color-scheme: dark){
     :root{
       --bg:#0c2229; --paper:#14333d; --ink:#ecf6f8; --ink-soft:#a5c6ce;
-      --teal:#2b93a6; --teal-deep:#06181e; --coral:#f2765f; --coral-deep:#f2765f;
+      --teal:#59aab9; --teal-deep:#06181e; --coral:#f37b65; --coral-deep:#f37b65;
       --gold:#f2b33d; --line:#26525e; --bubble-you:#4a2b26;
       --shadow:0 10px 28px rgba(0,0,0,.4);
     }
@@ -98,7 +98,7 @@
     font-family:"Baloo 2",sans-serif;font-weight:800;font-size:28px;line-height:1;
     display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
     transition:transform .12s ease,background .12s ease}
-  .dial-key small{font-family:"Noto Sans TC",sans-serif;font-size:12px;font-weight:700;color:#52707a}
+  .dial-key small{font-family:"Noto Sans TC",sans-serif;font-size:12px;font-weight:700;color:#425a63}
   .dial-key:hover{background:#fff}
   .dial-key:active{transform:scale(.93);background:var(--gold)}
   .dial-clear{margin-top:16px;width:100%;background:transparent;color:#9fc6cf;
@@ -159,7 +159,7 @@
   .choice img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
   .choice .c-body{padding:9px 8px 11px;display:block}
   .choice .c-en{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:20px;line-height:1.25}
-  .choice .c-zh{font-size:14px;color:#52707a;font-weight:700}
+  .choice .c-zh{font-size:14px;color:#425a63;font-weight:700}
   .choice.text-only{padding:16px 14px}
   .choice.text-only .c-en{font-size:20px}
   .choice.wrong{animation:shake .4s ease;outline:3px solid var(--coral);outline-offset:-3px}
@@ -182,7 +182,7 @@
   .recap .play{padding:7px 14px;min-height:40px;font-size:14px}
   .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .tip-card{background:var(--paper);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
-  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:var(--gold);line-height:1}
+  .tip-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:#96690a;line-height:1}
   .tip-card h3{margin:8px 0 6px;font-size:19px;font-weight:900}
   .tip-card p{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.7}
   .tip-card .en{font-weight:800;color:var(--ink)}
@@ -203,6 +203,10 @@
     .game{padding:22px 16px 26px}
     .bubble{max-width:84%}
   }
+
+@media (prefers-color-scheme: light){.kline .who{color:#fae0b0!important}}
+
+@media (prefers-color-scheme: dark){.again{color:#211207!important} .kicker{color:#211207!important} .kline{color:#211207!important} .kline .who{color:#211207!important} .kline .zh{color:#211207!important} .play{color:#211207!important} .play.playing{color:#211207!important} .row.you .avatar{color:#211207!important} .tip-card .num{color:var(--gold)}}
 </style>
 </head>
 <body>
