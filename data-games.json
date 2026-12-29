@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "從 X 與人工篩選採集的網頁遊戲參考，公開版清單；之後每天同步新增。",
  "items": [
   {
@@ -155,6 +155,83 @@
    "borrow": "島上的課程地圖：把課本單元變成可探索的島嶼區域，孩子自己選先去哪一科。",
    "caution": "體制內課綱內容；段考模擬與錯題複習偏考試導向，家長陪玩挑選。",
    "source": "2026-12-29 小熊媽媽分享"
+  },
+  {
+   "title": "Minecraft: Ultimate Tree Climber",
+   "url": "https://www.astrocade.com/s/Vc2ccXZq7t",
+   "author": "astra_creator（Astrocade）",
+   "recommend": "爬樹挑戰，方塊世界風格，點開就能玩、免費。",
+   "content": "Astrocade 平台上的爬樹遊戲，Minecraft 風格。",
+   "mechanic": "在方塊世界裡往樹上爬，挑戰高度。",
+   "borrow": "島上的大樹：爬多高看多遠，樹冠層藏著居民和風景。",
+   "caution": "Astrocade 平台遊戲，可能跳出開 App 提示。",
+   "source": "2026-12-30 小熊媽媽分享"
+  },
+  {
+   "title": "Snowbody",
+   "url": "https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz",
+   "author": "Max Leiter",
+   "recommend": "用身體滑雪：站在鏡頭前左右傾斜，畫面裡的人就跟著轉彎；不用鏡頭也能用方向鍵。",
+   "content": "Claude Artifact 滑雪遊戲，從山頂滑到黃昏村莊，沒有分數和計時。",
+   "mechanic": "鏡頭看身體傾斜控制轉彎，或用方向鍵＋空白鍵跳躍。",
+   "borrow": "島上的雪坡：身體就是控制器，居民陪滑、狗在旁邊跑。",
+   "caution": "用身體玩需要開鏡頭，家長先確認；鍵盤模式不用鏡頭。",
+   "source": "2026-12-30 小熊媽媽分享"
+  },
+  {
+   "title": "Moonrise Bakery",
+   "url": "https://nexus-game-x.itch.io/moonrise-bakery",
+   "author": "NEXUS_GAME_X",
+   "recommend": "慢慢捏麵團做給客人看的圖，沒有計時，歪掉的尾巴也有它的可愛。",
+   "content": "月升麵包店：客人帶著圖片來點餐，七個章節的烘焙故事。",
+   "mechanic": "拖拉把麵團捏成形、包餡、烤好再送出，可以復原重來。",
+   "borrow": "島上的麵包店：居民點餐，孩子捏出自己的形狀，作品收進相簿。",
+   "caution": "英文介面；觸控裝置建議橫放。",
+   "source": "2026-12-30 小熊媽媽分享"
+  },
+  {
+   "title": "Small Magic",
+   "url": "https://patch.gg/play/blendi/small-magic",
+   "author": "blendi",
+   "recommend": "魔法沙盒：二十幾種法術，房子一塊一塊真的會被拆掉，物理感很強。",
+   "content": "第一人稱巫師遊戲，草原小村、城堡、魔像，有沙盒、決鬥和 Boss 模式。",
+   "mechanic": "拿法杖施法，建築逐塊崩塌；也可以跟人決鬥或打 Boss。",
+   "borrow": "島上的魔法練習場：法術改變地形，拆掉的東西可以再蓋回來。",
+   "caution": "有決鬥與破壞場面，建議先玩沙盒；電腦鍵盤滑鼠操作。",
+   "source": "2026-12-30 小熊媽媽分享"
+  },
+  {
+   "title": "路境 Road Unfolds",
+   "url": "https://roadunfolds.app/",
+   "author": "",
+   "recommend": "慢慢開的台灣公路兜風，不用比賽，自動駕駛坐著看風景也可以。",
+   "content": "3D 開車遊戲：從三千公尺高山埡口開過雲海、檜木林、海岸、老街到國道，每趟都不一樣。",
+   "mechanic": "自己開或自動駕駛，觀景台停下來拍照、蓋公路護照章。",
+   "borrow": "島上的環島公路：開到哪裡風景就長到哪裡，旅途手札記錄去過的地方。",
+   "caution": "無。",
+   "source": "2026-12-30 小熊媽媽分享"
+  },
+  {
+   "title": "我熱愛值班",
+   "url": "https://drcharming.net/game",
+   "author": "Dr. Charming",
+   "recommend": "醫院夜班模擬：電話會響、病人會變差，便當放到涼都還沒吃——體驗醫護的一晚。",
+   "content": "醫院夜班值班模擬遊戲，民眾體驗版教看懂急救，醫師版自由下醫囑。",
+   "mechanic": "在病房值一整晚，處理電話、病人變化和自己的精力肚子。",
+   "borrow": "島上的小診所夜班：居民輪流值班，學會在忙亂中分輕重緩急。",
+   "caution": "病人變差、急救情節，家長先看過；手機要橫放玩。",
+   "source": "2026-12-30 小熊媽媽分享"
+  },
+  {
+   "title": "瘋狂聖誕雪橇",
+   "url": "https://slimehollow.com/play/santa/",
+   "author": "Slime Hollow",
+   "recommend": "開雪橇跑台北、首爾、東京、紐約限時送禮，甩尾跳台抄近路。",
+   "content": "3D 駕駛小遊戲：聖誕老人四城送禮，送到加時間，集糖果解鎖新雪橇。",
+   "mechanic": "駕雪橇找小朋友送禮，急件和突發事件隨機出現。",
+   "borrow": "島上的送禮夜：居民的地圖上亮起小燈，送到一份就亮一盞。",
+   "caution": "限時競速，節奏快。",
+   "source": "2026-12-30 小熊媽媽分享"
   }
  ]
 }
