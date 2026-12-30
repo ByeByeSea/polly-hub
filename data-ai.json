@@ -1,9 +1,18 @@
 {
- "exportedAt": "2026-12-29",
- "total": 1270,
+ "exportedAt": "2026-12-30",
+ "total": 1271,
  "fbCount": 1092,
  "igCount": 178,
  "items": [
+  {
+   "title": "700 萬次遊玩的背後：《台北狂飆》作者用 AI 做事的 6 個習慣",
+   "summary": "瑞塔陳整理 Podcast《Tokens 偷啃》訪問 aicodewithme：瀏覽器 3D 遊戲《台北狂飆》上線首日 20 萬人、累積 700 萬次遊玩，地圖擴到高雄、香港、東京、倫敦；六個習慣是錯誤寫成規則、先講清楚成品、第一個指令最關鍵、分工切乾淨、token 用在重要處、AI 找靈感開待辦；八成時間蓋讓 AI 自己跑的生產線，打造引擎而不是當引擎。",
+   "author": "瑞塔陳 Rita Chen",
+   "date": "2026-12-30",
+   "source": "FB 直接收錄",
+   "url": "https://facebook.com/groups/gaitech/permalink/1888823025635237/",
+   "imageUrl": null
+  },
   {
    "title": "用 iPhone 做 App，最後還是要一台 Mac：Codex Cloud 可寫可試玩，安裝仍靠 Xcode",
    "summary": "蕭上農整理 OpenAI 12 月 29 日的 Codex Cloud 新功能：用文字描述 iPhone／iPad App，AI 在雲端寫程式，預覽可在電腦或手機瀏覽器試玩並於同一對話修改，開放 Plus、Pro、Business 用戶，Android 與 Apple Watch 不支援；但預覽不等於安裝，建置、簽署、裝進 iPhone 仍需 Mac 上的 Xcode，上架還要蘋果審查。",
