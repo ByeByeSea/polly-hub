@@ -1,7 +1,7 @@
 {
- "exportedAt": "2026-12-30",
- "total": 1271,
- "fbCount": 1092,
+ "exportedAt": "2026-12-31",
+ "total": 1272,
+ "fbCount": 1093,
  "igCount": 178,
  "items": [
   {
@@ -11,6 +11,15 @@
    "date": "2026-12-30",
    "source": "FB 直接收錄",
    "url": "https://facebook.com/groups/gaitech/permalink/1888823025635237/",
+   "imageUrl": null
+  },
+  {
+   "title": "Muse Gadget Everywhere：一個 APK 把退役電視變成 Muse 裝置（免 root、免 Termux）",
+   "summary": "轉貼圖文（media_ocr）介紹 Muse Gadget Everywhere：一個 Android APK 就能在退役電視上跑完整的 Muse gadget，畫面有 Start service、Pair／Reset pairing 等設定，標榜 No root、No Termux，採 Apache-2.0；post read 無 post_caption／video_transcript，原始出處與原始 URL 未回傳，細節以圖文 OCR 為限。",
+   "author": "FB 關於Ai",
+   "date": "2026-12-30",
+   "source": "FB 關於Ai",
+   "url": "https://facebook.com/groups/1205134374177016/permalink/1930166055007174/",
    "imageUrl": null
   },
   {
